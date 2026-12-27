@@ -1,0 +1,11 @@
+All blocks reproduced and verified.
+Pass 1 1420 1300 round 0 date 13 final -1211109
+Pass 1 1300 1240 round 0 date 24 final -1541311
+Pass 1 1240 1220 round 1 date 8 final -6963284
+Pass 1 1220 1210 round 1 date 7 final -2796702
+Pass 1 1210 1200 round 1 date 10 final -4216589
+Pass 1 1200 1190 round 1 date 43 final -310662
+Pass 1 1190 1180 round 2 date 11 final -3758824
+Pass 1 1180 1170 round 3 date 12 final -3119632
+Pass 1 1170 1160 round 5 date 13 final -1227125
+Pass 1 1160 1150 round 13 date 23 final -365758

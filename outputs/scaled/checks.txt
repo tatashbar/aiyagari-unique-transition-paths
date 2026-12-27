@@ -1,0 +1,90 @@
+PASS exact coverage, time weights and price secants for both stages
+PASS 104044 /100000, 24209 nodes, 191772 quadratic pieces
+PASS 104049 /100000, 24841 nodes, 196629 quadratic pieces
+PASS independent stationary consumption at 104044/100000 on 191772 quadratic pieces
+PASS independent stationary consumption at 104049/100000 on 196629 quadratic pieces
+PASS residual floors and successor labor ratios
+PASS saving gain 3.10, maximum 33(a^2/32+b^2/3.10^2) < 997749716 /10^9
+PASS 28,000 pathwise wealth bounds, cap 28 at zero
+PASS four static convergence programs built
+Aplus e10000.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=28653320583 failed=0
+Bplus e10000.txt PASS B minimum normalized pivot 0.00002879563337, failed boxes 0 of 112008
+Aminus e10000.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=28653320583 failed=0
+Bminus e10000.txt PASS B minimum normalized pivot 0.00002879563337, failed boxes 0 of 112008
+Aplus e10100.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=12937621569 failed=0
+Bplus e10100.txt PASS B minimum normalized pivot 0.00001307694675, failed boxes 0 of 112008
+Aminus e10100.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=12937621569 failed=0
+Bminus e10100.txt PASS B minimum normalized pivot 0.00001307694675, failed boxes 0 of 112008
+Aplus e10200.txt PASS checker A bins=28002 price_boxes=3 min_pivot_floor_1e-15=12512846041 failed=0
+Bplus e10200.txt PASS B minimum normalized pivot 0.00001277000032, failed boxes 0 of 84006
+Aminus e10200.txt PASS checker A bins=28002 price_boxes=3 min_pivot_floor_1e-15=12512846041 failed=0
+Bminus e10200.txt PASS B minimum normalized pivot 0.00001277000032, failed boxes 0 of 84006
+Aplus e10350.txt PASS checker A bins=28002 price_boxes=3 min_pivot_floor_1e-15=15581312453 failed=0
+Bplus e10350.txt PASS B minimum normalized pivot 0.00001580787143, failed boxes 0 of 84006
+Aminus e10350.txt PASS checker A bins=28002 price_boxes=3 min_pivot_floor_1e-15=15581312453 failed=0
+Bminus e10350.txt PASS B minimum normalized pivot 0.00001580787143, failed boxes 0 of 84006
+Aplus e10500.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=17667829524 failed=0
+Bplus e10500.txt PASS B minimum normalized pivot 0.00001786554461, failed boxes 0 of 112008
+Aminus e10500.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=17667829524 failed=0
+Bminus e10500.txt PASS B minimum normalized pivot 0.00001786554461, failed boxes 0 of 112008
+Aplus e10700.txt PASS checker A bins=28002 price_boxes=3 min_pivot_floor_1e-15=18864870959 failed=0
+Bplus e10700.txt PASS B minimum normalized pivot 0.00001900947739, failed boxes 0 of 84006
+Aminus e10700.txt PASS checker A bins=28002 price_boxes=3 min_pivot_floor_1e-15=18864870959 failed=0
+Bminus e10700.txt PASS B minimum normalized pivot 0.00001900947739, failed boxes 0 of 84006
+Aplus e10850.txt PASS checker A bins=28002 price_boxes=3 min_pivot_floor_1e-15=17959457331 failed=0
+Bplus e10850.txt PASS B minimum normalized pivot 0.00001807958250, failed boxes 0 of 84006
+Aminus e10850.txt PASS checker A bins=28002 price_boxes=3 min_pivot_floor_1e-15=17959457331 failed=0
+Bminus e10850.txt PASS B minimum normalized pivot 0.00001807958250, failed boxes 0 of 84006
+Aplus e9000.txt PASS checker A bins=28002 price_boxes=10 min_pivot_floor_1e-15=98285984840 failed=0
+Bplus e9000.txt PASS B minimum normalized pivot 0.00010012779741, failed boxes 0 of 280020
+Aminus e9000.txt PASS checker A bins=28002 price_boxes=10 min_pivot_floor_1e-15=98285984840 failed=0
+Bminus e9000.txt PASS B minimum normalized pivot 0.00010012779741, failed boxes 0 of 280020
+Aplus e9500.txt PASS checker A bins=28002 price_boxes=6 min_pivot_floor_1e-15=68803910551 failed=0
+Bplus e9500.txt PASS B minimum normalized pivot 0.00007054284482, failed boxes 0 of 168012
+Aminus e9500.txt PASS checker A bins=28002 price_boxes=6 min_pivot_floor_1e-15=68803910551 failed=0
+Bminus e9500.txt PASS B minimum normalized pivot 0.00007054284482, failed boxes 0 of 168012
+Aplus e9800.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=60553107402 failed=0
+Bplus e9800.txt PASS B minimum normalized pivot 0.00006071001976, failed boxes 0 of 112008
+Aminus e9800.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=60553107402 failed=0
+Bminus e9800.txt PASS B minimum normalized pivot 0.00006071001976, failed boxes 0 of 112008
+Aplus e9900.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=44600809715 failed=0
+Bplus e9900.txt PASS B minimum normalized pivot 0.00004475474985, failed boxes 0 of 112008
+Aminus e9900.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=44600809715 failed=0
+Bminus e9900.txt PASS B minimum normalized pivot 0.00004475474985, failed boxes 0 of 112008
+Aplus l10000.txt PASS checker A bins=28002 price_boxes=10 min_pivot_floor_1e-15=2748168597 failed=0
+Bplus l10000.txt PASS B minimum normalized pivot 0.00000279199455, failed boxes 0 of 280020
+Aminus l10000.txt PASS checker A bins=28002 price_boxes=10 min_pivot_floor_1e-15=2748168597 failed=0
+Bminus l10000.txt PASS B minimum normalized pivot 0.00000279199455, failed boxes 0 of 280020
+Aplus l10030.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=3480486114 failed=0
+Bplus l10030.txt PASS B minimum normalized pivot 0.00000352386174, failed boxes 0 of 112008
+Aminus l10030.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=3480486114 failed=0
+Bminus l10030.txt PASS B minimum normalized pivot 0.00000352386174, failed boxes 0 of 112008
+Aplus l10060.txt PASS checker A bins=28002 price_boxes=9 min_pivot_floor_1e-15=10296608671 failed=0
+Bplus l10060.txt PASS B minimum normalized pivot 0.00001036563944, failed boxes 0 of 252018
+Aminus l10060.txt PASS checker A bins=28002 price_boxes=9 min_pivot_floor_1e-15=10296608671 failed=0
+Bminus l10060.txt PASS B minimum normalized pivot 0.00001036563944, failed boxes 0 of 252018
+Aplus l10200.txt PASS checker A bins=28002 price_boxes=6 min_pivot_floor_1e-15=29866434680 failed=0
+Bplus l10200.txt PASS B minimum normalized pivot 0.00003011143296, failed boxes 0 of 168012
+Aminus l10200.txt PASS checker A bins=28002 price_boxes=6 min_pivot_floor_1e-15=29866434680 failed=0
+Bminus l10200.txt PASS B minimum normalized pivot 0.00003011143296, failed boxes 0 of 168012
+Aplus l10500.txt PASS checker A bins=28002 price_boxes=10 min_pivot_floor_1e-15=52306801734 failed=0
+Bplus l10500.txt PASS B minimum normalized pivot 0.00005248019073, failed boxes 0 of 280020
+Aminus l10500.txt PASS checker A bins=28002 price_boxes=10 min_pivot_floor_1e-15=52306801734 failed=0
+Bminus l10500.txt PASS B minimum normalized pivot 0.00005248019073, failed boxes 0 of 280020
+Aplus l9000.txt PASS checker A bins=28002 price_boxes=16 min_pivot_floor_1e-15=41976645960 failed=0
+Bplus l9000.txt PASS B minimum normalized pivot 0.00004377784780, failed boxes 0 of 448032
+Aminus l9000.txt PASS checker A bins=28002 price_boxes=16 min_pivot_floor_1e-15=41976645960 failed=0
+Bminus l9000.txt PASS B minimum normalized pivot 0.00004377784780, failed boxes 0 of 448032
+Aplus l9800.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=13331493470 failed=0
+Bplus l9800.txt PASS B minimum normalized pivot 0.00001405782036, failed boxes 0 of 112008
+Aminus l9800.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=13331493470 failed=0
+Bminus l9800.txt PASS B minimum normalized pivot 0.00001405782036, failed boxes 0 of 112008
+Aplus l9950.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=4842998031 failed=0
+Bplus l9950.txt PASS B minimum normalized pivot 0.00000491957764, failed boxes 0 of 112008
+Aminus l9950.txt PASS checker A bins=28002 price_boxes=4 min_pivot_floor_1e-15=4842998031 failed=0
+Bminus l9950.txt PASS B minimum normalized pivot 0.00000491957764, failed boxes 0 of 112008
+PASS two independent conditional CDF and charge integrations
+PASS B minus credit >= 1436335587 cost <= 1415158433 gap >= 21177155 in units of 1e-12
+PASS B plus credit >= 1436335587 cost <= 1398380494 gap >= 37955094 in units of 1e-12
+PASS B coefficient upper bounds, 1e-9 units: 1283120112 1629996283
+PASS B independently confirms the rate table

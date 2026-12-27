@@ -1,0 +1,9 @@
+$ python3 -B code/small_changes/log_check.py
+endpoint 104044 policy segments 191772
+endpoint 104044 mean clearing sign passed
+endpoint 104049 policy segments 196629
+endpoint 104049 mean clearing sign passed
+stationary probability at or above 39.8 below 105e-9
+state 0 minimum 4x minor and 4x determinant in 1e-14 units 455256134 89184863
+state 1 minimum 4x minor and 4x determinant in 1e-14 units 456156731 50440698
+expected cost < .298 < .32832

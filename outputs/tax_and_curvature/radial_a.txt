@@ -1,0 +1,12 @@
+endpoint 99900000000000
+curvature 2 bins 22000 minimum pivot and unused charge in 1e-14 units 56743401 129674437235
+endpoint 99950000000000
+curvature 3 bins 20000 minimum pivot and unused charge in 1e-14 units 23171452 159191232877
+endpoint 100100000000000
+curvature 2 bins 22000 minimum pivot and unused charge in 1e-14 units 128289587 140398539031
+tail 2 1 1 4 mean 4.847664599095171 demand 4.726096454377415 high tail [(35, 5.288095252265983e-07), (40, 1.31931997397591e-08), (45, 1.959979460369e-10), (50, 1.6738645436e-12)]
+tail 2 0 0 4 mean 4.607577568809619 demand 4.7268907563025255 high tail [(35, 2.003921938578194e-07), (40, 3.9650212808264e-09), (45, 4.48162922828e-11), (50, 2.482332046e-13)]
+cost and initial cost ceilings in 1e-8 units 24408805 1388148673
+endpoint 100050000000000
+curvature 3 bins 20000 minimum pivot and unused charge in 1e-14 units 19281219 147286768841
+cost and initial cost ceilings in 1e-8 units 29163231 2034032090

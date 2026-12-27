@@ -1,0 +1,17 @@
+$ python3 -B code/five_state/search.py
+Computed only. Alternating-sign cutoff in d, maximized over g=.030,...,.349.
+beta 0.96 a1 0.01 a2 a1/3 g 0.146 d 0.010031496
+beta 0.96 a1 0.04 a2 a1/3 g 0.132 d 0.007222892
+beta 0.96 a1 0.08 a2 a1/3 g 0.113 d 0.004506897
+beta 0.70 a1 0.01 a2 a1/3 g 0.153 d 0.016419262
+beta 0.70 a1 0.04 a2 a1/3 g 0.137 d 0.011487048
+beta 0.70 a1 0.08 a2 a1/3 g 0.117 d 0.006938228
+beta 0.50 a1 0.01 a2 a1/3 g 0.151 d 0.024399894
+beta 0.50 a1 0.04 a2 a1/3 g 0.133 d 0.016346659
+beta 0.50 a1 0.08 a2 a1/3 g 0.112 d 0.009432994
+beta 0.41 a1 0.01 a2 a1/3 g 0.145 d 0.028927910
+beta 0.41 a1 0.04 a2 a1/3 g 0.127 d 0.018753993
+beta 0.41 a1 0.08 a2 a1/3 g 0.105 d 0.010477089
+Selected separate trial beta .42 a1 .01 a2 .004 g .147 cutoff 0.028147272 trial .028137
+Paper 2 D 10.9875000 discount-implied T 1.0000 retained 0.9200000 vs required 0.0010000
+new five D 10.6482875 discount-implied T 21.2508 retained 0.1700051 vs required 0.0281370

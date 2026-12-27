@@ -1,0 +1,6 @@
+gamma 2 state 0 minimum 4x minor and 4x determinant in 1e-14 units 232567291 42091779
+gamma 2 state 1 minimum 4x minor and 4x determinant in 1e-14 units 395794785 31677163
+cost and initial cost ceilings in 1e-8 units 24688180 1388148673
+gamma 3 state 0 minimum 4x minor and 4x determinant in 1e-14 units 94917131 10390206
+gamma 3 state 1 minimum 4x minor and 4x determinant in 1e-14 units 89918854 4244256
+cost and initial cost ceilings in 1e-8 units 30142839 2034032090

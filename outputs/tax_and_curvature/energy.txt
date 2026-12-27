@@ -1,0 +1,1 @@
+PASS moving-path log comparison, 19 price rectangles, 187782 boxes visited.

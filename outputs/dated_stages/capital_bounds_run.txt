@@ -1,0 +1,7 @@
+$ python3 -B code/dated_stages/capital_bounds/run.py
+PASS: tangent estimate on [1,1.42]
+PASS: capital envelope on [1,1.42]
+PASS cap 1.22 for TFP multiplier in [.90,1.10]
+PASS cap 1.17 from 1.22 in 4 rounds, 100 predecessors and 240 joint-law comparisons
+PASS cap 1.15 from 1.17 in 8 rounds, 184 predecessors and 480 joint-law comparisons
+PASS cap 1.15 for TFP multiplier in [.95,1.10] at all dates and [.90,1.10] from t=120

@@ -1,0 +1,2 @@
+$ energy code/dated_stages/moving_paths/low1.txt code/dated_stages/moving_paths/fee1.txt 1 0
+PASS moving-path log comparison, 24 price rectangles, 262956 boxes visited.

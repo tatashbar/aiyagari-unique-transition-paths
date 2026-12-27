@@ -1,0 +1,2 @@
+$ python3 -B code/dated_stages/household_check.py code/dated_stages/moving_paths/high62.txt 62
+lower endpoint inequalities 7302 upper polynomial pieces 14252

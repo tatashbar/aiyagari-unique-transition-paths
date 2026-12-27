@@ -1,0 +1,9 @@
+$ python3 -B code/dated_stages/moving_paths/stages.py
+PASS stage 61 cells 96 max charge 24892615370421/25000000000000
+PASS upper household comparison 61
+PASS stage 62 cells 60 max charge 49505696183449/50000000000000
+PASS upper household comparison 62
+PASS stage 17 cells 27 max charge 39223716761/40000000000
+PASS stage 8 cells 9 max charge 97568256720339/100000000000000
+PASS stage 1 cells 24 max charge 196063781561/200000000000
+PASS 54 dated lower tables

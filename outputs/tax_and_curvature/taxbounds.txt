@@ -1,0 +1,13 @@
+tangent 1 1 71/50 87/100 cells 2
+direct ceiling 71/50 margin floor /1e14 4725208982742
+level 1 71/50 13/10 tests 13 minimum margin in 1e-14 units 448481580
+level 1 13/10 31/25 tests 24 minimum margin in 1e-14 units 448020334
+level 1 31/25 61/50 tests 48 minimum margin in 1e-14 units 447382905
+level 1 61/50 121/100 tests 36 minimum margin in 1e-14 units 447600161
+level 1 121/100 6/5 tests 33 minimum margin in 1e-14 units 447787158
+level 1 6/5 119/100 tests 62 minimum margin in 1e-14 units 447633322
+level 1 119/100 59/50 tests 59 minimum margin in 1e-14 units 447938130
+level 1 59/50 117/100 tests 83 minimum margin in 1e-14 units 447772661
+level 1 117/100 29/25 tests 135 minimum margin in 1e-14 units 447827870
+level 1 29/25 23/20 tests 315 minimum margin in 1e-14 units 447761446
+tax ceiling 23/20 verified

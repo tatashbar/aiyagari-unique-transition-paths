@@ -1,0 +1,4 @@
+$ python3 -B code/dated_stages/moving_paths/envelope.py
+PASS household bounds at 3651 knots
+PASS 27 closed price cells. Maximum averaged bound = 98060995891/100000000000
+PASS conversion from critical to stationary units

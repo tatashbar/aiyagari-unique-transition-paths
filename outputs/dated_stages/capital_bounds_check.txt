@@ -1,0 +1,7 @@
+$ python3 -B code/dated_stages/capital_bounds_check.py
+initial stock and prehistory comparisons passed
+positive tangent and 1.42 envelope passed
+zero lower wealth tests 33 minimum gap floor in 1e-14 units 446996576
+old stationary lower law built
+cap 61/50 to 117/100 stages 4 tests 100 CDF comparisons 480 minimum gap floor in 1e-14 units 315176
+cap 117/100 to 23/20 stages 8 tests 184 CDF comparisons 960 minimum gap floor in 1e-14 units 597396

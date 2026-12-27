@@ -1,0 +1,5 @@
+$ python3 -B code/five_state/stationary_check.py
+R in [28137,51449]/1000000: 28 leaves, maximum depth 15
+R in [51449,51451]/1000000: 1 leaves, maximum depth 0
+R in [51451,80000]/1000000: 29 leaves, maximum depth 16
+PASS: unique stationary clearing at 1029/20000.

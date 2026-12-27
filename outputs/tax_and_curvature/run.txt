@@ -1,0 +1,23 @@
+python3 -B code/tax_and_curvature/run.py
+bounds3 407.67 s
+bounds2 144.41 s
+taxbounds 105.70 s
+corridor 77.70 s
+tax_corridor 16.06 s
+radial_b 186.58 s
+radial_a 142.36 s
+g2b 175.88 s
+g2a 75.03 s
+g3a 107.16 s
+g3b 73.20 s
+householdsA 14.44 s
+householdsB 18.55 s
+energy 8.84 s
+independent 34.22 s
+coverage 0.36 s
+margin_a 0.41 s
+margin_b 0.39 s
+3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]
+Windows-10-10.0.26300-SP0
+g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+Total 409.16 s

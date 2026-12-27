@@ -1,0 +1,7 @@
+$ python3 -B code/small_changes/curvature_check.py
+gamma 2 state 0 minimum 4x minor and 4x determinant in 1e-14 units 495828572 91330754
+gamma 2 state 1 minimum 4x minor and 4x determinant in 1e-14 units 473533641 43077847
+gamma 2 expected cost ceiling in 1e-8 units 32138673 versus gain 216/625
+gamma 3 state 0 minimum 4x minor and 4x determinant in 1e-14 units 155342903 18696437
+gamma 3 state 1 minimum 4x minor and 4x determinant in 1e-14 units 141578758 21317072
+gamma 3 expected cost ceiling in 1e-8 units 33456590 versus gain 216/625

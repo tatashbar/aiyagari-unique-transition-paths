@@ -1,0 +1,2 @@
+PASS household bounds at 3651 knots
+PASS 19 closed price cells. Maximum averaged bound = 5406898129/5456000000

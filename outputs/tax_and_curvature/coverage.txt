@@ -1,0 +1,5 @@
+PASS tax: z0 in (1.075,1.079), all dates [1,1.15]^2, 19 cells
+PASS g2a: x0=y0=s, all dates |x-1|<=1e-6, y-1 in [-7/200,6/25], 55 adjacent closed cells
+PASS g2b: x0=y0=s, all dates |x-1|<=1e-6, y-1 in [-7/200,6/25], 55 adjacent closed cells
+PASS g3a: x0=y0=s, all dates |x-1|<=1e-6, y-x in [-7/125,343/1000], 41 adjacent closed cells
+PASS g3b: x0=y0=s, all dates |x-1|<=1e-6, y-x in [-7/125,343/1000], 50 adjacent closed cells

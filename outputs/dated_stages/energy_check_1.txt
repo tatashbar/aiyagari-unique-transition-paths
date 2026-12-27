@@ -1,0 +1,25 @@
+$ energy_check code/dated_stages/moving_paths/low1.txt code/dated_stages/moving_paths/fee1.txt 1
+box 1 cumulative leaves 9236 charge ceiling [1e-12] 969895351853
+box 2 cumulative leaves 18698 charge ceiling [1e-12] 967542405263
+box 3 cumulative leaves 27656 charge ceiling [1e-12] 949432549240
+box 4 cumulative leaves 36459 charge ceiling [1e-12] 952129982410
+box 5 cumulative leaves 69954 charge ceiling [1e-12] 980318907805
+box 6 cumulative leaves 100650 charge ceiling [1e-12] 943361324080
+box 7 cumulative leaves 129686 charge ceiling [1e-12] 947959805510
+box 8 cumulative leaves 156765 charge ceiling [1e-12] 966536486925
+box 9 cumulative leaves 182947 charge ceiling [1e-12] 976422226775
+box 10 cumulative leaves 213398 charge ceiling [1e-12] 946887965660
+box 11 cumulative leaves 238050 charge ceiling [1e-12] 932842523160
+box 12 cumulative leaves 266382 charge ceiling [1e-12] 977252520185
+box 13 cumulative leaves 275977 charge ceiling [1e-12] 967430432495
+box 14 cumulative leaves 285884 charge ceiling [1e-12] 976803894423
+box 15 cumulative leaves 293898 charge ceiling [1e-12] 935366317680
+box 16 cumulative leaves 302589 charge ceiling [1e-12] 939616401465
+box 17 cumulative leaves 324827 charge ceiling [1e-12] 938216272730
+box 18 cumulative leaves 349535 charge ceiling [1e-12] 932767546160
+box 19 cumulative leaves 456616 charge ceiling [1e-12] 935162814380
+box 20 cumulative leaves 553479 charge ceiling [1e-12] 941956373000
+box 21 cumulative leaves 674805 charge ceiling [1e-12] 941624610880
+box 22 cumulative leaves 780173 charge ceiling [1e-12] 903537980440
+box 23 cumulative leaves 868483 charge ceiling [1e-12] 907848003810
+box 24 cumulative leaves 952763 charge ceiling [1e-12] 911161401950

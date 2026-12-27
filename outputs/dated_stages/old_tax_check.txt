@@ -1,0 +1,11 @@
+$ python3 -B code/dated_stages/old_tax_check.py
+tax 1/10
+lower endpoint inequalities 15602 upper polynomial pieces 30181
+CDF comparisons passed 61/50 480
+CDF comparisons passed 117/100 960
+tax 1/5
+lower endpoint inequalities 15602 upper polynomial pieces 30185
+CDF comparisons passed 61/50 480
+CDF comparisons passed 117/100 960
+tax 9/25
+lower endpoint inequalities 15602 upper polynomial pieces 30191

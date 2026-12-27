@@ -1,0 +1,5 @@
+PASS lower tangent for x<1, entry into Section 14 envelope and consumption floor
+PASS Section 14.1 tangent on [1,1.42] and entry cap
+PASS forcing x<1.32 in 9 steps
+PASS x_next < 1.023 + .92*(x-1)
+PASS x_next < 1.018 (below 1) or 1.019 (above) + .92*(x-1)

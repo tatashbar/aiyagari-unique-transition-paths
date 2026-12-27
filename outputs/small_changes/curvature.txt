@@ -1,0 +1,7 @@
+$ python3 -B code/small_changes/curvature.py
+curvature 2 bins 22000 minimum pivot and unused charge in 1e-14 units 114673538 135102088105
+tail 2 1 1 4 mean 4.847664599095171 demand 4.726096454377415 high tail [(35, 5.288095252265983e-07), (40, 1.31931997397591e-08), (45, 1.959979460369e-10), (50, 1.6738645436e-12)]
+expected cost upper bound in 1e-8 units 32134809 gain .3456
+curvature 3 bins 20000 minimum pivot and unused charge in 1e-14 units 32960545 153260218795
+upper mass, low bin 303526792866742895343/10000000000000000000000
+expected cost upper bound in 1e-8 units 33455459 gain .3456

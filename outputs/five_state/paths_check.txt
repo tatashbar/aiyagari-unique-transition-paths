@@ -1,0 +1,38 @@
+$ python3 -B code/five_state/paths_check.py
+Losses and percent bounds in units 10^-11
+cycle: ratio/lip ceilings in ppm 1 1
+base A ratio/lip ceilings in ppm 43 663839
+scaled loss (14127468691184, 14127468769306)
+base B ratio/lip ceilings in ppm 44 663839
+scaled loss (14190754973028, 14190755046389)
+B to A, percent (44796562468, 44796669940)
+transfer A ratio/lip ceilings in ppm 43 663839
+scaled loss (14127428479747, 14127428557868)
+transfer B ratio/lip ceilings in ppm 44 663839
+scaled loss (14190792818854, 14190792892215)
+B to A, percent (44851942253, 44852049726)
+small A ratio/lip ceilings in ppm 43 663839
+scaled loss (14131284677126, 14131284755248)
+small B ratio/lip ceilings in ppm 44 663839
+scaled loss (14194571125593, 14194571198953)
+B to A, percent (44784583597, 44784691040)
+1 A ratio/lip ceilings in ppm 43 663839
+scaled loss (14165472843758, 14165472921884)
+1 B ratio/lip ceilings in ppm 44 663839
+scaled loss (14228760779931, 14228760853296)
+B to A, percent (44677546875, 44677654065)
+5 A ratio/lip ceilings in ppm 43 663839
+scaled loss (14314104948603, 14314105026749)
+5 B ratio/lip ceilings in ppm 44 663839
+scaled loss (14377399249115, 14377399322498)
+B to A, percent (44218078775, 44218184875)
+10 A ratio/lip ceilings in ppm 43 663839
+scaled loss (14492612251342, 14492612329510)
+10 B ratio/lip ceilings in ppm 44 663839
+scaled loss (14555913985560, 14555914058964)
+B to A, percent (43678568508, 43678673329)
+transfer A percent (28408083, 28518678)
+transfer B percent (-26720978, -26617587)
+TFP +0.1% vs stationary A percent (29809354913, 29809410361)
+TFP +0.1% vs stationary B percent (-14908513363, -14908461758)
+PASS

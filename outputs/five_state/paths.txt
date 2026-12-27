@@ -1,0 +1,38 @@
+$ python3 -B code/five_state/paths.py
+cycle ppm ceilings 1 1
+cycle ppm ceilings 1 1
+base A ppm ceilings 24 663839
+L scaled goods [1412746869806,1412746876243] / 10^10
+base B ppm ceilings 24 663839
+L scaled goods [1419075497931,1419075504010] / 10^10
+B to A percent [4479657181,4479666060] / 10^10
+transfer A ppm ceilings 24 663839
+L scaled goods [1412742848662,1412742855100] / 10^10
+transfer B ppm ceilings 24 663839
+L scaled goods [1419079282513,1419079288594] / 10^10
+B to A percent [4485195159,4485204039] / 10^10
+1 A ppm ceilings 24 663839
+L scaled goods [1416547285064,1416547291500] / 10^10
+1 B ppm ceilings 24 663839
+L scaled goods [1422876078622,1422876084701] / 10^10
+B to A percent [4467755619,4467764475] / 10^10
+5 A ppm ceilings 24 663839
+L scaled goods [1431410495548,1431410501987] / 10^10
+5 B ppm ceilings 24 663839
+L scaled goods [1437739925540,1437739931621] / 10^10
+B to A percent [4421808800,4421817565] / 10^10
+10 A ppm ceilings 24 663839
+L scaled goods [1449261225823,1449261232263] / 10^10
+10 B ppm ceilings 24 663839
+L scaled goods [1455591399185,1455591405267] / 10^10
+B to A percent [4367857762,4367866422] / 10^10
+small A ppm ceilings 24 663839
+L scaled goods [1413128468401,1413128474837] / 10^10
+small B ppm ceilings 24 663839
+L scaled goods [1419457113188,1419457119267] / 10^10
+B to A percent [4478459294,4478468170] / 10^10
+policy percent [2841782,2850894] / 10^10
+policy percent [-2671212,-2662644] / 10^10
+TFP +0.1% vs constant path, percent [2980935980,2980940548] / 10^10
+TFP +0.1% vs constant path, percent [-1490850894,-1490846618] / 10^10
+PASS

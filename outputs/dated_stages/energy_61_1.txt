@@ -1,0 +1,2 @@
+$ energy code/dated_stages/moving_paths/high61.txt code/dated_stages/moving_paths/fee61.txt 61 1
+PASS moving-path log comparison, 96 price rectangles, 545286 boxes visited.
