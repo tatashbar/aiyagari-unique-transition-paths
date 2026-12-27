@@ -1,0 +1,16 @@
+PASS threshold -1
+PASS threshold 96
+PASS threshold 64
+PASS threshold 32
+PASS threshold 16
+PASS threshold 8
+PASS threshold 4
+PASS threshold 0
+PASS law -1
+PASS law 0
+PASS law 4
+PASS law 8
+PASS law 16
+PASS law 32
+PASS law 64
+PASS law 96

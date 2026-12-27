@@ -1,0 +1,4 @@
+station 0 gap -1.06546787199e-06
+station 3 gap 1.35335421226e-06
+station 1 gap -1.87548585963e-06
+station 2 gap 2.16342532617e-06

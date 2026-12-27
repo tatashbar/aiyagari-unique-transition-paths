@@ -1,0 +1,2 @@
+1 finite norm 4.147135334e-05 call gap 1.154539093e-05 total 6.380607729e-05
+2 finite norm 4.11828333e-05 call gap 1.175389575e-05 total 6.428890627e-05

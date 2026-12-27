@@ -7,17 +7,20 @@ Run from the top folder of the repository:
     python3 code/verify.py small_changes   # one group
 
 The command needs Python 3.11 or later with assertions enabled and GNU `g++` with C++20 and static libraries. It writes
-each output to `outputs/<group>/` and stops at the first failed check. The tables in the `.txt` and `.witness` files and
+each output to `outputs/<group>/` and stops at the first failed check. The group `risk_aversion_two` writes its single logs to `code/risk_aversion_two/results/` and only its screen output to `outputs/`. The tables in the `.txt` and `.witness` files and
 in `centers.json` are proposals that were found numerically. The proofs use only the inequalities that the programs
-check. Without the fetched files the repository is about 23 MB, and its zip a little under 10 MB. "Second" marks a separately written program that reads the same tables.
+check. Without the fetched files the repository is about 26 MB, and its zip about
+11 MB. Two tables of trial paths in `risk_aversion_two/w1/` (15 MB) are not stored; the command writes them. "Second" marks a separately written program that reads the same tables.
 
 | Folder | Statement of the paper | Programs |
 |---|---|---|
 | `scaled/` | Theorems 4 and 5 (productivity changes at log utility, convergence) | see `scaled/README.md` |
 | `dated_stages/` | Theorem 6 (repeal of a tax; second proof for productivity) | below |
 | `tax_and_curvature/` | Theorem 7 (introduction of a 10 percent tax), Theorem 8 (explicit range at risk aversion two and three) | see `tax_and_curvature/README.md` |
+| `risk_aversion_two/` | Theorem 9 (productivity changes of up to ten percent at risk aversion two) | see `risk_aversion_two/README.md` |
+| `risk_aversion_three/` | Theorem 10 (productivity changes of one percent at risk aversion three) | see `risk_aversion_three/README.md` |
 | `small_changes/` | Theorem 2, Proposition 3 | below |
-| `five_state/` | Theorem 9, welfare figures of Section 14 | below |
+| `five_state/` | Theorem 11, welfare figures of Section 16 | below |
 | `paper2_inputs/` | Tables and programs of Paper 2, fetched by `fetch_paper2_inputs.py` and read by `small_changes/` and `tax_and_curvature/` | |
 
 Theorem 3 and Propositions 1, 2 and 4 need no program.

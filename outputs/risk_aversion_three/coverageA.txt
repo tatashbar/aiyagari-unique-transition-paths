@@ -1,0 +1,7 @@
+PASS 0 86 rectangles, upper/1e9 870110755
+PASS 4 85 rectangles, upper/1e9 886701102
+PASS 8 84 rectangles, upper/1e9 930638536
+PASS 16 84 rectangles, upper/1e9 933641105
+PASS 32 83 rectangles, upper/1e9 803710238
+PASS 64 82 rectangles, upper/1e9 779085662
+PASS 96 82 rectangles, upper/1e9 792133186

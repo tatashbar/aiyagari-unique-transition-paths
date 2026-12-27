@@ -1,0 +1,7 @@
+PASS corridor conversion, slack bound, series remainders
+PASS epoch 0 8 x 77 closed rectangles
+PASS epoch 4 8 x 77 closed rectangles
+PASS epoch 8 8 x 77 closed rectangles
+PASS epoch 16 8 x 77 closed rectangles
+PASS epoch 32 8 x 77 closed rectangles
+PASS epoch 64 8 x 77 closed rectangles

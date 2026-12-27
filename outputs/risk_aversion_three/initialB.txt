@@ -1,0 +1,13 @@
+Scale 984 994 bound 21.519671533
+Scale 994 1004 bound 21.439105320
+Scale 1004 1014 bound 21.359585015
+Scale 1014 1016 bound 21.148427707
+Initial B <= 21.519671533
+epoch 0 E mu <= 0.254673221 increasing 0.237347565 decreasing 0.017325656
+epoch 4 E mu <= 0.255852006 increasing 0.238158180 decreasing 0.017693826
+epoch 8 E mu <= 0.257348272 increasing 0.239303676 decreasing 0.018044596
+epoch 16 E mu <= 0.258593093 increasing 0.240433659 decreasing 0.018159434
+epoch 32 E mu <= 0.259018547 increasing 0.240902113 decreasing 0.018116434
+epoch 64 E mu <= 0.258707489 increasing 0.240821201 decreasing 0.017886288
+epoch 96 E mu <= 0.262516674 increasing 0.244791675 decreasing 0.017724999
+Worst charge <= 0.262516674

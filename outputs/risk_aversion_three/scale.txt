@@ -1,0 +1,5 @@
+direct 68186 millionths
+mesh 28525 millionths
+up -15494 millionths
+lower -21434 millionths
+PASS scale coverage, priced dates and budgets

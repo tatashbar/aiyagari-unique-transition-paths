@@ -1,0 +1,8 @@
+PASS stationary conversion, growth and slack bounds
+PASS epoch 0 rectangles 86
+PASS epoch 4 rectangles 85
+PASS epoch 8 rectangles 84
+PASS epoch 16 rectangles 84
+PASS epoch 32 rectangles 83
+PASS epoch 64 rectangles 82
+PASS epoch 96 rectangles 82

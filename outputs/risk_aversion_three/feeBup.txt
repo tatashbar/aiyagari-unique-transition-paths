@@ -1,0 +1,24 @@
+Scale 861 871 bound 25.241059518
+Scale 871 881 bound 25.111292893
+Scale 881 891 bound 24.983551019
+Scale 891 901 bound 24.857750169
+Scale 901 911 bound 24.733837923
+Scale 911 921 bound 24.611764483
+Scale 921 931 bound 24.491480274
+Scale 931 941 bound 24.372938851
+Scale 941 951 bound 24.256099987
+Scale 951 961 bound 24.140916061
+Scale 961 971 bound 24.027345774
+Scale 971 981 bound 23.915358953
+Scale 981 991 bound 23.804908181
+Scale 991 1000 bound 23.677593196
+Initial B <= 25.241059518
+epoch 0 E mu <= 0.260367429 increasing 0.239484825 decreasing 0.020882604
+epoch 4 E mu <= 0.269526656 increasing 0.246781022 decreasing 0.022745634
+epoch 8 E mu <= 0.282415088 increasing 0.258345788 decreasing 0.024069300
+epoch 16 E mu <= 0.295373575 increasing 0.271303558 decreasing 0.024070017
+epoch 32 E mu <= 0.299309164 increasing 0.276169263 decreasing 0.023139901
+epoch 64 E mu <= 0.296129086 increasing 0.275325361 decreasing 0.020803725
+epoch 96 E mu <= 0.290772619 increasing 0.271222119 decreasing 0.019550500
+Worst charge <= 0.299309164
+Broad diagnostic only

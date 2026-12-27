@@ -1,0 +1,26 @@
+PASS 0 86 rectangles, upper/1e9 870110755
+PASS 4 85 rectangles, upper/1e9 886701102
+PASS 8 84 rectangles, upper/1e9 930638536
+PASS 16 84 rectangles, upper/1e9 933641105
+PASS 32 83 rectangles, upper/1e9 803710238
+PASS 64 82 rectangles, upper/1e9 779085662
+PASS 96 82 rectangles, upper/1e9 792133186
+PASS stationary conversion, growth and slack bounds
+PASS epoch 0 rectangles 86
+PASS epoch 4 rectangles 85
+PASS epoch 8 rectangles 84
+PASS epoch 16 rectangles 84
+PASS epoch 32 rectangles 83
+PASS epoch 64 rectangles 82
+PASS epoch 96 rectangles 82
+A B 21.53407580767 M 0.26256390959911 rival 0.933641105
+B B 21.519671533 M 0.262516674 rival 0.904886438
+direct 2 6.428890627e-05 6.6602836e-05
+mesh 129 8.578801824e-05 8.8291452e-05
+mid 128 8.577859182e-05 8.8280587e-05
+outer 6 7.169201439e-05 7.7844291e-05
+direct budget 0.06818692307692308
+mesh budget 0.02852501407380013
+up budget -0.015493369244391972
+lower budget -0.021433942380671277
+PASS

@@ -1,0 +1,21 @@
+tangent 2 89/100 1 47/50 cells 1
+tangent 2 1 5 9/10 cells 8
+tangent 2 1 2 913/1000 cells 10
+tangent 2 1 7/5 917/1000 cells 5
+tangent 2 1 32/25 23/25 cells 9
+curvature 2 first ceiling at 5
+level 2 5 3 tests 23 minimum margin in 1e-14 units 470943791
+level 2 3 5/2 tests 11 minimum margin in 1e-14 units 468143066
+level 2 5/2 2 tests 20 minimum margin in 1e-14 units 466616338
+level 2 2 9/5 tests 14 minimum margin in 1e-14 units 466566175
+level 2 9/5 33/20 tests 20 minimum margin in 1e-14 units 466509240
+level 2 33/20 31/20 tests 32 minimum margin in 1e-14 units 466007528
+level 2 31/20 147/100 tests 61 minimum margin in 1e-14 units 465322272
+level 2 147/100 7/5 tests 113 minimum margin in 1e-14 units 465242256
+level 2 7/5 27/20 tests 164 minimum margin in 1e-14 units 464949260
+level 2 27/20 33/25 tests 194 minimum margin in 1e-14 units 465056171
+level 2 33/25 13/10 tests 211 minimum margin in 1e-14 units 465307397
+level 2 13/10 129/100 tests 165 minimum margin in 1e-14 units 465096025
+level 2 129/100 32/25 tests 265 minimum margin in 1e-14 units 465108507
+level 2 32/25 127/100 tests 387 minimum margin in 1e-14 units 465004658
+verified final ceiling 2 127/100

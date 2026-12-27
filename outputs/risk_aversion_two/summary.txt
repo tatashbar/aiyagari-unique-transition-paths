@@ -1,0 +1,18 @@
+band 1 direct normalized lower margin > 95535873 billionths
+band 1 mesh normalized lower margin > 38695634 billionths
+band 1 global shares <= 344153/500000 1305963259/2000000000 B rectangles 3696
+band 2 direct normalized lower margin > 76517086 billionths
+band 2 mesh normalized lower margin > 22509211 billionths
+band 2 global shares <= 328983/500000 6075838977/10000000000 B rectangles 3168
+band 3 direct normalized lower margin > 89477649 billionths
+band 3 mesh normalized lower margin > 28512034 billionths
+band 3 global shares <= 122839/125000 4513957283/5000000000 B rectangles 12220
+band 4 direct normalized lower margin > 76721430 billionths
+band 4 mesh normalized lower margin > 22289154 billionths
+band 4 global shares <= 957923/1000000 8489393149/10000000000 B rectangles 4752
+All dated and global B price intervals covered, including the frozen tails.
+direct 4 max A (up to 1e-12) 92496985 max B 92006901 trillionths
+center 993 max A (up to 1e-12) 184947976 max B 164993218 trillionths
+mid 992 max A (up to 1e-12) 184932287 max B 164973277 trillionths
+Verified scale union in trillionths 861520000000 1179120000000
+PASS 1.05, [0.95,1.05], [0.90,1.10]

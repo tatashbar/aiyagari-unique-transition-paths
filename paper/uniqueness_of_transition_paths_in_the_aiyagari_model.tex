@@ -19,13 +19,13 @@
 \makeatother
 \title{\vspace{-3em}{\normalsize Uniqueness and Dynamics in the Aiyagari Model --- Research Series, Paper 4\thanks{This paper is Paper~4 of the research series \emph{Uniqueness and Dynamics in the Aiyagari Model}. All four papers of the series are work in progress; for the most recent version of each, readers should check its GitHub repository: Paper~1, \emph{A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence}; Paper~2, \emph{A Unique Steady State Does Not Determine the Future in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}; Paper~3, \emph{Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}; Paper~4, \emph{Uniqueness of Transition Paths in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-transition-paths}.}}\\[1.2ex] Uniqueness of Transition Paths in the Aiyagari Model\\[.6ex] {\large Productivity Shocks and Capital Income Tax Reforms\\ in a Heterogeneous-Agent Economy with Incomplete Markets}}
 \author{Tohid Atashbar\thanks{ORCID 0009-0006-9907-2777. The views expressed in this paper are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 1.0, 27 December 2026\\[1.2ex] {\normalsize This is ongoing work. For the most recent version, check \url{https://github.com/tatashbar/aiyagari-unique-transition-paths}.}}
+\date{Version 1.1, 27 December 2026\\[1.2ex] {\normalsize This is ongoing work. For the most recent version, check \url{https://github.com/tatashbar/aiyagari-unique-transition-paths}.}}
 \begin{document}
 \lefthyphenmin=2 \righthyphenmin=3
 \maketitle
 
 \begin{abstract}
-\noindent Does a policy reform lead to exactly one transition path? We study perfect-foresight transitions after a permanent and unanticipated change in the Aiyagari model, with heterogeneous agents, incomplete markets and capital. In a two-state annual economy with log utility, exactly one equilibrium path starts from the old stationary distribution after a productivity change between $-15.3\%$ and $+11.9\%$, after the repeal of a capital income tax of $10$ or $20$ percent, and after the introduction of a tax of exactly $10$ percent. We impose no terminal condition. For productivity changes between $-1.8\%$ and $+2.1\%$ we prove convergence to the new steady state; for larger changes and for these tax reforms it is open. At risk aversion one, two and three, sufficiently small changes of productivity, or of a tax near zero, give exactly one path, which converges geometrically. In a five-state economy with extreme parameters, not a calibration, at least two paths follow a productivity increase, and an increase of $0.1$ percent raises ex ante welfare on one and lowers it on the other, against the old stationary allocation. These proofs are computer-assisted. This is Paper~4 of the series ``Uniqueness and Dynamics in the Aiyagari Model'', which has four papers; the footnote on page~1 lists them with their repositories. The paper has not yet been peer reviewed.
+\noindent Does a policy reform lead to exactly one transition path? We study perfect-foresight transitions after a permanent and unanticipated change in the Aiyagari model, with heterogeneous agents, incomplete markets and capital. In a two-state annual economy with log utility, exactly one equilibrium path starts from the old stationary distribution after a productivity change between $-15.3\%$ and $+11.9\%$, after the repeal of a capital income tax of $10$ or $20$ percent, and after the introduction of a tax of exactly $10$ percent. We impose no terminal condition. For productivity changes between $-1.8\%$ and $+2.1\%$ we prove convergence to the new steady state; for larger changes at log utility and for these tax reforms it is open. In the same economy exactly one path follows a productivity change of up to $10$ percent in either direction at risk aversion exactly two, and of up to one percent at risk aversion exactly three. It converges to the new steady state, and we prove no rate. At risk aversion one, two and three, sufficiently small changes of productivity, or of a tax near zero, give exactly one path, which converges geometrically. In a five-state economy with extreme parameters, not a calibration, at least two paths follow a productivity increase, and an increase of $0.1$ percent raises ex ante welfare on one and lowers it on the other, against the old stationary allocation. These proofs are computer-assisted. This is Paper~4 of the series ``Uniqueness and Dynamics in the Aiyagari Model'', which has four papers; the footnote on page~1 lists them with their repositories. The paper has not yet been peer reviewed.
 \end{abstract}
 
 \noindent\textbf{JEL:} D52, E21, E32, H24. \quad \textbf{Keywords:} Aiyagari model, incomplete markets, heterogeneous agents, transition path, perfect foresight, productivity, capital income tax.
@@ -49,13 +49,15 @@ The exact range is $1.297^{-16/25}\le A\le.838^{-16/25}$. If in addition $.9817\
 No terminal condition is imposed: the statement excludes every other path, whether or not it converges.
 \end{theorem}
 
-\noindent Convergence is open for productivity changes outside the smaller range and for all three tax reforms. For the introduction of a tax, the rate is $10$ percent and no other. The proofs do not cover rates between zero and $10$ percent, except for rates that are sufficiently small in the sense of the next theorem.
+\noindent At log utility convergence is open for productivity changes outside the smaller range and for all three tax reforms. For the introduction of a tax, the rate is $10$ percent and no other. The proofs do not cover rates between zero and $10$ percent, except for rates that are sufficiently small in the sense of the next theorem.
 
 \begin{theorem}[Small changes; computer-assisted]\label{thm:small}
 Take the annual benchmark with relative risk aversion $\gamma\in\{1,2,3\}$. There is a number $\epsilon>0$ with the following property. Start at the old stationary distribution and either change the tax between any two rates in $[0,\epsilon)$, or multiply productivity at zero tax by any number in $(1-\epsilon,1+\epsilon)$. Then both economies have a unique stationary equilibrium, and there is exactly one perfect-foresight equilibrium path. Capital, prices and the joint distribution converge geometrically to the new steady state. For the distribution, distance is the mean absolute difference in wealth under a coupling with common labor states.
 \end{theorem}
 
-\noindent The theorem gives no value of $\epsilon$. At risk aversion two and three, Section~\ref{g2:sec} gives an explicit range of productivity changes for which exactly one path exists. It is minute: the changes are a few parts in a billion. At risk aversion two and three nothing is proved here about uniqueness for changes of ordinary size.
+\noindent The theorem gives no value of $\epsilon$. At risk aversion two and three, Section~\ref{g2:sec} gives an explicit range of productivity changes for which exactly one path exists. It is minute: the changes are a few parts in a billion. The next two results, proved by a different argument, cover productivity changes of ordinary size at these two values.
+
+\paragraph{Productivity changes of ordinary size at risk aversion two and three.} Theorem~\ref{ra2:thm} in Section~\ref{ra2:sec} treats relative risk aversion exactly two. In the annual benchmark at zero tax, start from the stationary joint distribution before the change and multiply productivity permanently and without warning by any factor $A\in[.90,1.10]$. Then exactly one perfect-foresight equilibrium path exists, and capital and the joint distribution converge to the new steady state. Theorem~\ref{ra3:thm} in Section~\ref{ra3:sec} gives the same conclusion at relative risk aversion exactly three for $A\in[1.016^{-16/25},.984^{-16/25}]$, which contains $[.989893,1.010376]$ and so a change of one percent in either direction. Both theorems are computer-assisted, impose no terminal condition and give no rate of convergence. They hold for this calibration and for these two values of risk aversion. Values between one and two, between two and three and above three are not covered, larger changes at risk aversion three are not decided, and no tax change of ordinary size is covered at risk aversion two or three.
 
 \begin{theorem}[Existence and bounds for specified changes]\label{thm:specified}
 Take any of the seventeen earnings processes of Section~\ref{app:grid} with $(\beta,\alpha,\delta)=(.96,.36,.08)$, relative risk aversion $1\le\gamma\le5$, and any of the following permanent and unanticipated changes: the tax on net capital income moves from zero to $10$, $20$ or $36$ percent, or from any of these rates to zero; or productivity at zero tax is multiplied by $1\pm.01$, $1\pm.05$ or $1\pm.10$. A stationary equilibrium exists before and after the change, and from every stationary distribution of the old economy there is at least one perfect-foresight equilibrium. Let $K_R$ be the stock at which the discounted after-tax return of the new economy equals one, and $M$ the largest stock that the new technology can maintain. Every such path satisfies
@@ -67,7 +69,7 @@ For each fixed initial distribution and change there are $\eta>0$ and a finite $
 
 \noindent This theorem is proved without a computer. It gives no value of $N$ or $\eta$, and it does not say how many paths there are.
 
-\paragraph{What is decided and what is not.} Table~\ref{tab:cases} counts the changes of Theorem~\ref{thm:specified} at the five integer values of risk aversion. Of $1{,}020$ cases, exactly one path is proved in nine, all of them in the two-state benchmark at log utility. In two of the nine, productivity changes of $+1\%$ and $-1\%$, convergence is proved as well. In the other $1{,}011$ cases we know that a path exists and where it can go. We do not know whether it is the only one or whether it converges, and we give no second path for any of them.
+\paragraph{What is decided and what is not.} Table~\ref{tab:cases} counts the changes of Theorem~\ref{thm:specified} at the five integer values of risk aversion. Of $1{,}020$ cases, exactly one path is proved in $17$, all of them in the two-state benchmark: nine at log utility, six at risk aversion two and two at risk aversion three. In ten of the $17$ convergence is proved as well: productivity changes of $+1\%$ and $-1\%$ at all three values, and of $\pm5\%$ and $\pm10\%$ at risk aversion two. In the other $1{,}003$ cases we know that a path exists and where it can go. We do not know whether it is the only one or whether it converges, and we give no second path for any of them.
 
 \begin{table}[ht]
 \centering
@@ -77,13 +79,15 @@ For each fixed initial distribution and change there are $\eta>0$ and a finite $
 \toprule
 Earnings states and change & $\gamma$ & Number of paths & Convergence & Cases\\
 \midrule
-Two, productivity $\pm1\%$ & $1$ & One & Proved & 2\\
+Two, productivity $\pm1\%$ & $1$, $2$, $3$ & One & Proved & 6\\
+Two, productivity $\pm5\%$, $\pm10\%$ & $2$ & One & Proved & 4\\
 Two, productivity $\pm5\%$, $\pm10\%$ & $1$ & One & Open & 4\\
 Two, repeal of a tax of $10\%$ or $20\%$ & $1$ & One & Open & 2\\
 Two, introduction of a tax of $10\%$ & $1$ & One & Open & 1\\
 \midrule
 Two, other tax changes & $1$--$5$ & Not decided & Open & 27\\
-Two, productivity changes & $2$--$5$ & Not decided & Open & 24\\
+Two, productivity $\pm5\%$, $\pm10\%$ & $3$ & Not decided & Open & 4\\
+Two, productivity changes & $4$, $5$ & Not decided & Open & 12\\
 Three or five, tax changes & $1$--$5$ & Not decided & Open & 480\\
 Three or five, productivity changes & $1$--$5$ & Not decided & Open & 480\\
 \midrule
@@ -98,11 +102,13 @@ Total & & & & 1,020\\
 
 Existence follows from a fixed-point argument on sequences of capital stocks, which also requires no terminal condition. For convergence, and for small changes, we use the same comparison with weights that do not fall over time. For small changes it bounds the distance between two trial paths by the distance between their market-clearing errors. For the convergence part of Theorem~\ref{thm:main} it compares a trial path with the stationary path. In both cases it allows us to construct an equilibrium path that approaches the new steady state geometrically. The exclusion of all other paths, proved separately, identifies this path with the only equilibrium.
 
+The proofs for productivity changes of ordinary size at risk aversion two and three do not use one fixed band of prices around the steady state. They bound the prices of the constructed path separately at each date before $96$ and at all dates from $96$ on together. Near one of finitely many computed trial paths, $1{,}985$ at risk aversion two and $257$ at risk aversion three, they construct a path that clears markets at every date and converges. A separate comparison of this path with an arbitrary other one excludes every other path.
+
 \paragraph{Two proofs for productivity changes.} Two separately obtained proofs cover productivity changes at log utility. The first, in Section~\ref{sc:sec}, turns the change of productivity into a change of the scale of initial assets and uses weights that are affine in wealth. It gives the range of Theorem~\ref{thm:main}. The second, in Section~\ref{sec:dated}, uses bounds on capital that tighten over time. It gives the smaller range $[.90,1.10]$ for $A$, and it also covers the repeal of a tax, for which it is needed.
 
-\paragraph{What the proofs take from the other papers of the series.} We refer to the other three texts as Papers~1, 2 and~3 (Atashbar, 2026a, 2026b and~2026c). The proofs take the results on the stationary equilibria of the benchmark, and several finite tests, from Paper~2. In particular we use its Sections~11.2, 14 and~20 and its Theorems~3, 4, 7, 17, 18, 19, 21 and~24. Paper~2 shows that the stationary path is the only path from the stationary distribution when nothing changes, at risk aversion one, two and three. After a reform the initial distribution is not the stationary distribution of the new economy, and that argument does not apply. The present paper compares two paths that both move.
+\paragraph{What the proofs take from the other papers of the series.} We refer to the other three texts as Papers~1, 2 and~3 (Atashbar, 2026a, 2026b and~2026c). The proofs take the results on the stationary equilibria of the benchmark, and several finite tests, from Paper~2. In particular we use its Sections~11.2, 14 and~20 and its Theorems~3, 4, 7, 17, 18, 19, 21 and~24. Section~\ref{ra2:sec} uses the bounds of its Section~20.1 and a comparison of saving at two returns from the proof, not the statement, of its Theorem~17 (Section~19.1). Section~\ref{ra3:sec} uses its Sections~20.1, 20.2, 20.4 and~20.7, among them a comparison of saving from the proof, not the statement, of its Theorem~19. Paper~2 shows that the stationary path is the only path from the stationary distribution when nothing changes, at risk aversion one, two and three. After a reform the initial distribution is not the stationary distribution of the new economy, and that argument does not apply. The present paper compares two paths that both move.
 
-\paragraph{Plan.} Section~\ref{sec:model} sets out the model and the experiments. Section~\ref{sec:scale} shows that a productivity change is a change of the scale of initial assets. Section~\ref{sec:exist} proves Theorem~\ref{thm:specified}, and Section~\ref{sec:prices} gives cases with one stationary equilibrium in the presence of a tax. Sections~\ref{sc:sec} to~\ref{tx:sec} prove Theorem~\ref{thm:main}. Section~\ref{sec:small} proves Theorem~\ref{thm:small}, and Section~\ref{g2:sec} gives the explicit range at risk aversion two and three. Section~\ref{sec:memory} relates convergence to the changes in capital from one date to the next. Section~\ref{sec:five} gives the five-state example and Section~\ref{sec:welfare} its welfare comparisons. Section~\ref{sec:literature} discusses related work. Section~\ref{sec:how} states how the work was carried out, the status of each result, what remains open and the limits.
+\paragraph{Plan.} Section~\ref{sec:model} sets out the model and the experiments. Section~\ref{sec:scale} shows that a productivity change is a change of the scale of initial assets. Section~\ref{sec:exist} proves Theorem~\ref{thm:specified}, and Section~\ref{sec:prices} gives cases with one stationary equilibrium in the presence of a tax. Sections~\ref{sc:sec} to~\ref{tx:sec} prove Theorem~\ref{thm:main}. Section~\ref{sec:small} proves Theorem~\ref{thm:small}, and Section~\ref{g2:sec} gives the explicit range at risk aversion two and three. Sections~\ref{ra2:sec} and~\ref{ra3:sec} prove the theorems on productivity changes of up to ten percent at risk aversion two and of one percent at risk aversion three. Section~\ref{sec:memory} relates convergence to the changes in capital from one date to the next. Section~\ref{sec:five} gives the five-state example and Section~\ref{sec:welfare} its welfare comparisons. Section~\ref{sec:literature} discusses related work. Section~\ref{sec:how} states how the work was carried out, the status of each result, what remains open and the limits.
 
 \section{The model and the experiments}\label{sec:model}
 A unit mass of households takes prices as given and supplies labor inelastically. Competitive firms rent capital and labor and produce $AK^\alpha$ from capital $K$ and the mean labor input of one. Capital depreciates at rate $\delta$. We take $A>0$, $\alpha,\beta,\delta\in(0,1)$, relative risk aversion $\gamma>0$ and a tax rate $\tau\in[0,1)$. The labor productivity $\ell_i>0$ of a household follows a finite Markov matrix $P$ with invariant distribution $\pi$ and mean one. A household maximizes $\E\sum_{t\ge0}\beta^tu(c_t)$ with $u'(c)=c^{-\gamma}$, which is log utility at $\gamma=1$. The only asset is capital. Consumption is positive, and saving $a_{t+1}$ is nonnegative and chosen before the earnings of the next date are known. Write
@@ -121,9 +127,9 @@ A \emph{perfect-foresight equilibrium} consists of a deterministic sequence of p
 
 \paragraph{The experiments.} At date zero households learn the new policy or the new productivity before they consume. The change is permanent, and nobody expected it. Incoming assets and labor states have the stationary joint distribution of the old economy. Only one input changes at a time: productivity is fixed when the tax changes, and the tax is zero when productivity changes. We do not require that a path converges, and we impose no condition at infinity beyond the optimality of the household plans.
 
-\paragraph{The annual benchmark.} Throughout, $(\beta,\alpha,\delta)=(.96,.36,.08)$ in the annual experiments. The two-state benchmark has earnings $(.8,1.2)$ and probability $.9$ of staying in either state. We normalize the original productivity to one. At log utility its stationary gross return lies in $(1.04044,1.04049)$ (Paper~2, Section~11.2). Section~\ref{app:grid} describes the processes with three and five states.
+\paragraph{The annual benchmark.} Throughout, $(\beta,\alpha,\delta)=(.96,.36,.08)$ in the annual experiments. The two-state benchmark has earnings $(.8,1.2)$ and probability $.9$ of staying in either state. The discount factor, capital share and depreciation rate are those of Aiyagari (1994, p.~675); the two-state earnings process is ours, and it is that of Paper~2. We normalize the original productivity to one. At log utility its stationary gross return lies in $(1.04044,1.04049)$ (Paper~2, Section~11.2). Section~\ref{app:grid} describes the processes with three and five states.
 
-\paragraph{Notation.} The stock $K_R$ solves $\beta r(K_R)=1$, and $M$ is the positive solution of $F(M)=M$. Each section with proofs states its own units and letters, since the finite tests use different normalizations. ``Computer-assisted'' means that finitely many inequalities in the proof are checked by programs in exact rational or outward-rounded arithmetic. The tables of pointwise inequalities on which the uniqueness proofs rest are checked by two separately written programs, and Section~\ref{sec:how} lists which program checks which inequality.
+\paragraph{Notation.} The stock $K_R$ solves $\beta r(K_R)=1$, and $M$ is the positive solution of $F(M)=M$. Each section with proofs states its own units and letters, since the finite tests use different normalizations. ``Computer-assisted'' means that finitely many inequalities in the proof are checked by programs in exact rational or outward-rounded arithmetic, or in floating-point arithmetic with proved error allowances. The tables of pointwise inequalities on which the uniqueness proofs rest are checked by two separately written programs, and Section~\ref{sec:how} lists which program checks which inequality.
 
 \section{A productivity change is a change of the scale of initial assets}\label{sec:scale}
 At zero tax, a permanent change of productivity can be moved into the initial distribution by a change of units.
@@ -135,7 +141,7 @@ Let the tax be zero, and let productivity change from one to $A>0$. Put $s=A^{-1
 Put $\widetilde K=sK$. Since $s^{\alpha-1}=A$, we have $\alpha\widetilde K^{\alpha-1}=\alpha AK^{\alpha-1}$, so the gross return is the same, and $(1-\alpha)\widetilde K^\alpha=s\,s^{\alpha-1}(1-\alpha)K^\alpha=s\,(1-\alpha)AK^\alpha$, so wages are multiplied by $s$. A plan is feasible in one economy if and only if the plan multiplied by $s$ is feasible in the other. The change multiplies $c^{1-\gamma}/(1-\gamma)$ by a positive constant when $\gamma\ne1$ and adds a constant to $\log c$, so the ranking of plans does not change. Mean assets equal capital in one economy if and only if they do in the other.
 \end{proof}
 
-\noindent Start from the stationary distribution at productivity one. After the change of units, the economy after the change has the old technology, and its initial assets are the stationary assets multiplied by $s$. A productivity gain makes $s$ smaller than one: households are poor relative to the new steady state. A cut makes $s$ larger than one. Table~\ref{tab:scale} gives the ranges used below. A tax reform cannot be rewritten in this way, because the tax changes the shape of the distribution as well as its scale.
+\noindent Start from the stationary distribution at productivity one. After the change of units, the economy after the change has the old technology, and its initial assets are the stationary assets multiplied by $s$. A productivity gain makes $s$ smaller than one: households are poor relative to the new steady state. A cut makes $s$ larger than one. Table~\ref{tab:scale} gives the ranges used below at log utility; Sections~\ref{ra2:sec} and~\ref{ra3:sec} use the same change of units. A tax reform cannot be rewritten in this way, because the tax changes the shape of the distribution as well as its scale.
 
 \begin{table}[ht]
 \centering
@@ -276,7 +282,10 @@ Income plus $(r-1)h$ is uniformly positive as $r$ diverges near
 zero and income has a positive floor away from zero. The discounted
 positive part is finite almost surely by bounded aggregate resources.
 This proves existence and a floor, without any assertion about
-selection or convergence.
+selection or convergence. The argument for the floor is close to that of Huggett (1997, Theorem~2),
+who has bounded utility and no tax. His Theorem~1 gives the corresponding
+lower bound for stationary capital.
+
 \subsection{Seventeen earnings processes and a rising lower bound}\label{app:grid}
 The two-state benchmark is one of the processes. The other sixteen are built as follows. For $n+1$ states take the count $j$ of positive signs in $n$
 independent symmetric two-state chains, each retaining its sign with
@@ -285,7 +294,7 @@ $\ell_j=\exp((2j-n)b)/(\cosh b)^n$. The stationary binomial law gives
 mean productivity one and unconditional log standard deviation $\sigma$.
 Centered log earnings have conditional mean $\rho$ times their current
 value and conditional variance $(1-\rho^2)\sigma^2$.
-We use $n=2,4$, $\rho\in\{0,.3,.6,.9\}$ and $\sigma\in\{.2,.4\}$. These are discrete approximations, and other processes with the same moments may behave differently. The extreme levels are $(1\pm\tanh b)^n$.
+We use $n=2,4$, and we take $\rho\in\{0,.3,.6,.9\}$ and $\sigma\in\{.2,.4\}$ from Aiyagari (1994, equation~(10)). His chains have seven states and are built differently. Our chains are discrete approximations, and other processes with the same moments may behave differently. The extreme levels are $(1\pm\tanh b)^n$.
 Even at $\sigma=.4$ the minimum exceeds $.36$ since $\tanh b<b$
 and $b<.283$ for $n=2$, $b=.2$ for $n=4$. Thus the existence
 proof covers these grids.
@@ -3345,7 +3354,9 @@ rival must coincide with the reference by strict concavity.
 Sections~\ref{app:one} and~\ref{app:highlift} verify the hypothesis (L) of Lemma~\ref{lem:lift} at $\gamma=1$ and at $\gamma=2,3$. For all sufficiently small changes the lemma therefore gives, for every stationary distribution of the new economy, an equilibrium from the old distribution that stays close to the stock of the benchmark and converges geometrically to that stationary equilibrium. Proposition~\ref{prop:local} says that these paths coincide. A path has only one limit, so the new economy has one stationary equilibrium. Exchanging the two economies gives the same conclusion for the old one. Sections~\ref{app:oneg} and~\ref{app:highglobal} show that for sufficiently small changes no other equilibrium starts from the old distribution, however far it goes and however long it lasts. This proves the theorem.\qed
 
 \section{An explicit range of productivity changes at risk aversion two and three}\label{g2:sec}
-For relative risk aversion two and three we give an explicit interval of productivity changes for which exactly one path
+Sections~\ref{ra2:sec} and~\ref{ra3:sec} prove much wider ranges by a different argument: every productivity multiplier in
+$[.90,1.10]$ at risk aversion exactly two, and every one in $[.989893,1.010376]$ at risk aversion exactly three. In the present
+section, for relative risk aversion two and three, we give an explicit interval of productivity changes for which exactly one path
 starts from the stationary distribution. The interval is minute. It gives a number where a statement about sufficiently small
 changes gives none.
 
@@ -3805,6 +3816,1463 @@ endpoint radicals by integer powers. The largest interval for this test solves t
 Sections~\ref{g2:trial} and~\ref{g2:clearing}. Outside it the margin $(.3456-B_c)D^2-B_0(s-1)^2$, which these programs also print, is only a
 diagnostic. The proximity bounds used to derive the inequality need not hold there.
 
+\section{Productivity changes of up to ten percent at risk aversion two}\label{ra2:sec}
+At risk aversion two we treat productivity changes of ordinary size. Section~\ref{g2:sec} covers a few parts in a billion
+at this value of risk aversion. Here we follow the direction of the change date by date, and we obtain every change between a
+fall and a rise of ten percent.
+
+\begin{theorem}[A permanent productivity change at risk aversion two; computer-assisted]\label{ra2:thm}
+In the annual two-state benchmark with relative risk aversion two and no tax, start from the stationary joint distribution before
+the change. For every permanent, unanticipated productivity multiplier $A\in[.90,1.10]$ there is exactly one perfect-foresight
+equilibrium path, up to null histories. Capital converges to the new stationary stock, and the joint distribution of assets and
+earnings converges to its new stationary distribution in first Wasserstein distance.
+\end{theorem}
+
+\noindent The interval contains both endpoints. In excluding a second path we do not assume that it converges or stays close to the constructed one; the bounds that any equilibrium path must satisfy are derived below.
+
+\paragraph{Limits.}
+The theorem is for one calibration, the two-state annual benchmark with its exact parameters, and for relative risk aversion
+exactly two. It implies nothing for values between one and two or above two. The change of productivity is permanent and nobody
+expected it. The economy starts from the stationary distribution before the change; other initial distributions and temporary or
+announced changes are not treated. We prove convergence without a rate. The interval $[.90,1.10]$ is what we certified and not a
+boundary found in the economy: the theorem says nothing about larger changes.
+
+\paragraph{Notation in this section.}
+The unit is the stationary wage of the destination economy, except in Section~\ref{ra2:corridor}, which uses units of the wage at
+$K_R$, the stock with gross return $1/\beta$. In Section~\ref{ra2:center}, $b$ and $C$ are assets and consumption at trial prices
+or at stationary prices. In Section~\ref{ra2:clearing}, $(b,c)$ belong to the trial path on the line and $X,Z,y,v$ are derivatives
+along the line. In Section~\ref{ra2:rival}, $(b,c)$ belong to the constructed path (``the reference'') and $(a,u)$ to an arbitrary
+rival, and $X,Z,y,v$ are differences between the two. The letter $A$ is the productivity multiplier up to
+Section~\ref{ra2:clearing}; $A_0$ is a derivative at date zero, and in Section~\ref{ra2:rival} $A$ is a polynomial coefficient and
+$A_j$ a product of powers of marginal utilities. The letter $B$ is the cost at date zero in Section~\ref{ra2:clearing} and
+$K_R/w(K_R)$ in Section~\ref{ra2:corridor}. The letter $K$ is a table of coefficients in Section~\ref{ra2:clearing}. The band
+endpoints $l_t,u_t$ are not the earnings $\ell_i$. A ``band'' is a range of initial scales together with the bounds on prices that
+we use for it.
+
+\medskip\noindent The proof checks $A=1.05$ separately, then covers both signs through five and ten percent. A trial is a proposed
+sequence of prices. We find a clearing path near a trial, then exclude every rival, even outside the price bands. The analytic
+steps below establish the implications of explicitly stated finite inequalities. All numerical certificates are computer-assisted:
+each is checked by two separately written programs, ``the first program'' and ``the second program'', which
+Table~\ref{ra2:tab:programs} lists at the end of the section. The proof of Theorem~\ref{ra2:thm} takes the rest of this section.
+
+\subsection{Households and units}\label{ra2:model}
+Use $\beta=.96$, production $A K^{.36}$ at unit labor, depreciation $.08$, no aggregate uncertainty, labor
+$\ell_L=.8,\ell_H=1.2$ and $P_{ii}=.9$. Households choose nonnegative savings and positive consumption to maximize expected
+discounted CRRA utility. Capital equals mean incoming assets. Invariant labor masses are halves. Couple households with the same
+initial draw and the same labor draws throughout.
+
+We use the stationary inputs of Paper~2, Section~20. For $\gamma=2$ the stationary gross return $R_*$ lies in $(1.03900,1.03902)$,
+and stationary assets are bounded by 110 (Paper~2, Proposition~4 in Section~20.1). In destination stationary wage units, at stock
+$x$ times the destination steady stock $S$,
+\[
+ S=.5625/(R_*-.92),\quad r(x)=.92+(R_*-.92)x^{-.64},\quad Y_i(x)=\ell_i x^{.36}.
+\]
+Scaling goods and assets by $A^{25/16}$ preserves optimality and clearing (Proposition~\ref{prop:scale}). Thus the initial assets
+are $s b_0$ for stationary assets $b_0$ and $s=A^{-25/16}$. Stationary saving at fixed wealth is nondecreasing in the return
+throughout this bracket. Paper~2 proves this inside the \emph{proof} of its Theorem~17 (Section~19.1, stationary uniqueness for
+risk aversion from 1 to $2.5$), in the step headed ``Return comparison''; the statement of that theorem does not contain it.
+
+At cash $M$ the threshold for saving $a$ is
+\[
+ d_i(a)=\left[\beta r'\sum_jP_{ij}C'_j(r'a+Y'_j)^{-\gamma}\right]^{-1/\gamma}.
+\]
+Save zero if $M\le d_i(0)$ and otherwise solve $a+d_i(a)=M$. The power mean is increasing, concave and homogeneous. Backward
+induction from consuming all gives increasing concave cash consumption $C_i$ and nondecreasing saving. Indeed after the corner the
+graph is $(a+d_i(a),d_i(a))$. A lower cash slope $p=\max(0,1-(\beta/r_{\min}^{\gamma-1})^{1/\gamma})$ propagates since
+superadditivity gives threshold slope at least $p/(1-p)$. Ordered rows give higher consumption in the high state at common assets.
+Comparison with deterministic all-low and all-high incomes bounds the ratio by 1.5 by homogeneity and monotonicity in wealth.
+
+On compact positive price ranges finite plans converge to the unique optimum continuously in cash and prices in the product
+topology. Utility is bounded above by zero and consuming future income gives a uniform discounted lower tail bound. Truncated
+values converge uniformly, finite-date cash is bounded on bounded initial sets, and strict concavity identifies the initial choice
+by compact maximization. Euler conditions and slopes pass to the limit. Finite-date means are continuous by dominated convergence.
+
+\subsection{Dated bounds for arbitrary trials}\label{ra2:dated}
+Use $R\in[1.039011022,1.039011024]$ by the separate stationary checks in Section~\ref{ra2:center}. The rows of
+Table~\ref{ra2:tab:bands} give the admissible initial scales, minimum cash slopes and price envelopes. With $h=\min(t,96)$, set
+\[
+ l_t=1-.0018-a(.93)^h,\qquad u_t=1+.0018+d(.93)^h.
+\]
+Round these endpoints outward to billionths. Require $x_t\in[l_t,u_t]$ and $x_0=s$. For the scaled initial law these imply
+$0\le b_t\le160$ and the joint tail bounds described below. No clearing is assumed.
+
+\begin{table}[ht]
+\centering
+\caption{The four bands. A productivity gain makes $s$ smaller than one.}\label{ra2:tab:bands}
+
+\smallskip\small
+\begin{tabular}{@{}clrrr@{}}
+\toprule
+Band&$s$&$a$&$d$&$p$ before date 64\\
+\midrule
+1&$[.924,1]$&$.076$&$0$&$.038$\\
+2&$[1,1.085]$&$0$&$.085$&$.035$\\
+3&$[.861,.924]$&$.139$&$0$&$.038$\\
+4&$[1.084,1.180]$&$0$&$.180$&$.032$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Thresholds.}
+Let $a$ denote saving, $M_i(a,x)=ra+Y_i$, $C_i(m)$ consumption at cash $m$, $g=\sqrt{.96r}$, and $H_i$ the conditional mean of
+order $-2$. The threshold for saving $a$ at date $t$ is
+\[
+ D_{it}(a)=H_i((C_{j,t+1}(M_j(a,x_{t+1})))_j)/g(x_{t+1}).
+\]
+Saving $a>0$ solves $m=a+D_{it}(a)$, with zero saving at or below $D_{it}(0)$. Cash consumption is increasing and concave with
+lower slope $p$ in the table, increasing to $.038$ from date 64. Indeed $(1-p)^2 r\ge.96$ throughout, so the common-shift
+inequality for the power mean propagates that slope from consume-all by backward induction. Hence saving has slopes in $[0,1-p]$.
+
+Use the grid $a_n=.005n$ through 160. At lower threshold bounds $d^-_n$, the points $(a_n+d_n^-,d_n^-)$ lie weakly below the cash
+consumption graph. Join them and the origin by chords and extend beyond the last knot at slope $p$ to form $C^-$. At upper bounds
+$d^+_n$, cash $K_n=a_n+d_n^+$ permits saving at least $a_n$. At $m$ a lower saving bound is the maximum of zero, the last passed
+grid saving and $a_n-(1-p)(K_n-m)$ at the lowest unpassed knot. Omit absent terms. Subtraction from $m$ gives $C^+$. Both
+constructions use increasing knot cash levels. Running maxima of threshold bounds are valid by monotonicity.
+
+For a backward step use the next endpoints $x_k$ with width $D_x=u-l$ and the slope at the successor date. Superscripts on
+$M_{jk}$ and $g_k$ use the respective endpoints of $R$. Put $m_{jk}^-=M_{jk}^--.60D_x^2$, $m_{jk}^+=M_{jk}^+$ and
+$m_j=\max_k m_{jk}^+$. At each savings knot take
+\[
+ d_i^- =\min_k H_i\left(\left(\frac{C_j^-(m^-_{jk})}{g_k^++ .002D_x^2}\right)_j\right),
+\qquad
+ d_i^+=H_i\left(\left(\max_k
+ \frac{C_j^+(m_j)-p(m_j-m^+_{jk})}{g_k^-}\right)_j\right).
+\]
+Indeed $u=x^{-.64}\ge.8$ has range length at most $.64 D_x/.85^2$. Cash is affine in $u$ plus $\ell_j u^{-9/16}$. Its second
+derivative is between zero and $1.2(9/16)(25/16)/.8^3$. The concave $g$ has absolute second derivative at most
+$(.96\cdot.11902)^2/(4\cdot.99^3)$. Multiplication by squared length divided by eight gives the two chord allowances. Thus cash
+dominates interpolation of $m^-_{jk}$ and $g$ is bounded above by interpolation of the padded upper values. Concavity of
+consumption and of $H_i$ and homogeneity give the lower formula by comparing interpolated numerator and denominator. For the upper
+formula use the opposite chords and $C_j(M_j)\le C_j^+(m_j)-p(m_j-M_j)$, then maximize each component ratio at an endpoint.
+
+Initialize thresholds by zero and 200, valid by next cash and $g>.99$. Take 500 backward steps on the frozen band at 96, then 96
+individual steps. Separately take 500 steps at stationary prices with slope $.038$. These are finite bounds on infinite-horizon
+policies. Pool thresholds by pointwise minima and maxima from each epoch start $0,4,8,16,32,64$ through the next start inclusive,
+ending at 96. The last two tables cover all later dates from 64 and 96, respectively.
+
+\paragraph{Laws.}
+Use the grid $b_j=.001j$ through 160. At each grid asset take lower cash $\min_k m_{ik}^-$ and upper cash $m_i$, now using the
+current band. At lower cash subtract $C^+$, and at upper cash subtract $C^-$. Round the resulting savings down and up to grid
+points after widening by $10^{-8}$ and truncating below at zero. For stationary comparisons both maps may be capped at 110 by the
+supplied stationary support. For each map and state let $J_i(j)$ denote the least index at which the new grid saving reaches
+$b_j$, with an extra index of tail mass zero if none does. From joint weak tails $q_i(j)=\Pr(b\ge b_j,i)$ of the comparison law
+update
+\[
+ q'_k(j)=\sum_i P_{ik}q_i(J_i(j)).
+\]
+Round down for lower tails and up for upper tails. This propagates the ordering by coupling ordered assets conditional on labor,
+using monotonicity of actual saving and shared labor transitions. The upper calculation checks that assets capable of exceeding 160
+have zero incoming mass.
+
+Start stationary lower and upper laws at zero and 110 with labor probabilities one half. Use 2,300 iterations, valid by
+invariance. For a band $[s_-,s_+]$ read initial tails at indices $\lceil j/s_-\rceil$ and $1+\lfloor(j-1)/s_+\rfloor$ respectively
+for $j>0$. At zero keep mass one half. This rounds upper scaled assets up. Push forward for 96 dates with individual bounds. Pool
+joint tails by minima and maxima over each epoch excluding its right endpoint.
+
+For dates from 96 onward start comparisons at zero and 160. Improve them 2,300 times by applying the frozen map and taking minima
+of lower and maxima of upper tails with the original bounds at date 96. Each pass covers all dates from 96 by separating the first
+date and its successors. The upper endpoint check justifies the initial invariant support bound. Merge this tail with the epoch
+starting at 64. Retain every tenth index. For increasing payoffs use upper masses given by differences of successive upper tails on
+the retained grid, evaluating at the right endpoint of each interval. For decreasing payoffs use lower masses at left endpoints.
+This follows by rounding actual holdings down to the retained grid and comparing weak tails. Both programs check that the last upper
+tails vanish.
+
+\subsection{Measuring the error of a center}\label{ra2:center}
+\begin{lemma}[Error of a center; computer-assisted]\label{ra2:lem:center}
+Use the four rows of \prog{example.txt} in order $A=1.05,.95,1.10,.90$. Set $x_0=s=A^{-25/16}$ exactly. Check $s$ is within
+$10^{-12}$ of the recorded value by raising to integer powers. For $1\le t<900$ take $x_t$ equal to one plus entry $t$ counting
+from zero in units of $10^{-12}$, then one forever. Also use all 993 rows of \prog{mesh.txt} and 992 of \prog{mid.txt}, with the
+same convention except the initial entry also specifies an exact deviation. At trial prices let $b_t$ denote optimal assets
+starting with the scaled stationary law. Then
+\[
+ L=1.0390110223<R_*<1.0390110235=H,\qquad
+ \left(\sum_{t\ge1}(x_t-\E b_t/S)^2\right)^{1/2}<\rho,
+\]
+where $\rho=.00010$ for the four direct trials and $.00021$ for the mesh including midpoints. No claim about accuracy between trial
+centers enters this lemma.
+\end{lemma}
+
+\noindent The proof consists of the comparisons and finite tests that follow. The program \prog{make_mesh.py} writes \prog{mesh.txt} and \prog{mid.txt} from \prog{example.txt} by exact interpolation; how the trials were found plays no role in the proof.
+
+\paragraph{Consumption tables.}
+The comparisons below use only prices, household choices and stationary results from Paper~2. With
+$r_t=.92+(R_*-.92)x_t^{-.64}$ and $w_t=x_t^{.36}$, incoming assets $b$ give cash $M=r_tb+w_t\ell_i$. The consumption threshold for
+saving $u$ is
+\[
+ D_i(u)=\left[\beta r_{t+1}\sum_jP_{ij}/C_{t+1,j}(u)^2\right]^{-1/2}
+\]
+where $C$ is consumption at given incoming assets. At cash $M\le D_i(0)$ consume all, otherwise solve $M=u+D_i(u)$. At stationary
+prices the saving Lipschitz constant in assets is at most $\sqrt{\beta R_*}<.99874$. Trial returns may allow temporary expansion.
+For the transport error of the first program use $p_T=1-\sqrt{\beta/L}-10^{-12}$ at $T=900$. Step backward with
+$B_t=p_{t+1}\sqrt{r^-_{t+1}/\beta}$ and $p_t=B_t/(1+B_t)-10^{-12}$. Threshold slope is at least $B_t$ by superadditivity, so the
+cash slope is at least $p_t$. Check $p_t>.02$, $1.025<r_t<1.053$, $w_t<1.07$ and
+\[
+ \max(1,s)\prod_{t<T}\max(1,r_t^+(1-p_t))<1.4 .
+\]
+
+Four stationary tables in the first program give lower and upper comparisons at $L$, then at $H$. Every proposed table is checked.
+The knots start at zero with two consumption entries. For trials compute enclosures backward from date 899. Lower comparisons use
+lower current cash and the upper next return. Upper comparisons use upper cash and the lower next return.
+
+For the stationary comparison the first program checks these graph inequalities. For each label, take the successive knots $u$ of
+the successor comparison table and compute $D_i(u)$ at the proposed successor consumptions. For the lower graph use chords. For the
+upper graph add to each knot the larger correction from its incident segments. For a segment with positive increasing consumption
+pairs $(a,b)$ and $(a',b')$, the correction is
+\[
+ .09376\ D_{\rm right}(a'/a-b'/b)^2 .
+\]
+Indeed in unit coordinates the absolute second derivative of the power mean divided by $\sqrt{\beta r_{t+1}}$ is three times its
+level times the product of the two normalized inverse-square weights times the squared difference of log derivatives. The product is
+at most $1/4$, and the difference in absolute value is largest at the left. Linear interpolation costs at most one eighth of the
+maximum second derivative. Lower chords work by concavity. Denote the resulting levels by $d$. Form the piecewise affine current
+graph through
+\[
+ ((u+d-w_t\ell_i)/r_t,\ d),
+\]
+extending to the left of the leftmost knot by consumption equal to cash. Check that the horizontal coordinates strictly increase
+and the final point covers the current table. Require the proposed lower table below this graph or the proposed upper table above it
+at every breakpoint of either function on the current interval. Higher thresholds imply higher consumption by the saving equation.
+Thus the comparison passes backward. A lower graph only requires chord dominance at its knots since true consumption is concave. For
+an upper graph the power-mean correction gives dominance even between knots.
+
+At a stationary price the successor comparison is the same table. To justify this circular test, suppose the minimum ratio of true
+consumption to a lower table were less than one. At a minimizer true saving would strictly exceed saving on the graph. Strict
+increase of true successor consumption and the ratio bound at the graph saving would imply that true consumption strictly exceeds
+that minimum ratio times the graph level, a contradiction. This also works when graph saving is zero, since its threshold there
+exceeds or equals cash. For an upper table use a maximum ratio above one. True saving is then less than graph saving, and the Euler
+inequality gives the reverse strict contradiction.
+
+The proof of Theorem~17 of Paper~2 gives monotonicity of stationary saving at fixed wealth in this return range, as said in
+Section~\ref{ra2:model}. Thus, once $R_*$ is bracketed, terminal lower consumption can use the lower table at $H$ less $(H-L)b$, and
+terminal upper consumption the upper table at $L$ plus $(H-L)b$. Later dates use stationary prices.
+
+\paragraph{Propagation of the law.}
+Compare laws by integrals of increasing convex functions of wealth, separately for each label. Expectations over the next label and
+composition with the true saving rule preserve this class. To propagate an upper law, replace saving by its upper bound at each
+atom, apply the labor transition and split each resulting atom at the two adjacent mesh points preserving its mean. For a lower law
+use lower saving truncated at zero, then replace each group with its conditional mean within the new label. Jensen's inequality
+gives the two directions. The approximate saving rules themselves need not be convex. Compare to the true convex saving rule before
+replacing it by the appropriate bound at the current atoms.
+
+The stationary calculation of the first program uses 52,001 points, proposed by
+\[
+ \exp(j\log(121)/52000)-1 ,
+\]
+and groups lower atoms by nearest point. Only ordering, spacing, endpoint bounds and coverage of the transported atoms matter. At each stationary return
+endpoint start the lower and upper chains from zero and 110, with equal label masses. The true invariant law lies between these
+initial laws by the support and monotonicity arguments in Paper~2, Section~20.1. After $n=5300$ steps check
+\[
+ \bar b_L^{\, +} + n\epsilon < .5625/(L-.92),\qquad
+ \bar b_H^{\, -} - n\epsilon > .5625/(H-.92),\qquad
+ \epsilon=4\cdot10^{-11}.
+\]
+Here $\bar b$ denotes a computed mean and the superscript denotes the bound. Thus stationary clearing lies strictly between these
+returns by continuity and uniqueness. Take as stationary lower and upper proxies the lower law at $L$ and the upper law at $H$,
+respectively. Stationary saving monotonicity justifies this choice. Multiply their wealth by the initial scale and continue both for
+$T=900$ steps using the trial tables. For these trial and inherited errors use $\epsilon=8\cdot10^{-11}$.
+
+Let $b_t^\pm$ be the resulting means. Compute
+\begin{align*}
+ d_t=\max\bigl(0,\ &x_t-[b_t^--(n+t)\epsilon](L-.92)/.5625,\\
+ &[b_t^++(n+t)\epsilon](H-.92)/.5625-x_t\bigr)+10^{-11}.
+\end{align*}
+For two discrete laws define
+\[
+ G(P,Q)=\sum_i\max_{k\ge0}\int(b-k)_+\,d(P_i-Q_i)(b),
+\]
+where subscripts denote joint masses by label. Only zero and the two lists of atom locations need be tested. Denote stationary and
+terminal proxies by $\nu^\pm$ and $\mu^\pm$, and set
+\[
+ g=\max\{G(\mu^+,\nu^-),G(\nu^+,\mu^-)\}+(2n+T)\epsilon+10^{-10}.
+\]
+The final check is
+\[
+ \sum_{t=1}^T d_t^2+(4.4g)^2 < \rho^2.
+\]
+
+To see why the tail test suffices, conditional expected wealth $j$ dates later at the true stationary prices is increasing, convex
+and $.99874^j$-Lipschitz in current wealth. Subtract its value at zero separately within each label. Those constants cancel between
+the true terminal and stationary laws. Every resulting function is a nonnegative mixture of $(b-k)_+$ with total weight at most
+$.99874^j$, by integrating its increasing right derivative. Hence mean discrepancies are at most $g(.99874)^j$. Dividing by $S$ and
+summing squares for $j\ge1$ costs less than $(4.4g)^2$. To account for numerical projection errors, propagate each increasing convex
+test backward. The product check bounds test slopes by 1.4, including initial scaling. Since saving at zero is at most $1.2(1.07)$,
+the test levels on $[0,121]$ are at most $1.4(121+900\cdot1.2\cdot1.07)<2000$. Prior stationary steps preserve this interval by the
+stationary support and contraction. This suffices for the stated projection allowances in the first program. In the second program
+projection is outward for all increasing convex tests. See Section~\ref{ra2:arithmetic}.
+
+\subsection{A clearing path from the actual initial law}\label{ra2:clearing}
+Fix a center $\hat x$ with initial scale $\hat s$ in the same band as $s$, $|s-\hat s|\le\delta$. Use $\delta=0$ directly and
+$.00008$ on the mesh. Put the future coordinates $1,\ldots,n$, $n\ge900$, in the closed Euclidean ball of radius $D=.00168$ around
+the center, keeping later coordinates one. Join the center to a boundary trial by a straight line, varying the initial scale on the
+same line. Initial assets are always $x_0 b_0$ with $b_0$ here the original draw. Both endpoints lie in the convex band of
+Section~\ref{ra2:dated} since we check
+\[
+ l_t+D\le\hat x_t\le u_t-D\qquad (t\ge1).
+\]
+
+Write $v=\dot x$, use $b$ for current assets, $c$ for consumption, $X=\dot b$, $Z=X'$, $y=\dot c$, and
+\begin{gather*}
+ e=.64(r-.92)/x,\qquad e_* = .64(R_*-.92),\\
+ M=.36x^{-.64}\ell_i-eb,\qquad y=rX-Z+Mv .
+\end{gather*}
+
+\begin{lemma}[Differentiation]\label{ra2:lem:diff}
+Put $H=(1+.042b)^2,\ U=H'/H,\ W=2H/c^3$. Take bounded coefficients $K=K_{ti}(b)$ and $P=\E_t K'$. For almost every point of the
+line,
+\begin{equation}\label{ra2:eq:sum}
+\begin{aligned}
+ 0={}&\E[-WU Zy+PZ^2]_0\\
+ &+\sum_{t\ge1}\E\left\{W[(\beta r X-UZ)y+\beta e c v X/2]+PZ^2-KX^2\right\}_t .
+\end{aligned}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For fixed $n$ the stationary continuation has Lipschitz consumption and saving. Finite backward induction gives local Lipschitz
+dependence on the line parameter, uniformly on bounded cash sets. The threshold uses positive consumptions and inversion of
+$a+d(a)$ is 1-Lipschitz in cash and in uniform shifts of $d$, including at the corner. Forward induction gives the same property
+along histories. Fubini and countably many dates give simultaneous differentiability almost everywhere, also for both successors.
+For Euler slack $D_c=c^{-2}-\beta r'\E_t(c'^{-2})$ we have $Z\dot D_c=0$. At positive saving slack vanishes locally, and at zero
+saving the derivative of nonnegative saving is zero. In the product $H' Z\dot D_c$ the current marginal contributes $-WU Zy$. At the
+next date the two shifted terms are $W\beta rX y$ and $W\beta e c v X/2$, using $X'=Z$. Add the telescoping squares starting at
+$P_0 Z_0^2$. No derivative of $H$ or $K$ is taken. After date $n$ the stationary saving contraction gives geometric decay of
+derivatives, justifying summation. The finite-date bounds justify differentiating expectations.
+\end{proof}
+
+\paragraph{Initial charge.}
+Date-zero cash is $.92s b_0+s^{.36}[(R_*-.92)b_0+\ell_i]$ on the line, using $s$ here for its current scale. Denote its derivative
+in $s$ by $A_0$. Since $y_0=A_0v_0-Z_0$, set $N=WU=2(1+.042b')^2/c^3$. Obtain $P_0\ge-\eta$ from the date-one coefficients, with
+$\eta=0$ in bands 1--2 and $.05$ in bands 3--4. For the latter require $N\ge.10$. Completing the square gives a lower bound
+$-Bv_0^2$ if
+\begin{equation}\label{ra2:eq:initial}
+ \E\frac{N^2 A_0^2}{4(N-\eta)}\le B .
+\end{equation}
+The fraction increases with $N$ on this range. Use the stationary upper law from Section~\ref{ra2:dated}. Split the scale range from
+the left in steps of $.01$ with a shortened last step. In each $.01$ wealth bin bound $c$ below using lower cash and the date-zero
+chords, $b'$ above by upper cash less that bound, and $A_0$ above at lower scale and upper asset and return. Reverse bounds to check
+the floor on $N$. Integrate the running maximum by label and maximize over scale pieces. The signed coefficients telescope. Date zero
+must absorb any negative contribution from date one.
+
+\paragraph{Why the coefficient at date one may be negative.}
+We write this step out. With $y_0=A_0v_0-Z_0$ the integrand of the date-zero term in~\eqref{ra2:eq:sum} is
+\[
+ (N+P_0)Z_0^2-N A_0 v_0 Z_0 ,
+\]
+where $P_0$ is the conditional mean of $K$ at date one. If $K\ge-\eta$ at date one, then $P_0\ge-\eta$. Provided that $N>\eta$, the
+minimum of this expression over $Z_0$ is at least
+\[
+ -\frac{N^2A_0^2v_0^2}{4(N-\eta)} .
+\]
+The derivative of $N^2/(N-\eta)$ in $N$ is $N(N-2\eta)/(N-\eta)^2$, so the fraction increases in $N$ when $N\ge2\eta=.10$. An upper
+bound of $N$ therefore gives an upper bound of the cost. Both programs check $N\ge.10$ and use the upper bound of $N$. At later dates
+$K$ may be negative as well, because the inequality~\eqref{ra2:eq:local} below needs only $1+P/(WU)>0$, which is checked in each cell where saving may be positive; where it is zero, $Z=0$ and $P$ does not enter.
+The telescoping sum leaves only the date-zero term $P_0Z_0^2$, so a negative coefficient costs nothing at any other date. The
+smallest entries of $K$ at date one occur in band~3. They are above $-.0371$ in the first program and above $-.0427$ in the second, and
+$-.05$ is allowed.
+
+\paragraph{Future dates.}
+Use $j=0$ in band 4 and 1 otherwise, and $h=1$ only in band 3 and 0 otherwise. Write $z_+=\max(z,0)$. Set
+\[
+\begin{aligned}
+\mu_t(b)={}&.12+.010 b+.090(b-18)_+^2+
+ [.005+.012j(1-t/20)_+](b-10)_+^2\\
+ &+[.11+.07(1-.03t)_+](1-b/1.5)_+
+ +.20h(1-t/15)_+(1-b/.4)_+ .
+\end{aligned}
+\]
+Integrate increasing and decreasing parts separately by Section~\ref{ra2:dated} using the earliest relevant date in each epoch. Set
+$T=.48c(e-e_*c^2/H)$. Require on each bin
+\begin{equation}\label{ra2:eq:local}
+ W[(\beta rX-UZ)(rX-Z+Mv)+TvX]+PZ^2-KX^2+\mu_t v^2\ge0 .
+\end{equation}
+Write $\mu=\mu_t(b)$. The coefficient of $vX$ changes because $WT=W\beta ec/2-\beta e_*$. This subtracts $\beta e_*v X$ from the
+summand before charging. Use bins of width $.005$ through 160, both labels and the full dated stock bands. Subdivide each price
+interval, retaining the entire future band. Enclose $c$ by Section~\ref{ra2:dated} and use the minimum of $.9K'_{i}+.1K'_{1-i}$ over
+all possible successor bins as a lower bound for $P$. Extra bins above the support are immaterial. For $q=P/(WU)$, $a=1/(1+q)$ put
+\[
+ J=T+rMa[\beta q-(U-\beta)/2],\qquad G=\mu-WUM^2a/4 .
+\]
+After minimizing in $Z$ the mixed term is $WJvX$ and the $v^2$ coefficient is $G$. Minimizing in $v$ proves~\eqref{ra2:eq:local} if
+\begin{equation}\label{ra2:eq:K}
+ 1+q>0,\quad G>0,\quad K\le a r^2[\beta P/U-W(U-\beta)^2/(4U)]-W^2J^2/(4G).
+\end{equation}
+If upper cash is strictly below the lower threshold at zero, $Z=0$ and instead require
+$K\le W\beta r^2-W^2(\beta r M+T)^2/(4\mu)$. From date 96 use one table forever. Start at $.07$, cap the lower bound on the allowed
+value at $.3$, and iterate to propose a table. Check the old entries themselves against the inequalities, then recurse back to
+date 1, subtracting $2\cdot10^{-7}$ in the first program and $10^{-8}$ in the second from the capped bounds. Require positive entries
+after date 10 and $K_1\ge-\eta$. No convergence of the proposal calculation is assumed.
+
+\paragraph{Existence.}
+Put $F_t=x_t-\E b_t/S$. Then $\E X=S(v-\dot F)$ and $\beta e_*S=.3456$. Write $M_\mu$ for an upper bound on $\E\mu_t$ at all dates
+from 1. Integrate Lemma~\ref{ra2:lem:diff} and~\eqref{ra2:eq:local} on the line. The center error costs at most $.3456D\rho$ by
+Cauchy--Schwarz. On the boundary, using future coordinates on the left,
+\begin{equation}\label{ra2:eq:sphere}
+ .3456\langle v,F\rangle/D^2
+ \ge .3456(1-\rho/D)-M_\mu-B(\delta/D)^2 .
+\end{equation}
+Table~\ref{ra2:tab:margins} gives the constants and the resulting lower bounds, which are positive.
+
+\begin{table}[ht]
+\centering
+\caption{Constants of~\eqref{ra2:eq:sphere} and lower bounds on its right side. ``Direct'' refers to the four trials at $A=1.05$,
+$.95$, $1.10$ and $.90$ with $\rho=.00010$ and $\delta=0$, ``mesh'' to $\rho=.00021$ and $\delta=.00008$.}\label{ra2:tab:margins}
+
+\smallskip\small
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Band&$B$ at most&$M_\mu$ at most&Direct lower bound&Mesh lower bound\\
+\midrule
+1&$15.088$&$.230$&$.0950$&$.0381$\\
+2&$13.839$&$.249$&$.0760$&$.0220$\\
+3&$16.907$&$.236$&$.0890$&$.0280$\\
+4&$14.026$&$.249$&$.0760$&$.0215$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The mesh consists of scales $.86160+.00016i$ for $0\le i\le1984$. Clip each closed cell at its own band's endpoints. Their union
+covers $[.86160,1.17904]$, which suffices by comparing sixteenth powers with $A^{-25}$. The table uses the separate direct check for
+each named endpoint.
+
+If the projected continuous $F$ had no zero, the map $\hat x-DF/\|F\|$ would have a Brouwer fixed point contradicting this sign. Date
+zero clears by construction. Let $n$ increase. A diagonal subsequence converges coordinatewise in the same ball by the finite partial
+sums. Continuity yields clearing on every date. Call this path the reference.
+
+\paragraph{Convergence.}
+The center is eventually constant, so $x-1$ is square summable and $x_t$ tends to one. By Section~\ref{ra2:model} the shifted saving
+rules converge uniformly on $[0,160]$ to the stationary rule, since shifted prices converge in the product topology and the asset
+interval is compact. Couple a stationary draw with the reference using the same labor history. The mean absolute asset gap satisfies
+$d_{t+1}\le .99874d_t+o(1)$ by stationary saving contraction. Thus it vanishes, proving the asserted convergence of the joint law.
+
+\subsection{Capital bounds for every rival}\label{ra2:corridor}
+Temporarily measure goods in Ramsey wages, that is, in units of the wage at $K_R$, and put $z=K/K_R$, $B=675/146$, $m=73/600$,
+$r=.92+m z^{-.64}$, $w=z^{.36}$, $F(z)=.92z+(m/.36)w$, $g=\sqrt{\beta r}$. The stationary ratio $\sigma=K_*/K_R$, where $K_*$ is
+the physical stationary stock, satisfies $\sigma^{16}=(m/(R_*-.92))^{25}$ and $1.034<\sigma<1.036$. Thus $.89<z_0=s\sigma<1.25$.
+We prove
+\begin{equation}\label{ra2:eq:corridor}
+ .89\le z<1.27\quad\text{and}\quad(1-z')_+\le.94(1-z)_+ .
+\end{equation}
+
+\paragraph{Tangents.}
+Stocks are bounded above by resources. Finite utility follows by saving a small fixed positive asset from date zero. When stocks are
+low the return exceeds two, elsewhere wages cover depreciation on that holding. A two-date variation gives the household Euler
+inequality. Jensen gives $C'\ge g(z')C$ for aggregate consumption $C=F(z)-z'$. If $z'<\min(1,z)$, then $C'>C>F(z')-z'$, forcing
+$z''<z'$ and hence impossible geometric consumption growth. Thus $z'\ge\min(z,1)$ along the path.
+
+Apply the following bounds for cap and slope pairs $(Z,h)=(5,.900)$, $(2,.913)$, $(1.4,.917)$, $(1.28,.920)$. Set
+$T(z)=1+h(\min(z,Z)-1)$, $D=F-T$ and $Q=g(T)D-D(T)$. On each $.001$ cell from one to $Z$ check $Q(l)\ge0$ and
+$Q(l)+.001\inf Q'>0$ at its left endpoint $l$, bounding
+\[
+ Q'=g(T)(r-h)-h(r(T)-h)-.074752h T^{-1.64}D/(2g(T))
+\]
+factorwise from below. Here $Q(1)=0$, $D$ increases and $Q$ increases beyond the cap. For $.89\le z<1$ instead use $h=.94$,
+verifying $Q'<0$ by factorwise upper bounds on each $.001$ cell. Thus $Q\ge0$ on both sides. Also $g(T(Z))+r(T(Z))-h>1$. If
+$e=T(z)-z'>0$, consumption is $D(z)+e$, and the next excess is at least $[g(T(z))+r(T(z))-h]e$ by Jensen, concavity of $F$ and
+linearity of $T$ below the cap. Indeed when $e>0$ both $z'$ and $T(z)$ are on the same side of one, below the cap. The growth factor
+is uniformly above one on either side, contradicting boundedness. To obtain the cap five check $F(4.7)-.8/B<5$, $F(5)-1/B<5$ and
+$L_0>1$ for $z_0^*=4.7$, $z_{j+1}^*=T(z_j^*)$, $L_{25}=.8$, $L_j=\min(.8w(z_j^*),L_{j+1}/g(z^*_{j+1}))$. From below one $F(1)<5$
+suffices. The resource test at $4.7$ applies from one through $4.7$, the second between $4.7$ and 5 by the bound $L_0$. They prove
+the cap by induction. The floors follow by the threshold rule since $\beta r\le1$.
+
+\paragraph{Predecessor test.}
+For a known ceiling $Z$ use any lower cash slope $p\le\max(0,1-g(Z)/r(Z))$ as in Paper~2. Let $q$ be a coupled lower asset, $b$ true
+assets, and $c_i$ a lower rule for current consumption under the given future stock lower bounds. For current $z\le v$, the test at
+target $y$ is
+\begin{equation}\label{ra2:eq:pred}
+BF(v)-\E c_i(r(v)q+w(v)\ell_i)-p\,r(v)(Bv-\E q)<By.
+\end{equation}
+This forces $z'<y$. Indeed, raise current wages to $w(v)$, and bound the saving increment from $r(v)q$ to $r(z)b$ by $1-p$ times
+their nonnegative difference. Then use $r(z)z\le r(v)v$.
+
+The conditional forecast from the target onward has stocks at least one. Append 175 iterates of the applicable tangent to $y$,
+starting with terminal consumption $.8$. Use the conditional power mean of order $-2$ divided by $g$ for the Euler threshold. At
+savings $a=0,.02,\ldots,3.68$, a lower threshold $d$ gives a lower consumption point $(a+d,d)$ in cash. Join with chords including
+the origin, extending at slope $p$. Evaluate at lower cash and iterate backwards, prepending each forced predecessor to the forecast.
+Cash $M_i(a,z)=r(z)a+w(z)\ell_i$ increases for $z\ge1$ on this grid since $a<B\ell_i$.
+
+\paragraph{Wealth.}
+On the $.002$ grid through $3.68$, upper cash is $M_i(a,Z)$ throughout the corridor~\eqref{ra2:eq:corridor}. Indeed the only possible
+interior critical point is a minimum and the code checks $M_L(3.68,.89)<M_L(3.68,1.27)$, the binding endpoint comparison. Iterate 300
+dates from consume-all upper consumption. From successor bounds compute upper thresholds plus savings $D_j$ with running maxima. At
+upper cash $M$ the saving lower bound is the largest passed grid saving, or zero, also maximized with $a_j-(1-p)(D_j-M)$ for the
+lowest unpassed point if any. Subtract from $M$ for upper consumption. This is valid at actual cash by monotonicity. At a forced lower
+stock and lower grid asset use the largest passed grid saving at lower cash, or zero.
+
+For dates before zero use a stationary prehistory scaled by $.86$. In the preceding calculation use ceiling $1.036$, lower stock
+$1.034$, incoming assets $\min(q/.86,3.68)$, then multiply the lower saving by $.86$ and round down. This synthetic process enters
+below the initial draw since $.86<s$. At each step minimize the two lower saving maps so the bound holds without knowing the calendar
+date. Initialize at zero with invariant labor probabilities. Propagate by the Markov matrix, rounding positive-asset masses down and
+assigning remainders to zero within state.
+
+\paragraph{Certificate.}
+A block in \prog{corridor.witness} records curvature, known ceiling, target, tangent slope, row count. Each row records a length and
+bounds $v_1,\ldots,v_n$ on successively earlier stocks conditional on the target being reached. Each bound applies if its date is
+nonnegative. Put $v_0=y$. At index $i$ retain an earlier bound or check the strict test with target $v_{i-1}$ and current cap $v_i$.
+Form the lower wealth law from the preceding row's earliest bound through index $i+1$, or use zero assets for an empty history.
+Conditional on index $i$ existing, nonnegative dates in that history satisfy the earlier bounds, while negative dates use the
+stationary prehistory. Each final row has all entries above $1.25$ and ends with $Z$. Thus either the initial stock would exceed
+$1.25$ or some stock would exceed $Z$. Successive blocks prove the ceilings. Stock entries use units $10^{-9}$, slopes $10^{-3}$. The
+first program rounds outward on a $10^{-9}$ lattice with mass quantum $10^{-15}$. Integer power comparisons with directed bounds verify
+root proposals. Secants only select test points.
+
+The second program factors $Q$ by $z-1$. Above one it verifies
+\[
+ (1-h)(\bar r-h)\sum_{j=0}^{1} g(T)^j
+ \ge \beta m h\,\frac{1-T^{-.64}}{T-1}D(z)
+\]
+with $\bar r$ the average return between $z$ and $T$, using the midpoint lower bound by convexity. Below one it reverses the factored
+inequality and uses the largest return on the segment. It minimizes the upper consumption estimate across the upper threshold knots,
+propagates probabilities exactly and uses directed integers with denominator $2500\cdot2^{40}$.
+
+\subsection{All equilibrium paths agree}\label{ra2:rival}
+Return to stationary wage units. Reference variables are $(b,c,x,R)$ for assets, consumption, stock ratio and gross return. Rival
+variables are $(a,u,\tilde x,r)$. Couple histories as before. Define
+\begin{gather*}
+ X=a-b,\quad Z=X',\quad y=u-c,\quad v=\tilde x-x,\\
+ e=(R-r)/v,\quad f=(\tilde x^{.36}-x^{.36})/v,\quad M=f\ell_i-eb .
+\end{gather*}
+Use the limiting derivatives at equality. Thus $X_0=0$, $\E X=Sv$ and $y=rX-Z+Mv$. For both paths $.861\le x,\tilde x\le1.229$ by
+Section~\ref{ra2:corridor} and $1.024\le r,R\le1.052$. The lower bound $.861$ uses $z_t\ge\min(z_0,1)$ from the first step there, with $x_0=s>.8616$ and $1/1.036>.965$. For the reference we also have Section~\ref{ra2:dated}. Both have consumption at
+least $.69+.03ra$ in rival notation. To see this put $d_t=(1-z_t)_+$ in Ramsey units. By differentiation, $\log g(z)\le.046(1-z)_+$ on
+the corridor. The zero-asset floor
+\[
+ .8(.861)^{.36}\exp\Bigl(-.046\sum_{j>t}d_j\Bigr)
+ \ge .8(.861)^{.36}(1-.046\cdot.11\cdot.94/.06)>.69
+\]
+is below current low earnings and propagates backward from every consume-all horizon by the threshold rule. The slope follows from
+$.97^2(1.024)>.96$.
+
+In an epoch starting at $E$ the rival ratio is at least $\min(s_-,.965)$. In band 3 also use $(1-.11(.94)^E)/1.036$ as a lower bound.
+Through date 3 in that band it is at most $1.164$. Indeed mean saving gives
+\[
+ \tilde x'\le .97r\tilde x+(\tilde x^{.36}-.69)/S<\tilde x+.08,
+\]
+using $\tilde x^{.36}\le.64+.36\tilde x$ and checking the resulting affine inequality at both endpoints.
+
+\paragraph{Weights.}
+Write $\lambda=c^{-2},\ \nu=u^{-2}$, $D_c=\lambda-\beta R'\E_t\lambda'$, $D_u=\nu-\beta r'\E_t\nu'$ and
+$\mathcal L=(D_c-D_u)Z\ge0$. Put
+\begin{gather*}
+ A_j=\lambda^{j/2}\nu^{(3-j)/2},\quad W=A_1+A_2,\quad \omega_j=A_j/W,\\
+ T_j=R\sqrt{\beta R}(r/R)^{(3-j)/2}.
+\end{gather*}
+Then $\lambda-\nu=Wy$. Take $H=(1+.041b)^2,\ U=H'/H$. The rows of Table~\ref{ra2:tab:k} give $10^6 k_0$ and the successive increments
+$10^6(k_{t+1}-k_t)$ by epoch. Use $\tau=.94$ except in band 3, where it is $.92$ before date 4 and $.96$ from 4 through 31.
+
+\begin{table}[ht]
+\centering
+\caption{The weights $k_t$ in millionths: the value at date zero and the increment per date in each epoch, by the first date of the
+epoch.}\label{ra2:tab:k}
+
+\smallskip\small
+\begin{tabular}{@{}crrrrrrr@{}}
+\toprule
+Band&Start&0&4&8&16&32&64 onward\\
+\midrule
+1, 2&4800&130&90&65&35&12&0\\
+3&4300&210&150&110&65&17&0\\
+4&3600&265&210&150&72&14&0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For $p=P_{iL}$, $l=c'_H/c'_L$, $J=u'_H/u'_L$ in $[1,1.5]$, the conditional expectation of $A_j(\beta R'\lambda',\beta r'\nu')$ equals
+$A_j(\lambda-D_c,\nu-D_u)$ times
+\[
+ \frac{1-p+p l^j J^{3-j}}
+ {(1-p+p l^2)^{j/2}(1-p+p J^2)^{(3-j)/2}} .
+\]
+Use lower bounds
+\[
+ P_1=\frac{1-p+p l}{\sqrt{1-p+p l^2}},\qquad
+ P_2=\min\left(1,\frac{1-p+1.5p l^2}{(1-p+p l^2)\sqrt{1+1.25p}}\right),
+\]
+the first by positive covariance and the second since the derivative in $J$ has sign $l^2-J$. The former decreases in $l$, the latter
+increases.
+
+\begin{lemma}[Comparison]\label{ra2:lem:comp}
+Put $P=\sum\omega_j P_j$ and $T=\sum\omega_j T_j$. Then
+\begin{equation}\label{ra2:eq:comp}
+ \sum_t\beta^t\E I_t\le0,\qquad
+ I=H\{W[(rX-UZ)y+k_{t+1}UPZ^2-k_tTX^2]+e v\lambda X\}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Put $W_0=W(\lambda-D_c,\nu-D_u)$. Then
+\begin{equation}\label{ra2:eq:conditional}
+ WP\le\beta\,\E_t[W'T']+(W-W_0).
+\end{equation}
+Indeed $\beta W'T'$ sums the transformed successor monomials and $P_j\le1$ limits the loss from replacing the marginals. The
+consumption floor and budget give $u\ge.66+.03a'/.97$ since earnings never exceed $1.5$, and likewise for the reference. At $Z>0$ only
+$D_c$ may be positive, forcing $b'=0$ if so. Then $d=(\lambda-D_c)^{-1/2}\le1.5/\sqrt{.96}$ by next cash at zero. Concavity in
+$\lambda$ gives
+\[
+ Z(W-W_0)/D_c\le (Z/u)(1+d/(2u))<71 .
+\]
+This uses $Z/u\le.97/.03$ when $D_c>0$. If both slacks vanish the loss is zero. At $Z<0$ exchange the paths. Thus, since
+$71(.014)<1$, $k_{t+1}Z^2(W-W_0)\le\mathcal L$.
+
+Multiply the conditional bound~\eqref{ra2:eq:conditional} by $k_{t+1}H'Z^2$, subtract $H'\mathcal L$, expand the slacks and shift one
+date, using $R\lambda-r\nu=rWy+ev\lambda$. This proves~\eqref{ra2:eq:comp}. These shifts converge absolutely. We have
+$a'\le .97(1.052)a+1.5$, mean assets bounded by clearing and the individual maximum growing at most as $(.97\cdot1.052)^t$. Thus
+discounted second moments are summable. Reference assets are bounded and consumption is bounded away from zero.
+\end{proof}
+
+\paragraph{Finite comparison.}
+Set $h=1$, $V=1-\tau c^2/H$. Extract $he\tau vX$ from $I$. For $v\ne0$ put $z=y/v$, $Q=X/v$. Divide the remainder by $HWv^2$. It is a
+weighted sum of quadratics
+\[
+ Az^2+BzQ+CQ^2+Dz+EQ+F
+\]
+with $L=k_{t+1}UP_j$ and
+\begin{gather*}
+ A=U+L,\quad B=r(h-U-2L)+heVvj/2,\quad C=Lr^2-k_t hT_j,\\
+ D=-(U+2L)M,\quad E=2LrM+hecV/2,\quad F=LM^2 .
+\end{gather*}
+This uses $\lambda/W=c/2+y\sum\omega_j j/2$. For $v>0$ optionally subtract a nonnegative multiple of $Q+b/v$ by feasibility. Require
+$C>0$, eliminate $Q$ to get $az^2+dz+f_0$ with $a>0$. For $\theta\in\{1,1/2,1/4,1/8,1/16\}$ set $\sigma_0=(1+\theta/2)v/c$,
+$J=4\theta/(1+\theta)^2$. Convexity of $d^2/(1+d)$ at $d=u/c$ gives by tangency at $\theta$
+\[
+ 1/W=c^3d^2/(1+d)\ge c^3J(1+\sigma_0 z)/2 .
+\]
+Hence a sufficient charge is $2Ht/(c^3he\tau SJ)$ with
+\[
+ d_0=d^2-4af_0,\quad b_0=4a-2d\sigma_0,\qquad
+ t=\frac{2d_0}{b_0+\sqrt{b_0^2-4\sigma_0^2d_0}} .
+\]
+Here $d$ again denotes the linear coefficient. Use zero for $d_0\le0$, otherwise require $b_0>0$ and positive radicand for a chosen
+tangent. This makes the discriminant after adding $t(1+\sigma_0 z)$ nonpositive. The second program clears $4C$ first. To avoid
+interval losses put $q=eVvj/2$ and use
+\[
+ 4AC-B^2=4U\{k_{t+1}P_j(r^2+rq-k_tT_j)-k_tT_j\}-[q-r(U-1)]^2 .
+\]
+
+At $v=0$ the same pivots suffice for the homogeneous form. Let $b_*$ dominate the two charges. Then $I\ge e\tau(vX-S b_*v^2)$. Use 8,
+8, 20 and 12 subdivisions of the reference band at epoch start across bands 1 to 4. The rival step is $.003$ in the first program and
+$.004$ in the second ($.003$ in band 3), clipping at the endpoints. Monotonicity bounds secants in both arguments. Bound next
+consumption ratios on the whole reference epoch, allowing also the opening of the next epoch, and bound $k_t$ over each epoch with the
+given increment. Use wealth steps $.02$ to 20, $.04$ to 40 and $.10$ thereafter. The net saving upper slope is $(1-p)R-1$. Integrate
+the maximum bin charge between the lower and upper asset quantiles separately by labor state and price rectangle. This follows by
+coupling the true quantile with both bounding quantiles, using weak tails at the bin edges. All common price rectangles are covered
+separately in the checks. Table~\ref{ra2:tab:charge} gives the result.
+
+\begin{table}[ht]
+\centering
+\caption{Largest mean charge in the comparison with an arbitrary rival, as a share of the clearing term, rounded up over all epochs. A
+share below one leaves no room for a second path.}\label{ra2:tab:charge}
+
+\smallskip\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+&Band 1&Band 2&Band 3&Band 4\\
+\midrule
+First program&$.689$&$.658$&$.983$&$.958$\\
+Second program&$.653$&$.608$&$.903$&$.849$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All are strictly below one. The price pair is common across histories, so $e\tau S(1-\E b_*)v^2$ is a lower bound on $\E I$. Since
+$\E X=Sv$ and $e>0$, Lemma~\ref{ra2:lem:comp} forces $v=0$ on every date. Strict concavity identifies the household choices. This
+proves uniqueness against arbitrary rivals and completes the proof of Theorem~\ref{ra2:thm}, given the arithmetic of the next
+subsection.\qed
+
+\subsection{Arithmetic and the two sets of programs}\label{ra2:arithmetic}
+The finite tests have the implications given above. Floating-point searches and trial generation carry no weight. The programs require
+assertions, nearest binary64, extended precision with at least 64 significand bits for the law in the first program, and no contraction
+or fast math. The file \prog{ARITHMETIC.md} in the folder of the programs details the operation counts, grids and guards.
+
+\paragraph{Dated bounds and date zero.}
+The first program uses directed integers with billionth thresholds and $5\cdot10^{-9}$ outward threshold padding. The second uses exact
+price brackets at $10^{-12}$ and guarded positive-weight interpolation, evaluates the power mean by a product divided by a root mean
+square, and checks containment of all emitted tables. Both use integer tails. The initial test integrates positive cost jumps against
+upper tails in the first program and masses against increasing costs in the second.
+
+\paragraph{Centers.}
+For stationary inputs the first program checks the graph breakpoints. The second splits at zero saving and successor knots, checking
+all degree-four Bernstein coefficients of $\beta r'c^2(pH^2+(1-p)L^2)-L^2H^2$ for successor consumptions $L,H$, with sign nonpositive
+below and nonnegative above. A lower consumption bound must also be affordable. An upper bound above cash is automatic. This tests the
+threshold at proposed saving. The stationary ratio argument applies equally to these tests.
+
+\paragraph{All trials.}
+The first program directly builds lower chords and lifts upper chord endpoints by the largest adjacent graph deficit at any breakpoint,
+using $.094$ in the curvature correction. The second uses lower chords and upper affine bounds. At grid asset $u$ evaluate two successor
+affine majorants there and take the tangent of the concave power mean at that positive pair. This gives a threshold majorant
+$h+z(a-u)$, hence consumption at most $\min(m,[h+z(m-u)]/(1+z))$, also at the corner. At the terminal date take affine intercepts
+maximizing the gap over the upper table knots. It suffices that upper lines hold on the interval from zero to the supremum of actual
+holdings conditional on each labor state. Saving is continuous and monotone and both transitions have positive probability, so actual
+saving there stays in the successor intervals. Tangency needs only positive inputs at the anchor even when it lies outside. Lower proxy
+atoms stay in these intervals by convex order applied to excess over the supremum. Upper proxy atoms use the lower chords, valid through
+the whole grid by concavity and constant extension of lower thresholds.
+
+\paragraph{Transport.}
+The first program uses guarded aggregation. The second uses integer conditional masses with denominator $10^{17}$. After transition round
+cumulative masses up in the lower law and down in the upper, preserving total mass. Both use the tail argument in
+Section~\ref{ra2:center}.
+
+\paragraph{Quadratics.}
+The first program uses intervals inflated by $10^{-14}(1+|x|)$ per operation, with power and square root proposals checked by integer
+powers of intervals. The second separately encloses saving levels and uses separate interval operations, with relative padding
+$3\cdot10^{-15}$ and absolute padding at least $10^{-23}$. Price powers in the second use interval power tests or binomial series with
+explicit remainder. Both check the positive pivots and final inequalities, using separately generated storage tables. Separate programs
+check the actual emitted price intervals for gaps on both axes, the infinite tail, every center coordinate and the adjacent scale cells.
+Verification includes the full scale cells and all dates after the final stored coordinate.
+
+\paragraph{What the two sets share.}
+The trial paths, the bands, the schedules $k_t$ and the weights $H$, $\mu_t$ and $\tau$ are choices that both programs test. The
+first program for the capital bounds produces the certificate \prog{corridor.witness}, and the second checks it. One generator proposes the stationary consumption tables for both, and each program tests them
+in its own way. The second program computes its own dated thresholds and laws, checks that the tables printed by the first contain them,
+and then uses the printed tables.
+
+\paragraph{Programs.}
+Table~\ref{ra2:tab:programs} lists the programs, which are in \prog{code/risk_aversion_two/}, and the result files, which are in
+\prog{outputs/risk_aversion_two/}. In the names of the result files, $n=1,\ldots,4$ is the number of the band. The command
+\texttt{python3 -B} \prog{code/risk_aversion_two/run.py} repeats every check; it takes about an hour.
+
+\begin{table}[ht]
+\centering
+\caption{The finite inequalities of this section, the two programs that check each of them, and their saved
+results.}\label{ra2:tab:programs}
+
+\smallskip\footnotesize
+\begin{tabular}{@{}p{.32\linewidth}p{.18\linewidth}p{.21\linewidth}p{.2\linewidth}@{}}
+\toprule
+Inequality&First program&Second program&Result files\\
+\midrule
+\raggedright Stationary return, Lemma~\ref{ra2:lem:center}&
+\raggedright \prog{w1/stage.cpp}&
+\raggedright \prog{aim3/center_b.cpp}&
+\raggedright \prog{stationA.txt}, \prog{directB.txt}\tabularnewline
+\addlinespace[2pt]
+\raggedright Dated thresholds and joint tails, Section~\ref{ra2:dated}&
+\raggedright \prog{A/dynamic.cpp}&
+\raggedright \prog{B/dynamic_b.py}, \prog{B/dynamic_b.cpp}&
+\raggedright \texttt{dynamicA}$n$, \texttt{dynamicB}$n$\tabularnewline
+\addlinespace[2pt]
+\raggedright Error of the four direct trials, Lemma~\ref{ra2:lem:center}&
+\raggedright \prog{w1/fast.cpp}&
+\raggedright \prog{w3/fast.cpp}&
+\raggedright \prog{directA.txt}, \prog{directB.txt}\tabularnewline
+\addlinespace[2pt]
+\raggedright Error of the $1{,}985$ mesh trials, Lemma~\ref{ra2:lem:center}&
+\raggedright \prog{w1/fast.cpp}&
+\raggedright \prog{w3/mesh_b.py}, \prog{w3/mesh_b.cpp}&
+\raggedright \prog{centerA.txt}, \prog{midA.txt}, \prog{centerB.txt}, \prog{midB.txt}\tabularnewline
+\addlinespace[2pt]
+\raggedright Cost at date zero~\eqref{ra2:eq:initial}, the floor on $N$ and the means of $\mu_t$&
+\raggedright \prog{A/start.cpp}&
+\raggedright \prog{B/negcost.py}&
+\raggedright \texttt{initialA}$n$, \texttt{initialB}$n$\tabularnewline
+\addlinespace[2pt]
+\raggedright Condition~\eqref{ra2:eq:K} on $K$ at every date&
+\raggedright \prog{A/derivative.cpp}&
+\raggedright \prog{B/negative.cpp}&
+\raggedright \texttt{derivativeA}$n$, \texttt{derivativeB}$n$\tabularnewline
+\addlinespace[2pt]
+\raggedright Capital bounds~\eqref{ra2:eq:corridor} for every rival&
+\raggedright \prog{old/corridor.cpp}&
+\raggedright \prog{old/corridor_b.py}&
+\raggedright \prog{corridor.txt}, \prog{corridorB.txt}\tabularnewline
+\addlinespace[2pt]
+\raggedright Charge against any rival, Table~\ref{ra2:tab:charge}&
+\raggedright \prog{A/global.cpp}&
+\raggedright \prog{B/global_b.cpp}&
+\raggedright \texttt{globalA}$n$, \texttt{globalB}$n$\tabularnewline
+\addlinespace[2pt]
+\raggedright Covering of prices, dates and scales; margins of Table~\ref{ra2:tab:margins}&
+\raggedright \prog{check.py}&
+\raggedright \prog{check_results.py}, \prog{B/coverage_b.py}&
+\raggedright \prog{coverage.txt}, \prog{summary.txt}, \texttt{coverB}$n$\tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section{Productivity changes of one percent at risk aversion three}\label{ra3:sec}
+At relative risk aversion three we prove uniqueness and convergence for productivity changes of ordinary size, up to about one
+percent in either direction.
+
+\begin{theorem}[Productivity changes of one percent at risk aversion three; computer-assisted]\label{ra3:thm}
+In the annual two-state economy let relative risk aversion be three, with no taxes. Start in the stationary joint law and multiply
+productivity permanently and without warning by $A$. For every
+\[
+ A\in[1.016^{-16/25},.984^{-16/25}]\supset[.989893,1.010376]
+\]
+there is exactly one perfect-foresight equilibrium up to null histories. Capital converges to the new steady stock and the joint
+law converges in Wasserstein distance of order one. In particular the result covers the $1\%$ increase and the full interval
+$[.99,1.01]$.
+\end{theorem}
+
+\noindent ``Up to null histories'' means that prices are unique at every date, and that the plan of every household is unique for
+its initial assets and labor history. The theorem excludes every other equilibrium, whether or not it converges or stays near the
+steady state.
+
+\paragraph{Limits of the theorem.}
+The theorem holds for one calibration, the two-state annual benchmark of Section~\ref{sec:model}, and for risk aversion exactly
+three, not for values near three. The economy starts from the stationary law before the change, and the change is permanent and not
+anticipated. Convergence is proved without a rate. Changes outside the interval are not decided. The proof does not extend to them as it stands. Wider price bands raise the bound on the charge at future dates, and what is then left of the margin in the existence step does not cover the cost of the initial scale at the spacing used here. At a productivity multiplier of $1.10$, moreover, the starting stock lies below the lower bound used here for every rival. For the range $[.90,1.10]$ we computed these costs and checked the trial residuals at six multipliers only. This does not decide how many paths there are.
+
+\paragraph{Programs.}
+The programs are in \prog{code/risk_aversion_three/}, and \texttt{python3 -B} \prog{code/risk_aversion_three/run.py} runs all of them.
+Each finite inequality is checked by two separately written programs, which we call the first and the second program;
+Table~\ref{ra3:tab:programs} at the end of the section names them. The two share the proposed tables, the trial paths, the price
+band, the parameters of the weights and the inputs from Paper~2. Each checks the proposed tables with its own arithmetic.
+
+\paragraph{Notation in this section.}
+A prime denotes the next date unless a derivative is explicitly indicated. The unit is the stationary wage of the destination
+economy, except in Section~\ref{ra3:corridor}, which uses the wage at $K_R$, the stock with gross return $1/\beta$. In
+Sections~\ref{ra3:bands} to~\ref{ra3:existence}, $b$ and $c$ are assets and consumption on a trial path, and $b_0$ is the initial
+draw from the stationary law. In Section~\ref{ra3:rival}, $(b,c)$ belong to the constructed path (``the reference'', which moves)
+and $(a,u)$ to an arbitrary rival. Several letters are used again with a new meaning, which is stated where it begins. The function
+$\rho(r)$ is a change of units and the number $\rho$ a bound on a residual. The pair $L,J$ brackets the return in
+Section~\ref{ra3:trial}, $[L,U]$ brackets a ratio of stocks in Section~\ref{ra3:corridor}, and in Section~\ref{ra3:rival} $J$ is a
+ratio of consumptions and $L$ a coefficient. The letter $B$ is the bound on the initial cost in Section~\ref{ra3:existence} and the
+ratio of $K_R$ to its wage in Section~\ref{ra3:corridor}. The letter $U$ is $H'/H$ in Sections~\ref{ra3:existence}
+and~\ref{ra3:rival}, $\mu$ is a charge in Section~\ref{ra3:existence} and a marginal utility in Section~\ref{ra3:rival}, and $A$ is
+the productivity multiplier except for the products $A_j$ in Section~\ref{ra3:rival}.
+
+The proof constructs a clearing path in a dated price band and excludes all rivals, including those outside that band. The
+implications of the finite inequalities are analytic. The bounds themselves require computer assistance. The proof of
+Theorem~\ref{ra3:thm} takes the rest of this section.
+
+\subsection{Households and units}\label{ra3:model}
+
+Use $\beta=.96$, production $A K^{.36}$ at unit labor, depreciation $.08$, no aggregate uncertainty, labor
+$\ell_L=.8,\ell_H=1.2$ and $P_{ii}=.9$. Households choose nonnegative savings and positive consumption to maximize expected
+discounted CRRA utility. Capital equals mean incoming assets. Invariant labor masses are halves. Couple households with the
+same initial draw and the same labor draws throughout.
+
+We use the stationary inputs of Paper~2, Section~20. For $\gamma=3$ the stationary gross return $R_*$ lies in
+$(1.03733,1.03736)$, and stationary assets are bounded by 101. (Paper~2, Section~20.1, gives the bound 100 at the ends of
+this interval in their own wage units; the change of units is by a factor of at most 1.00009.) In destination stationary wage
+units, at stock $x$ times the destination steady stock $S$,
+\[
+ S=.5625/(R_*-.92),\quad r(x)=.92+(R_*-.92)x^{-.64},\quad Y_i(x)=\ell_i x^{.36}.
+\]
+Scaling goods and assets by $A^{25/16}$ preserves optimality and clearing. Thus the initial assets are $s b_0$ for stationary
+assets $b_0$ and $s=A^{-25/16}$. Set $\gamma=3$. Paper~2, Section~20.4, compares saving in common units after multiplying
+wealth and consumption at return $r$ by $\rho(r)=1+3(r-1.03733)$. We use both its individual bracket and the wider comparison
+with $k=2,h=3,B=190$, so the scaled comparisons include the endpoint knots.
+
+This wider comparison is part of the proof of Theorem~19 of Paper~2 (Section~20.4, ``Two types of comparison''), not of its
+statement. It covers every risk aversion in $[2,3]$, hence the endpoint three, and says that scaled saving rises with the
+return, for returns in $[1.03733,1.03902]$ and on assets up to 190. The programs \prog{wide.py} and \prog{region.py} of
+Paper~2 check it.
+
+At cash $M$ the threshold for saving $a$ is
+\[
+ d_i(a)=\left[\beta r'\sum_jP_{ij}C'_j(r'a+Y'_j)^{-\gamma}\right]^{-1/\gamma}.
+\]
+Save zero if $M\le d_i(0)$ and otherwise solve $a+d_i(a)=M$. The power mean is increasing, concave and homogeneous. Backward
+induction from consuming all gives increasing concave cash consumption $C_i$ and nondecreasing saving. Indeed after the
+corner the graph is $(a+d_i(a),d_i(a))$. A lower cash slope $p=\max(0,1-(\beta/r_{\min}^{\gamma-1})^{1/\gamma})$ propagates
+since superadditivity gives threshold slope at least $p/(1-p)$. Ordered rows give higher consumption in the high state at
+common assets. Comparison with deterministic all-low and all-high incomes bounds the ratio by 1.5 by homogeneity and
+monotonicity in wealth.
+
+On compact positive price ranges finite plans converge to the unique optimum continuously in cash and prices in the product
+topology. Utility is bounded above by zero and consuming future income gives a uniform discounted lower tail bound. Truncated
+values converge uniformly, finite-date cash is bounded on bounded initial sets, and strict concavity identifies the initial
+choice by compact maximization. Euler conditions and slopes pass to the limit. Finite-date means are continuous by dominated
+convergence.
+
+\subsection{Enclosing arbitrary paths near the trials}\label{ra3:bands}
+
+Write $R=R_*$ and use $R\in[1.03734765,1.03734771]$ by Section~\ref{ra3:trial}. Let $x_0=s\in[.984,1.016]$. For $t\ge0$,
+enclose $x_t$ in $[l_t,u_t]$ given by
+\[
+ 1\ \pm\ \left(.00156+.016(.95)^{\min(t,96)}\right),
+\]
+rounded out to billionths. The file \prog{band} records these bounds. Put $M_i(a,x)=r(x)a+Y_i(x)$, $g(x)=(.96r(x))^{1/3}$ and
+let $H_i$ be the row power mean of order $-3$. The lower cash slope $p$ is .036 through date 62, .037 thereafter and at
+stationarity. Check $(1-p)^3r^2\ge.96$ at the low return on each date. The weaker floor can always be retained when stepping
+across the change.
+
+Write $C_i(m)$ for cash consumption. Use the grid $a_n=.005n$ through 160. At lower threshold bounds $d^-_n$, the points
+$(a_n+d_n^-,d_n^-)$ lie weakly below the cash consumption graph. Join them and the origin by chords and extend beyond the
+last knot at slope $p$ to form $C^-$. At upper bounds $d^+_n$, cash $K_n=a_n+d_n^+$ permits saving at least $a_n$. At $m$ a
+lower saving bound is the maximum of zero, the last passed grid saving and $a_n-(1-p)(K_n-m)$ at the lowest unpassed knot.
+Omit absent terms. Subtraction from $m$ gives $C^+$. Both constructions use increasing knot cash levels. Running maxima of
+threshold bounds are valid by monotonicity.
+
+For a backward step use the next endpoints $x_k$ with width $D_x=u-l$ and a valid lower slope at the successor date.
+Superscripts on $M_{jk}$ and $g_k$ use the respective endpoints of $R$. Put $m_{jk}^-=M_{jk}^--.60D_x^2$, $m_{jk}^+=M_{jk}^+$
+and $m_j=\max_k m_{jk}^+$. At each savings knot take
+\[
+ d_i^- =\min_k H_i\left(\left(\frac{C_j^-(m^-_{jk})}{g_k^++ .002D_x^2}\right)_j\right),
+\qquad
+ d_i^+=H_i\left(\left(\max_k
+ \frac{C_j^+(m_j)-p(m_j-m^+_{jk})}{g_k^-}\right)_j\right).
+\]
+Indeed $u=x^{-.64}\ge.8$ has range length at most $.64 D_x/.85^2$. Cash is affine in $u$ plus $\ell_j u^{-9/16}$. Its second
+derivative is between zero and $1.2(9/16)(25/16)/.8^3$. The concave $g$ has absolute second derivative at most
+$2(.96\cdot.11902)^2/(9\cdot.99^5)$. Multiplication by squared length divided by eight gives the two chord allowances. Thus
+cash dominates interpolation of $m^-_{jk}$ and $g$ is bounded above by interpolation of the padded upper values. Concavity of
+consumption and of $H_i$ and homogeneity give the lower formula by comparing interpolated numerator and denominator. For the
+upper formula use the opposite chords and $C_j(M_j)\le C_j^+(m_j)-p(m_j-M_j)$, then maximize each component ratio at an
+endpoint.
+
+Initialize thresholds by zero and 200, valid by next cash and $g>.99$. Take 500 backward steps on the frozen band at 96, then
+96 individual steps. Separately take 500 steps at stationary prices with slope $.037$. These are finite bounds on
+infinite-horizon policies. Pool thresholds by pointwise minima and maxima from each epoch start $0,4,8,16,32,64$ through the
+next start inclusive, ending at 96. Use the frozen table for every date from 96.
+
+\paragraph{Laws.} Use the grid $b_j=.001j$ through 160. At each grid asset take lower cash $\min_k m_{ik}^-$ and upper cash
+$m_i$, now using the current band. At lower cash subtract $C^+$, and at upper cash subtract $C^-$. Round the resulting
+savings down and up to grid points with outward arithmetic and a floor of zero. For stationary comparisons both maps may be
+capped at 101 by the supplied stationary support. For each map and state let $J_i(j)$ denote the least index at which the new
+grid saving reaches $b_j$, with an extra index of tail mass zero if none does. From joint weak tails $q_i(j)=\Pr(b\ge b_j,i)$
+of the comparison law update
+\[
+ q'_k(j)=\sum_i P_{ik}q_i(J_i(j)).
+\]
+Round down for lower tails and up for upper tails. This propagates the ordering by coupling ordered assets conditional on
+labor, using monotonicity of actual saving and shared labor transitions. The upper calculation checks that assets capable of
+exceeding 160 have zero incoming mass.
+
+Start stationary lower and upper laws at zero and 101 with labor probabilities one half. Use 2,300 iterations, valid by
+invariance. For a band $[s_-,s_+]$ read initial tails at indices $\lceil j/s_-\rceil$ and $1+\lfloor(j-1)/s_+\rfloor$
+respectively for $j>0$. At zero keep mass one half. This rounds upper scaled assets up. Push forward for 96 dates with
+individual bounds. Pool joint tails by minima and maxima over each epoch excluding its right endpoint.
+
+For dates from 96 onward start comparisons at zero and 160. Improve them 2,300 times by applying the frozen map and taking
+minima of lower and maxima of upper tails with the original bounds at date 96. Each pass covers all dates from 96 by
+separating the first date and its successors. The upper endpoint check justifies the initial invariant support bound. Keep
+this tail separate from dates 64--95. Retain every tenth index. For increasing payoffs use upper masses given by differences
+of successive upper tails on the retained grid, evaluating at the right endpoint of each interval. For decreasing payoffs use
+lower masses at left endpoints. This follows by rounding actual holdings down to the retained grid and comparing weak tails.
+Both programs check that the last upper tails vanish.
+
+\subsection{Trial residuals}\label{ra3:trial}
+
+\begin{lemma}[Trial residuals; computer-assisted]\label{ra3:lem:trial}
+Put $F_t=x_t-\E b_t/S$ for optimal holdings on a trial path. For the two direct rows $A=1.01,.99$ in \prog{g1/example.txt} use $x_0=A^{-25/16}$ exactly. Check this differs from one plus the recorded deviation by less than
+$10^{-12}$ using sixteenth powers. For the 129 and 128 rows of \prog{g1/mesh.txt} and \prog{g1/mid.txt}, use the recorded initial
+deviations exactly. Deviations from one are in trillionths for dates 0 through 699 and zero thereafter. Then
+\[
+\begin{gathered}
+ L=1.0373476752<R_*<1.0373476780=J,\\
+ \|(F_t)_{t\ge1}\|_2<\rho,\qquad
+ \rho=.000067\text{ direct},\quad .000090\text{ mesh}.
+\end{gathered}
+\]
+\end{lemma}
+
+\begin{proof}
+At both endpoint returns enclose stationary consumption with the four proposed piecewise linear tables. In the first program
+check the cash graph of Section~\ref{ra3:model} using threshold chords on each savings segment. For an upper bound increase
+both endpoint thresholds by $.12501\,d_{\rm right}(a'/a-b'/b)^2$, taking the larger incident correction, where
+$(a,b),(a',b')$ are the two successive pairs of successor consumptions. The second derivative in segment units has absolute
+value four times the threshold times the product of normalized inverse-cube weights times the squared difference of log
+derivatives. The product is at most $1/4$ and the difference in magnitude is largest on the left. Interpolation costs at most
+one eighth of the maximum curvature. Check the proposed current graph below or above the resulting graph at all breakpoints
+of both. A minimum ratio of true to lower consumption below one would imply greater true saving at that point. Strictly
+higher successor consumption at that saving and homogeneity then contradict the minimum ratio by the Euler equation. The
+maximum ratio above one for the upper bound gives the reverse contradiction. The second program instead splits at successor
+knot preimages and checks coefficients in the degree-six Bernstein expansion of
+\[
+ .96r c^3[p_i C_H^3+(1-p_i)C_L^3]-C_H^3 C_L^3,\qquad p_i=P_{iL},
+\]
+nonpositive for the lower bound and nonnegative for the upper where saving is positive, as in Paper~2, Section~20.
+
+Propagate bounds on expectations of increasing convex wealth functions separately by label. True saving is increasing and
+convex, preserving this class under composition and expectation. At comparison atoms use the relevant bound on saving, then
+split onto neighboring grid points preserving the mean for an upper bound, or pool into conditional means by destination
+label for a lower bound. Jensen gives the stated directions. The approximated policies need no shape assumption for this
+step. Start stationary bounds at zero and 100 by the endpoint support from the checked invariant graphs. After $n=5300$ steps
+in the first program and 5700 in the second require the upper mean at $L$ below $.5625/(L-.92)$ and the lower at $J$ above
+$.5625/(J-.92)$ including rounding errors. This brackets the unique stationary return by continuity. Take lower and upper
+stationary proxies $\nu^-,\nu^+$ at $L,J$, dividing and multiplying their assets respectively by $m=\rho(J)/\rho(L)$ by
+Section~\ref{ra3:model}.
+
+Start the trial with both proxies multiplied by the trial scale. Use backward comparison through $T=700$, then transport
+forward to terminal proxies $\mu^\pm$. At $T$ the scaled saving order gives
+\[
+ C_J^-(b/m)-(J-L)(b+3.6)\le C_*(b)
+ \le C_L^+(mb)+(J-L)(b+3.6)
+\]
+in incoming asset coordinates, by evaluating at common scaled wealth $\rho(R_*)b$ and using monotonicity. The second program
+uses $s_L(b)/[1+3(J-L)]\le s_*(b)\le[1+3(J-L)]s_J(b)$ for the saving functions. Apply only inside the verified domain. The
+second program extends upper consumption beyond 99 by the upper value at 99 and an upper secant slope from 98 to 99, and
+lower consumption by monotonicity. The first program repeats the graph comparisons on the trial, with factor .1251. The
+second program uses lower chords and upper supporting lines. A line dominating successor consumption in each state gives an
+upper threshold line by the power mean's supporting plane. A threshold line of slope $d$ becomes a cash line of slope
+$d/(1+d)$, also valid at the corner by the cash bound.
+
+In the first program let $\epsilon=8\cdot10^{-11}$. Let $b_t^\pm$ be the resulting means. Compute
+\[
+ d_t=\max\left(0,\ x_t-
+ [b_t^--(n+t)\epsilon](L-.92)/.5625,\ 
+ [b_t^++(n+t)\epsilon](J-.92)/.5625-x_t\right)+10^{-11}.
+\]
+For two discrete laws define
+\[
+ G(P,Q)=\sum_i\max_{k\ge0}\int(b-k)_+\,d(P_i-Q_i)(b),
+\]
+where subscripts denote joint masses by label. Only zero and the two lists of atom locations need be tested. Denote
+stationary and terminal proxies by $\nu^\pm$ and $\mu^\pm$, and set
+\[
+ g=\max\{G(\mu^+,\nu^-),G(\nu^+,\mu^-)\}+(2n+T)\epsilon+10^{-10}.
+\]
+The final check is
+\[
+ \sum_{t=1}^T d_t^2+(4.2g)^2 < \rho^2.
+\]
+
+The second program uses outward projection, $10^{-10}$ on each normalized mean and outward conversion for the terminal
+comparisons. To see why the tail test suffices, conditional expected wealth $j$ dates later at the true stationary prices is
+increasing, convex and $.99862^j$-Lipschitz in current wealth. Subtract its value at zero separately within each label. Those
+constants cancel between the true terminal and stationary laws. Every resulting function is a nonnegative mixture of
+$(b-k)_+$ with total weight at most $.99862^j$, by integrating its increasing right derivative. Hence mean discrepancies are
+at most $g(.99862)^j$. Dividing by $S$ and summing squares for $j\ge1$ costs less than $(4.2g)^2$. Indeed
+$(.96J)^{1/3}<.99862$. Section~\ref{ra3:arithmetic} gives the operation bounds.
+\end{proof}
+
+\subsection{From the trial to an equilibrium}\label{ra3:existence}
+
+The interlaced rows give every scale from .984 to 1.016 in steps of .000125. Fix a center $\hat x$ with initial scale $\hat
+s$ in the same band as $s$, $|s-\hat s|\le\delta$. Use $\delta=0$ directly and $.0000625$ on the mesh. Put the future
+coordinates $1,\ldots,n$, $n\ge700$, in the closed Euclidean ball of radius $D=.00156$ around the center, keeping later
+coordinates one. Join the center to a boundary trial by a straight line, varying the initial scale on the same line. Initial
+assets are always $x_0 b_0$ with $b_0$ here the original draw. Both endpoints lie in the convex band of
+Section~\ref{ra3:bands} since we check
+\[
+ l_t+D\le\hat x_t\le u_t-D\qquad (t\ge1).
+\]
+
+\begin{lemma}[Differentiation]\label{ra3:lem:diff}
+Write $v=\dot x$, use $b$ for current assets, $c$ for consumption, $X=\dot b$, $Z=X'$, $y=\dot c$, and
+\[
+ e=.64(r-.92)/x,\quad e_* = .64(R_*-.92),\quad M=.36x^{-.64}\ell_i-eb,
+ \quad y=rX-Z+Mv .
+\]
+Put $H=(1+.041b)^3,\ U=H'/H,\ W=3H/c^4$. Take bounded coefficients $K=Wk_{ti}(b)$ and $P=\E_t K'$. For almost every
+point of the line,
+\[
+ 0=\E[-WU Zy+PZ^2]_0+
+ \sum_{t\ge1}\E\left\{W[(\beta r X-UZ)y+\beta e c v X/3]+PZ^2-KX^2\right\}_t .
+\]
+\end{lemma}
+
+\begin{proof}
+For fixed $n$ the stationary continuation has Lipschitz consumption and saving. Finite backward induction gives local
+Lipschitz dependence on the line parameter, uniformly on bounded cash sets. The threshold uses positive consumptions and
+inversion of $a+d(a)$ is 1-Lipschitz in cash and in uniform shifts of $d$, including at the corner. Forward induction gives
+the same property along histories. Fubini and countably many dates give simultaneous differentiability almost everywhere,
+also for both successors. A null set of line parameters is enough, because the market-clearing errors are Lipschitz along the
+line and are therefore the integrals of their derivatives. For Euler slack $D_c=c^{-3}-\beta r'\E_t(c'^{-3})$ we have
+$Z\dot D_c=0$. At positive saving slack vanishes locally, and at zero saving the derivative of nonnegative saving is zero. In
+the product $H' Z\dot D_c$ the current marginal contributes $-WU Zy$. At the next date the two shifted terms are $W\beta rX
+y$ and $W\beta e c v X/3$, using $X'=Z$. Add the telescoping squares starting at $P_0 Z_0^2$. No derivative of $H$ or $K$ is
+taken. After date $n$ the stationary saving contraction gives geometric decay of derivatives, justifying summation. The
+finite-date bounds justify differentiating expectations.
+\end{proof}
+
+\paragraph{Initial cost.} Write $A_0$ for the derivative in $s$ of $.92s b_0+s^{.36}[(R_*-.92)b_0+\ell_i]$. Since
+$y_0=A_0v_0-Z_0$ and $P_0\ge0$, completing the square costs at most $Bv_0^2$ in expectation if $\E[WU A_0^2/4]\le B$.
+Split the scale in steps of .01 from the left, shortening the last. In each stationary asset bin of width .01 use lower cash
+and lower chords for $c$, upper cash less this bound for $b'$, and the upper asset, upper return and lower scale for $A_0$.
+Integrate the running maximum by label against upper stationary tails, and maximize over scale cells.
+
+\paragraph{Future costs.} Set
+\[
+ \mu=.14+.016b+.075(b-16)_+^2+.006(b-10)_+^2+.14(1-b/1.5)_+,
+ \qquad T=.32c(e-e_*c^3/H).
+\]
+Integrate increasing and decreasing parts separately by Section~\ref{ra3:bands}. Since $WT=W\beta ec/3-\beta e_*$, require in
+each .005 asset bin through 160, each label and each date from one,
+\begin{equation}
+ W[(\beta rX-UZ)(rX-Z+Mv)+TvX]+PZ^2-KX^2+\mu v^2\ge0 .\label{ra3:eq:point}
+\end{equation}
+At positive saving the Euler equality yields the lower bound on $P/(WU)$
+\[
+ q=(\beta r')^{-4/3}
+ \frac{p_i l^4 k_L^-+(1-p_i)k_H^-}{(1-p_i+p_i l^3)^{4/3}},
+ \qquad l=c'_H/c'_L,
+\]
+where $k_i^-$ denotes a successor lower bound. Take the lowest value on the allowed bins, returns and consumption ratios from
+Section~\ref{ra3:bands}. Differentiation places the minimum at $k_H^-/k_L^-$ clipped to the ratio interval. Indeed $W'/
+(WU)=(c/c')^4$ and Euler eliminates the level of successor consumption. At zero saving $Z=0$, so replacing $P$ is harmless.
+Cash and consumption bound possible saving. To tighten the range of net saving on a bin, its incremental slope is at most
+$(1-p)r-1$. For the upper bound use the left endpoint plus the positive part of this slope bound times width, reversing for
+the lower bound at the right.
+
+Writing $a=1/(1+q)$, eliminate $Z$ and then $v$. With $J_0=T+rMa[\beta q-(U-\beta)/2]$, the two finite checks are
+\[
+ G=\mu-WUM^2a/4>0,\qquad
+ 0<k\le ar^2[\beta q-(U-\beta)^2/(4U)]-WJ_0^2/(4G).
+\]
+Where upper cash lies below the lower zero-saving threshold, just check $0<k\le\beta r^2-W(\beta rM+T)^2/(4\mu)$. From 96 use
+one table. Iterate the upper bounds capped at .25 to obtain proposals. Accept only when the table itself passes all interval
+tests against its own successors. Work backward to date one, taking the minimum across current price pieces. The first
+program uses two terminal price pieces, separate minima by successor label and $2\cdot10^{-7}$ deductions. The second program
+uses one terminal piece, minimizes conditional bounds over common successor bins and deducts $10^{-8}$. The full successor
+price range remains in both.
+
+\paragraph{Existence.} Put $F_t=x_t-\E b_t/S$. Then $\E X=S(v-\dot F)$ and $\beta e_*S=.3456$. Write $M_\mu$
+for an upper bound on $\E\mu_t$ at all dates from 1. Integrate Lemma~\ref{ra3:lem:diff} and \eqref{ra3:eq:point} on
+the line. The center error costs at most $.3456D\rho$ by Cauchy--Schwarz. On the boundary, using future coordinates on the
+left,
+\[
+ .3456\langle v,F\rangle/D^2
+ \ge .3456(1-\rho/D)-M_\mu-B(\delta/D)^2 .
+\]
+
+\begin{table}[ht]
+\centering
+\caption{Bounds used in the existence step.}\label{ra3:tab:bounds}
+
+\smallskip\small
+\begin{tabular}{lcc}
+\toprule
+Bound&First program&Second program\\
+\midrule
+Initial $B$&$21.534076$&$21.519672$\\
+Maximum mean $M_\mu$&$.262564$&$.262517$\\
+Direct residual norm&$.00006429$&$.00006661$\\
+Maximum mesh residual norm&$.00008579$&$.00008830$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{ra3:tab:bounds} gives the bounds of the two programs. With $B=21.535,M_\mu=.26257$ the right side exceeds .0681
+directly and .0285 on the mesh. If the projected continuous $F$ had no zero, the map $\hat x-DF/\|F\|$ would have a Brouwer
+fixed point contradicting this sign. Date zero clears by construction. Let $n$ increase. A diagonal subsequence converges
+coordinatewise in the same ball by the finite partial sums. Continuity yields clearing on every date. Call this path the
+reference.
+
+\paragraph{Convergence.} The center is eventually constant, so $x-1$ is square summable and $x_t$ tends to one. By
+Section~\ref{ra3:model} the shifted saving rules converge uniformly on $[0,160]$ to the stationary rule, since shifted prices
+converge in the product topology and the asset interval is compact. Couple a stationary draw with the reference using the
+same labor history. The mean absolute asset gap satisfies $d_{t+1}\le .99862d_t+o(1)$ by stationary saving contraction. Thus
+it vanishes, proving the asserted convergence of the joint law.
+
+\subsection{Bounds for every possible rival}\label{ra3:corridor}
+
+Temporarily change units. Take $s\in[.861,1.18]$ multiplying stationary incoming assets. Define $K_R$ by a pretax marginal
+product of $73/600$, making $\beta r(1)=1$. Use its wage and $z=K/K_R$, $B=675/146$, $m=73/600$, $r(z)=.92+m z^{-.64}$,
+$w(z)=z^{.36}$, $F(z)=.92z+(m/.36)w(z)$, $g=(\beta r)^{1/\gamma}$. Write $K_*$ for physical stationary capital. The
+stationary prices in Paper~2 imply $\sigma=K_*/K_R\in[L,U]$, with the fresh notation $[L,U]=[1.057,1.059]$. Thus
+$.89<z_0=s\sigma<1.25$. For our interval $z_0>1$. We need $1\le z<1.42$ and $z'\ge1+.935(z-1)$.
+
+\paragraph{Tangents.} Capital is bounded above by resources. At date zero a household can save a small fixed positive amount
+and maintain it forever. At low stocks returns exceed two, and away from zero wages cover depreciation of a sufficiently
+small holding. Thus utility is finite and two-date variations give the Euler inequality. Jensen gives $C'\ge g(z')C$ for
+aggregate consumption $C=F(z)-z'$. If $z'<\min(1,z)$, then $C'>C>F(z')-z'$, forcing $z''<z'$ and hence geometric consumption
+growth, impossible. Therefore $z'\ge\min(1,z)$. For the upper side use the cap and slope pairs $(Z,h)$
+\[
+(5,.921),(3,.925),(2,.930),(1.6,.933),(1.46,.935).
+\]
+Set $T(z)=1+h(\min(z,Z)-1)$, $D=F-T$ and $Q=g(T)D-D(T)$. On each $.001$ cell from one to $Z$ check $Q(l)\ge0$ and
+$Q(l)+.001\inf Q'>0$, bounding
+\[
+Q'=g(T)(r-h)-h(r(T)-h)-.074752h T^{-1.64}D/(\gamma g(T)^{\gamma-1})
+\]
+factorwise from below. Here $l$ is the left endpoint, $Q(1)=0$, $D$ increases and $Q$ increases beyond the cap. Also
+$g(T(Z))+r(T(Z))-h>1$. If $e=T(z)-z'>0$, aggregate consumption is $D(z)+e$, and the next excess is at least
+$[g(T(z))+r(T(z))-h]e$ by Euler--Jensen. Here $z'\ge1$. The growth factor exceeds one uniformly, contradicting bounded
+resources. This proves each tangent. The cap of five follows by the 25-step test of Paper~2, Section~20.2, from $4.7$ with
+the corresponding slope. The program checks $F(4.7)-.8/B<5$, $F(5)-1/B<5$ and $L_0>1$ for $z_0^*=4.7$, $z_{j+1}^*=T(z_j^*)$,
+$L_{25}=.8$, $L_j=\min(.8w(z_j^*),L_{j+1}/g(z^*_{j+1}))$. These consumption floors apply on the upper side since subsequent
+stocks stay above one. From below one $F(1)<5$ suffices.
+
+\paragraph{Predecessor test.} For a known ceiling $Z$ use any lower cash slope $p\le\max(0,1-g(Z)/r(Z))$ as in Paper~2. Let
+$q$ be a coupled lower asset, $b$ true assets, and $c_i$ a lower rule for current consumption under the given future stock
+lower bounds. For current $z\le v$, the test at target $y$ is
+\[
+BF(v)-\E c_i(r(v)q+w(v)\ell_i)-p\,r(v)(Bv-\E q)<By.
+\]
+This forces $z'<y$. Indeed, raise current wages to $w(v)$, and bound the saving increment from $r(v)q$ to $r(z)b$ by $1-p$
+times their nonnegative difference. Then use $r(z)z\le r(v)v$. This step works even below one.
+
+All forecast stocks are at least one. Append 175 iterates of the applicable tangent to $y$, starting with terminal
+consumption $.8$. Use the conditional power mean of order $-\gamma$ divided by $g$ for the Euler threshold. At savings
+$a=0,.02,\ldots,3.68$, a lower threshold $d$ gives a lower consumption point $(a+d,d)$ in cash. Join with chords including
+the origin, extending at slope $p$. Evaluate at lower cash and iterate backwards, prepending each forced predecessor to the
+forecast. Cash $M_i(a,z)=r(z)a+w(z)\ell_i$ increases for $z\ge1$ on this grid since $a<B\ell_i$.
+
+\paragraph{Wealth.} On the $.002$ grid through $3.68$, upper cash is $M_i(a,Z)$ throughout the corridor. Indeed the only
+possible interior critical point is a minimum and the code checks $M_L(3.68,.89)<M_L(3.68,1.27)$, the binding endpoint
+comparison. Iterate 300 dates from consume-all upper consumption. From successor bounds compute upper thresholds plus savings
+$D_j$ with running maxima. At upper cash $M$ the saving lower bound is the largest passed grid saving, or zero, also
+maximized with $a_j-(1-p)(D_j-M)$ for the first unpassed point if any. Subtract from $M$ for upper consumption. This is valid
+at actual cash by monotonicity. At a forced lower stock and lower grid asset use the largest passed grid saving at lower
+cash, or zero.
+
+For dates before zero use a stationary prehistory scaled by $.86$. In the preceding calculation use ceiling $U$, lower stock
+$L$, incoming assets $\min(q/.86,3.68)$, then multiply the lower saving by $.86$ and round down. This synthetic process
+enters below the initial draw. At each step minimize the two lower saving maps so the bound holds without knowing the
+calendar date. Initialize at zero with invariant labor probabilities. Propagate by the Markov matrix, rounding positive-asset
+masses down and assigning remainders to zero within state.
+
+\paragraph{Certificate.} A block in \prog{corridor.witness} records curvature, known ceiling, target, tangent slope and row
+count. Each row records a length and bounds $v_1,\ldots,v_n$ on successively earlier stocks conditional on the target being
+reached. Each bound applies if its date is nonnegative. Put $v_0=y$. At index $i$ retain an earlier bound or check the strict
+test with target $v_{i-1}$ and current cap $v_i$. Form the lower wealth law from the preceding row's earliest bound through
+index $i+1$, or use zero assets for an empty history. Conditional on index $i$ existing, nonnegative dates in that history
+satisfy the earlier bounds, while negative dates use the stationary prehistory. Each final row has all entries above $1.25$
+and ends with $Z$. Thus either the initial stock would exceed $1.25$ or some stock would exceed $Z$. Successive blocks prove
+the ceilings. Stock entries use units $10^{-9}$, slopes $10^{-3}$. The first program rounds outward on a $10^{-9}$ lattice
+with mass quantum $10^{-15}$. Integer power comparisons with directed bounds verify root proposals. Secants only select test
+points.
+
+The second program factors $Q$ by $z-1$. Above one it verifies
+\[
+ (1-h)(\bar r-h)\sum_{j=0}^{\gamma-1} g(T)^j
+ \ge \beta m h\,\frac{1-T^{-.64}}{T-1}D(z)
+\]
+with $\bar r$ the average return between $z$ and $T$, using the midpoint lower bound by convexity. Below one it reverses the
+test and uses the maximum return. It minimizes the upper consumption estimate across the upper threshold knots, propagates
+probabilities exactly and uses directed integers with denominator $2500\cdot2^{40}$.
+
+\subsection{Comparing the moving reference with every rival}\label{ra3:rival}
+
+Return to stationary wage units and reset the notation. Here $b,c$ are the moving reference choices and $a,u$ those of the
+rival. Put $X=a-b,Z=X',y=u-c$. Let $x,\tilde x$ be their stocks divided by $S$, $R,r$ their returns, and
+\[
+ v=\tilde x-x,\quad e=(R-r)/v,\quad f=(\tilde x^{.36}-x^{.36})/v,\quad M=f\ell_i-eb.
+\]
+Use continuous limits at zero. We have $X_0=0$, $\E X=Sv$ and $y=rX-Z+Mv$. By Section~\ref{ra3:corridor} and
+$\sigma^{16}=[(73/600)/(R_*-.92)]^{25}$ we have $.944\le\tilde x\le1.343$. No convergence assumption is imposed on the rival.
+
+Write $\lambda=c^{-\gamma}$, $\mu=u^{-\gamma}$, $D_c=\lambda-\beta R'\E_t\lambda'$, $D_u=\mu-\beta r'\E_t\mu'$,
+$\mathcal L=(D_c-D_u)Z\ge0$. Define
+\[
+ A_j=\lambda^{j/\gamma}\mu^{(\gamma+1-j)/\gamma},\quad
+ W=\sum_{j=1}^{\gamma}A_j,\quad \omega_j=A_j/W,\quad
+ T_j=R(\beta R)^{1/\gamma}(r/R)^{(\gamma+1-j)/\gamma}.
+\]
+Then $\lambda-\mu=Wy$. Use $H=(1+mb)^\gamma$, $U=H'/H$, $V=1-\tau c^\gamma/H$, and weights $\pi_0=1,\ \pi_t
+h_t=\beta\pi_{t-1}$. Take $m=.037,\tau=.870$. At each date use a common price cell. Set $h=.999,1.0015,1.006$ as the upper
+endpoint of its difference interval is below .035, from .035 to below .16, or at least .16. In millionths start $k_0=5500$
+and add $70,55,40,26,12,6,0$ per date in epochs starting at $0,4,8,16,32,64,96$. Thus $k'=k_{t+1}$ reaches .007312 and stays
+there.
+
+For $p=P_{iL}$, $l=c'_H/c'_L$, $J=u'_H/u'_L$, the conditional expectation of $A_j(\beta R'\lambda',\beta r'\mu')$ equals
+$A_j(\lambda-D_c,\mu-D_u)$ times
+\[
+ P_j(l,J)=\frac{1-p+p l^j J^{\gamma+1-j}}
+ {(1-p+p l^\gamma)^{j/\gamma}(1-p+p J^\gamma)^{(\gamma+1-j)/\gamma}} .
+\]
+Paper~2, Section~20.7, gives $1\le l,J\le1.38$ on $1\le z\le1.42$ under the stock bounds there. These apply to both paths by
+Section~\ref{ra3:corridor} and the one-step upper increment $.06$ from the lower consumption intercepts in that section of
+Paper~2, which uses only the corridor and clearing. Use $P=\min_{J=1,1.38}\sum\omega_j P_j(l,J)$, minimizing each coefficient
+in $l$ at the bin endpoints. This is valid by separate concavity in the normalized low/high probability factors, equivalently
+in $(1-p+p J^\gamma)^{-1}$ and its counterpart for $l$. By H\"older, each exact coefficient is at most the larger of $(1-p+p
+l^4)/(1-p+p l^3)^{4/3}$ and its counterpart for $J$. Both increase up to 1.38 and stay below 1.04. Consequently
+\[
+ \beta\E_t[T'W']\ge PW-1.04(W-W_0),\qquad
+ T=\sum_j\omega_j T_j,\quad W_0=W(\lambda-D_c,\mu-D_u).
+\]
+Here $W(\cdot,\cdot)$ is the sum of the three marginal products $A_j$.
+
+\paragraph{Slack.} Either path has consumption at least $.783+.024ra$ in its own notation. The floor follows from the lowest
+wage, $\beta r\le1$, and the cash slope from $r\ge1.017$. Since labor income is below 1.34, also $u\ge.76+.024a'/.976$. At
+$Z>0$ only $D_c$ can be positive. In that case $b'=0$, $Z=a'$ and $d_0=(\lambda-D_c)^{-1/3}\le1.36$ by next cash at zero.
+Concavity in the first marginal, using its derivative at the smaller value, gives
+\[
+ Z(W-W_0)/D_c\le (Z/u)[1+2d_0/(3u)+(d_0/u)^2/3]
+ \le (.976/.024)1.2 .
+\]
+Indeed with $t=.76/u$ use $(1-t)(1+1.2t+1.08t^2)\le1.2$. Interchange paths when $Z<0$. Thus $1.04k'Z^2(W-W_0)\le.63\mathcal
+L$.
+
+\paragraph{Summation.} Define
+\[
+ I=H\{W[(hrX-UZ)y+k'UPZ^2-khTX^2]+he v\lambda X\}+.37 H'\mathcal L .
+\]
+Then $\sum_t\pi_t\E I_t\le0$. To see this, multiply the conditional inequality by $k'H'Z^2$ and use the slack bound.
+Expand $H'\mathcal L=H'ZWy-\beta H'Z\,\E_t(R'\lambda'-r'\mu')$. Shift the successor terms, using
+$R\lambda-r\mu=rWy+ev\lambda$, the weight recursion and $X_0=0$. Absolute convergence follows from bounded reference assets,
+consumption floors, bounded mean assets and $a'\le.976a/\beta+1.5$ since $.976<\min h$.
+
+\paragraph{Finite comparison.} Require $I\ge he\tau(vX-Sb_*v^2)$ with cell costs $b_*$ of mean strictly below one. After
+extracting $he\tau vX$, optionally subtract $\theta heH\lambda VvZ/r$ from the remaining expression without the reserved
+slack. Use zero unless $V>0$ and cash forces a reference corner with certified slack $D_c>0$. There $Z\ge0$. Use $\theta=1$
+if $v\ge0$. Otherwise choose $0\le\theta\le1$ with $\theta heV|v|\le.37D_cUr c^3$. This makes the adjusted expression a lower
+bound including the reserve.
+
+Put $d=u/c$, $N=1+d+d^2$, $\eta=\min(1,1/d)$ and $\omega_j=d^{j-1}/N$. At $v\ne0$ multiply the adjusted expression by
+$\eta^2/(HWv^2)$. With $L=k'UP$, $G=hecV\eta d^3/N$, in coordinates $z=\eta y/v$, $q=\eta X/v$ the coefficients on
+$z^2,zq,q^2,z,q,1$ are
+\[
+\begin{gathered}
+ U+L,\quad r(h-U-2L),\quad Lr^2-khT,\\
+ -(U+2L)M\eta+\theta G/r,\quad
+ 2LrM\eta+(1-\theta)G,\quad LM^2\eta^2-\theta GM\eta/r.
+\end{gathered}
+\]
+The second program uses $cd^3/N=c/3+(u-c)(1+2d+3d^2)/(3N)$ to transfer part of the fifth coefficient into the second.
+
+Enclose reference choices by Section~\ref{ra3:bands}, including both successor labels. Paper~2, Section~20.7, gives
+$u\ge\min(A_i+B_i a,C_i+.025a)$ with Ramsey intercept pairs $(.8,.99),(.974,1.035)$, multiplied by at least $.944^{.36}$
+here, and slopes $.044,.0311$. Thus
+\[
+ \max(0,(u-\ell_i\tilde x^{.36})/r)-b\le X\le
+ \max((u-A_i)/B_i,(u-C_i)/.025)-b.
+\]
+Use these bounds and $y=c(d-1)$, subdividing $d$ below one and $1/d$ above one. In each sign quadrant bound coefficients
+below on absolute coordinates. Check edge endpoints, feasible edge vertices and any interior positive-definite stationary
+minimum. A singular flat minimum extends to an edge. Require positive definiteness for unbounded rectangles. The homogeneous
+$v=0$ case follows from the same pivots in cells touching zero. Charge the negative part of the minimum times $HW/(\eta^2
+he\tau S)$, requiring zero loss at reciprocal endpoint zero.
+
+For each common price pair bound the mean by splitting each label's mass interval at both bounding laws' weak tails and using
+the largest charge between the two quantile bins. The notes \prog{A/NOTES.md} and \prog{B/COMPARISON.md} in the program
+folder give the partitions. The two coverage programs read the actual price rectangles. In every epoch they cover the hull of
+the reference band through the next start and all differences to every admissible rival. The last epoch is infinite. All 586
+rectangles pass each check. The worst mean bounds are .933641105 in the first program and .904886438 in the second. Taking
+expectations now gives strict positivity whenever $v\ne0$ since $\E X=Sv$. Summation forces $v=0$ at every date, and
+strict concavity fixes the household choices. This completes the proof of Theorem~\ref{ra3:thm}, given the arithmetic of the
+next subsection.\qed
+
+\subsection{Arithmetic}\label{ra3:arithmetic}
+Both programs use 64-bit signed integers with 128-bit products where required, or IEEE binary64 under nearest rounding with
+outward guards. All programs use assertions. They are not compiled with fast math or contraction. An unguarded approximation
+may propose an interval or a table. Only the enclosing checks count. The numerical bounds in the theorem allow for the
+printed precision of the final totals.
+
+\paragraph{Stationary policies and the trial residual.}
+
+The common proposal generator supplies knots and candidate values only. Each check builds the stationary laws anew. The error
+allowances of the first program are derived at the end of this subsection, and the note \prog{g1/METHODS.md} in the program
+folder describes its graph inequalities. On the primary stationary policy tables the root checks use extended precision with
+at least 64 significand bits. The final signs use 5,300 iterations on 52,001 grid points. The direct trials use 14,500 policy
+intervals and 17,000 law intervals. The interlaced grids use 11,000 and 13,000. The starting allowance on the law corrects
+for both the stationary price transformation and the nonrational initial scale. Trial signs are taken from opposing prices
+and policies, with the slope product \eqref{ra3:eq:slope} verified for every row.
+
+The second program uses 15 decimal places and exact integer comparisons for the stationary Euler signs. To check the lower
+consumption graph take lower current cash and interpolate the successor table at the resulting saving. This increases the
+future marginal at fixed graph height. For the upper graph use the opposite choice. Split where the resulting affine saving
+crosses zero or any grid point. Check all seven coefficients of the signed degree-six polynomial, directing each of its two
+products separately. If saving is constant, using the two endpoint consumption heights still checks the full segment. The
+four policy checks in \prog{g3/verify.cpp} use integer outward interpolation. Values are below 8, so the unreduced products of
+scaled cubic coefficients, including the largest combined binomial weight 20, stay below the signed 128-bit limit.
+
+The second program iterates the stationary law 5,700 times. At each asset grid point the next interval length is the floor of
+$(10^{15}+x)/13500$ in integer units, clipped at 100. Conditional label mass is $10^{17}$. Upper projection splits upward
+with denominator $2^{60}$ and rounds the mass going right up. Lower projection pools and floors mean wealth. Round the
+successive cumulative label masses after the transition down for upper laws and up for lower laws. Totals are exactly
+conserved. The common-unit factor in the second program is bounded above by $1+3(J-L)$. It uses that factor for the initial
+law and the terminal saving estimates.
+
+The trial part of the second program, \prog{g3/trial.h}, uses 18,000 points for the direct cases and 14,000 for the mesh. The
+grid from 0 to 115 need only be increasing and spaced by more than $10^{-6}$. For prices use the binomial series through
+degree 13 with $|x-1|\le.03$. The Taylor remainder is at most $.03^{14}/.97$. The absolute sum of the nonconstant terms is
+below .23. With binary64 unit roundoff below $1.12\cdot10^{-16}$, the accumulated sum error is below $10^{-14}$ including the
+recurrence for each term (bound term $k$ by its absolute magnitude times $5k$ units of roundoff). Return bounds widen by
+$2\cdot10^{-14}$ plus $2\cdot10^{-13}$ at zero. The initial wage error from rounding the exact multiplier is below $10^{-12}$
+and covered by the cash guard. Upper support lines cover the graph at all knots and the extrapolated endpoint at 116, by the
+secant bound in Section~\ref{ra3:trial}.
+
+For upper lines evaluate the homogeneous mean of the successor line heights at the saving knot. Its gradient dotted into the
+two lines is an upper bound everywhere by concavity and Euler homogeneity, including where a line gives a loose bound. Carry
+each resulting line's slope through cash inversion. The upper envelope used is the minimum of any selected valid lines and
+the cash bound. Lower evaluation uses the chord or the final height. The positive guard in each direction is
+$2\cdot10^{-11}$. Inputs lie between .5 and 10 and slopes between 0 and 1.2. A cube-root proposal passes a relative cubing
+check of $2\cdot10^{-14}$. Its relative error including input arithmetic is below $1.2\cdot10^{-14}$. In the slope
+calculation all factors and sums before the final line evaluation are nonnegative. The gradient has relative arithmetic error
+below $4\cdot10^{-14}$ including the root. Passing to $d/(1+d)$ does not increase this relative error. Even multiplied by 170
+this error is below $7\cdot10^{-12}$. Products and differences on cash and linear interpolation cost below $10^{-12}$ since
+the cash knot gap is at least the grid gap less two guards, and the interpolated height increment is no larger than that gap
+plus two guards. At a nearly tied knot either adjacent formula has the same limiting value within these guards. The line
+evaluated at an off-grid asset is carried as its height and slope, and rounded out again in computing saving.
+
+The trial masses of the second program remain integers. The right split uses a guard of $2\cdot10^{-15}$ times the incoming
+mass plus one integer unit before truncation. The lower bucket mean is decreased by $(n+1)5\cdot10^{-13}$ for $n$ incoming
+terms, then floored at the bucket's left edge. This dominates positive summation and conversion errors even at 156 units of
+wealth. Count includes the incoming terms of both labels. The cumulative rounding rule above applies again. Normalized means
+use $10^{-10}$ of padding, exceeding the error of at most 36,000 nonnegative additions with mean below six. The terminal
+sweep converts locations out by $10^{-12}$ and evaluates calls by integer tail differences. The final norm uses a $10^{-12}$
+guard and rounds up in trillionths.
+
+\paragraph{Prices, moving laws and comparisons.}
+
+The first program uses the billionth grid for cash, thresholds and real root arguments, with intermediate powers rounded at
+$10^{-14}$. Write $P=10^9,V=9P^4$. To bound the conditional inverse-cube mean at integer inputs $a,b$, take floors of
+$V/a^3,V/b^3$. Their 9-to-1 sum, with ten added for the lower bound and zero for the upper, bounds the denominator of the
+cubed mean with numerator $10V$. Divide down, take the integer cube root by bracketing with cubes, add one for the upper
+direction. Zero input gives zero. Even $10V$ is below $2^{127}$. All law masses use denominator $10^{17}$. The note
+\prog{B/ROUNDING.md} in the program folder describes the dated computation of the second program, which uses the chord
+allowances .062 and .0002 in place of .60 and .002.
+
+The endpoints of the derivative and initial-cost intervals of the first program are widened at every operation by
+$10^{-14}(1+|z|)$. Threshold interpolation adds $10^{-9}$ in the outward direction. Cash knot conversion error is below
+$5\cdot10^{-14}$. Adjacent cash abscissas are at least .005 apart, and the chord's saving increment is .005. Perturbations of
+the abscissas thus cost at most three times their absolute errors plus arithmetic on terms below 400. Either neighboring
+candidate at an upper threshold is valid with this guard. Successor bins receive $10^{-8}$ in index units. The terminal
+iteration can use ordinary floating point for proposals. The accepting pass checks every entry with interval arithmetic,
+bracketing the cube root by cubing. Only this pass and the verified dated steps enter the proof. The notes \prog{B/NOTES.md},
+\prog{A/NOTES.md} and \prog{B/COMPARISON.md} describe the other calculations. The corridor programs and their witness use the
+units of Section~\ref{ra3:corridor}.
+
+\paragraph{Rounding in the first program for the trial residual.} Use binary64 round-to-nearest, extended precision with at
+least 64 significand bits and contraction of floating operations disabled. Bracket the wage power by checking 25th powers
+against ninth powers. Verify cube-root candidates by cubing, with the relative error of the cubed threshold below $10^{-14}$
+for the trial and $10^{-16}$ for the stationary check. The stationary graph check adds the factor $.12501$ instead of $.125$,
+widens the threshold by $10^{-13}$ in the required direction, and requires another $10^{-13}$ of slack. The directed trial
+construction uses $.1251$ and widens by $10^{-12}$ at thresholds and $2\cdot10^{-12}$ after interpolation. All consumption
+inputs are between $.75$ and 8. Knot prices and coordinates are below 101, and horizontal rounding error is below $10^{-13}$.
+The cash slope is at most one. Interpolation uses an endpoint plus the fraction of the local difference and the resulting
+consumption slopes are at most two in wealth. These bounds cover the arithmetic errors including near coincident knots. The
+terminal transformation adds $10^{-12}$ to its correction. The direct initial scaling has an allowance of $1.1\cdot10^{-12}$.
+
+The trial slope calculation starts at $p_T=.037$ with $(1-p_T)^3 L^2>.96$. Backward use
+$B_t=p_{t+1}[(r_{t+1}^-)^2/.96]^{1/3}$ and $p_t=B_t/(1+B_t)$, rounding down by $10^{-13}$ at the root and the slope.
+Superadditivity of the power mean yields the threshold slope $B_t$, so $p_t$ bounds the cash consumption slope from below. With $m=\rho(J)/\rho(L)$ as in Section~\ref{ra3:trial}, check
+\begin{equation}
+ m\max(1,s)\prod_{t<T}\max(1,r_t^+(1-p_t))<1.5 \label{ra3:eq:slope}
+\end{equation}
+with an extra $2\cdot10^{-12}$ on the initial factor and $10^{-14}$ on each remaining factor. Thus the composed increasing
+convex test functions have slopes at most 1.5. Saving at zero assets is at most $1.2(1.07)$. On the computational grid the
+composed tests stay below $1.5(100+700\cdot1.2\cdot1.07)<2000$, with earlier stationary transitions preserving the wealth
+interval.
+
+Mass and moment sums use fewer than 10,000 nonnegative summands per source label and destination. Their extended-precision
+relative accumulation error is below $6\cdot10^{-16}$. Binary64 splitting changes the split fraction by less than $10^{-15}$,
+and grouping uses positive first moments. Including the labor probabilities and conversion back to binary64 gives a mass and
+moment allowance below $10^{-14}$ times total incoming mass on tests bounded by one with slopes at most $.01$. The saving
+evaluation costs less than $10^{-12}$ in wealth by the interpolation and slope bounds. Each incoming label mass is checked
+below $.51$, and dropping masses below $10^{-29}$ costs less than $2\cdot10^{-24}$ per step. These bounds give the stated
+$\epsilon$ for the composed tests, including the inherited stationary calculations. The stationary price signs alone need
+only half this allowance. Final extended-precision sums over the ordered atoms have the additional $10^{-11}$ and $10^{-10}$
+margins displayed in Section~\ref{ra3:trial}.
+
+\subsection{Which program checks which inequality}\label{ra3:programs}
+Table~\ref{ra3:tab:programs} lists the programs. The letters A, B, g1, g3 and old are folders in
+\prog{code/risk_aversion_three/}, and the result files are in \prog{outputs/risk_aversion_three/}. The programs
+\prog{check_results.py} and \prog{scale_check.py} read the result files and check, in exact arithmetic, that the 257 initial scales
+cover the interval without a gap, that every trial path keeps the distance $D$ from the edges of the band, and that the two
+margins of Section~\ref{ra3:existence} hold.
+
+\begin{table}[ht]
+\centering
+\caption{Programs and result files for Theorem~\ref{ra3:thm}.}\label{ra3:tab:programs}
+
+\smallskip\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Inequality&First program&Second program&Result files\\
+\midrule
+Return bracket&\prog{g1/station.cpp}&\prog{g3/verify.cpp}&\prog{stationA}, \prog{directB}\\
+Trial residuals&\prog{g1/fast.cpp}&\prog{g3/trial.h}&\prog{direct}, \prog{mesh}, \prog{mid}\\
+Household and law bounds&\prog{A/dynamic.cpp}&\prog{B/dynamic_b.cpp}&\prog{dynamic}\\
+Initial and future costs&\prog{A/start.cpp}&\prog{B/price.py}&\prog{initial}\\
+Inequality~\eqref{ra3:eq:point}&\prog{A/derivative.cpp}&\prog{B/g3.cpp}&\prog{derivative}\\
+Stocks of every rival&\prog{old/corridor.cpp}&\prog{old/corridor_b.py}&\prog{corridor}, \prog{corridorB}\\
+Comparison with a rival&\prog{A/global_a.cpp}&\prog{B/global_b.cpp}&\prog{global}\\
+Cover of all price pairs&\prog{A/coverage_a.py}&\prog{B/coverage_b.py}&\prog{coverage}\\
+Initial scales and margins&\prog{check_results.py}&\prog{scale_check.py}&\prog{summary}, \prog{scale}\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{.95\textwidth}{\footnotesize Result files have the ending \prog{.txt}. Where one name is given for both programs, the
+letter A or B follows it, for the first and the second program.}
+\end{table}
+
 \section{Convergence and the changes in capital}\label{sec:memory}
 For the annual experiments in which convergence is open, the following test relates it to the changes in capital from one date to the next.
 
@@ -4105,7 +5573,7 @@ One-time transfer & A to A with transfer & $[.0002840,.0002852]$\\
 \end{tabular}
 \end{table}
 
-At annual parameters the welfare error from the choice of a path is zero in the cases of Theorems~\ref{thm:main} and~\ref{thm:small}, because there is only one path. In the other annual experiments Section~\ref{app:bounds} gives an upper bound on the difference in welfare between any two paths. It is below $48$ percent of consumption for the two-state productivity experiments at integer risk aversion from one to five. A bound of this size says little about a small reform.
+At annual parameters the welfare error from the choice of a path is zero in the cases of Theorems~\ref{thm:main}, \ref{thm:small}, \ref{ra2:thm} and~\ref{ra3:thm}, because there is only one path. In the other annual experiments Section~\ref{app:bounds} gives an upper bound on the difference in welfare between any two paths. It is below $48$ percent of consumption for the two-state productivity experiments at integer risk aversion from one to five. A bound of this size says little about a small reform.
 
 \subsection{Welfare on the two paths of the five-state example}\label{app:welfare}
 The figures of this subsection are computer-assisted. In the five-state economy of Section~\ref{sec:five}, write
@@ -4248,19 +5716,27 @@ in $U$ and $H$ by Section~\ref{app:exist}.
 \section{Related literature}\label{sec:literature}
 \paragraph{Stationary equilibria and transitions.} The model is that of Aiyagari (1994). Most uniqueness results for economies of this kind concern stationary equilibria. Light (2020) proves uniqueness in this model for relative risk aversion at most one and a production function with a gross-substitutes property. Achdou et al. (2022) prove it in a continuous-time Huggett economy without borrowing when the elasticity of intertemporal substitution is at least one. Such results do not settle the number of transitions. Calvet (2001) finds a continuum of equilibria in an infinite-horizon exchange economy with income risk whose steady state is unique; with a finite horizon the equilibrium there is unique. Toda and Walsh (2024) trace this to the absence of a terminal condition at infinity. Walsh and Young (2024) compute self-fulfilling paths between steady states of an Aiyagari economy with three steady states. Walsh (2026), who proves that one example has at least three steady states, writes that little is known about stability and determinacy.
 
-\paragraph{Uniqueness and existence of transitions.} Ndiaye (2026) proves uniqueness of transitions in a continuous-time Huggett economy without borrowing, with an elasticity of intertemporal substitution of at least one and interest rates that are fixed after some date, if aggregate consumption satisfies intertemporal gross substitutes. H\"ofer and H\"ofer (2026) prove existence of a dynamic equilibrium from any admissible initial distribution, without uniqueness, in a class of continuous-time economies with log utility that includes production economies. We study the nonlinear Aiyagari economy in discrete time at given parameters and impose no terminal condition. We prove that exactly one transition follows the changes of Theorem~\ref{thm:main}: productivity changes at log utility between $-15.3$ and $+11.9$ percent, the repeal of a capital income tax of $10$ or $20$ percent, and the introduction of a tax of exactly $10$ percent.
+\paragraph{Uniqueness and existence of transitions.} Ndiaye (2026) proves uniqueness of transitions in a continuous-time Huggett economy without borrowing, with an elasticity of intertemporal substitution of at least one and interest rates that are fixed after some date, if aggregate consumption satisfies intertemporal gross substitutes. H\"ofer and H\"ofer (2026) prove existence of a dynamic equilibrium from any admissible initial distribution, without uniqueness, in a class of continuous-time economies with log utility that includes production economies.
 
-\paragraph{Convergence.} Huggett (1997) shows, for independent endowments and bounded utility, that capital rises over time while it is below the steady state of the economy with complete markets. His text computes a path that is not monotone and then converges slowly. Theorem~\ref{cv:thm} proves convergence at given parameters for productivity changes between $-1.8$ and $+2.1$ percent, and Theorem~\ref{thm:small} for changes that are sufficiently small.
+Pr\"ohl (2025) studies recursive equilibria in an economy with aggregate and idiosyncratic risk. She states existence (Theorem~18), and uniqueness within an admissible set of policies that are smooth functions of the wealth distribution (Lemma~20 and Proposition~21). She states that uniqueness remains without aggregate risk and then concerns the transition from the initial distribution (p.~31). She notes that other recursive or sequential equilibria may exist outside the admissible set (p.~30). Her statement allows for aggregate risk, is not tied to particular parameter values and compares policy functions within that set. Our theorems hold for the stated cases without aggregate risk, with computer-assisted proofs. They compare all sequential equilibrium paths from one initial distribution, whether or not a path comes from a policy function of the current distribution.
 
-\paragraph{Linearized models.} Auclert et al. (2026) give a test of determinacy for linearized models with heterogeneous agents, and Hagedorn (2026) gives a criterion for local determinacy in incomplete-markets models with government bonds. These tests concern the economy near a steady state. Theorems~\ref{thm:main} and~\ref{thm:small} concern all perfect-foresight paths of the nonlinear economy from one initial distribution.
+Boppart, Krusell and Mitman (2018) compute the perfect-foresight path after a small temporary shock, with the economy assumed to be back in its steady state after a fixed number of periods (p.~83). They write that they do not characterize the uniqueness of this path, and they leave the question for future research (p.~91).
 
-\paragraph{Reforms of the tax on capital income.} Studies of tax reform compute the transition that follows a policy change. Domeij and Heathcote (2004) find that with uninsurable income risk, redistribution during the transition makes most households lose from cuts of the capital tax. Dyrda and Pedroni (2023) compute the transition to the final stationary equilibrium for each tax policy that they consider. The question here is whether such a computed transition is the only equilibrium from its starting point.
+We study the nonlinear Aiyagari economy in discrete time at given parameters and impose no terminal condition. We prove that exactly one transition follows the changes of Theorem~\ref{thm:main}: productivity changes at log utility between $-15.3$ and $+11.9$ percent, the repeal of a capital income tax of $10$ or $20$ percent, and the introduction of a tax of exactly $10$ percent. We prove the same for productivity changes of up to ten percent at risk aversion exactly two (Theorem~\ref{ra2:thm}) and of one percent at risk aversion exactly three (Theorem~\ref{ra3:thm}).
+
+\paragraph{Computer-assisted verification.} Kubler (2011) gives a condition, which can be checked by computation, under which an exact equilibrium lies close to a computed approximate one in stationary economies described by finitely many polynomial conditions. His application is an economy with overlapping generations. The condition gives existence near the approximation and not uniqueness: the set that it verifies may contain several equilibria (p.~1385). The finite tests behind Theorems~\ref{thm:main}, \ref{ra2:thm} and~\ref{ra3:thm} have a further purpose: with the arguments in the text they exclude every second path. For Theorems~\ref{ra2:thm} and~\ref{ra3:thm} a part of the tests also places an equilibrium path near a computed one.
+
+\paragraph{Convergence.} Huggett (1997, Theorem~2) shows, for Markov earnings and bounded utility with convex marginal utility, that on every equilibrium path capital rises over time while it is below the steady state of the economy with complete markets. He gives no theorem on convergence, and he computes a path that is not monotone and returns slowly to the steady state. Without earnings risk and with equal discount factors, Hernandez (1991), as described by Huggett (1997), shows that capital converges monotonically to the steady state from any distribution of capital if capital income increases in capital. Theorem~\ref{cv:thm} proves convergence at log utility for productivity changes between $-1.8$ and $+2.1$ percent, Theorem~\ref{ra2:thm} at risk aversion two for changes of up to ten percent, Theorem~\ref{ra3:thm} at risk aversion three for changes of one percent, and Theorem~\ref{thm:small} for changes that are sufficiently small.
+
+\paragraph{Linearized models.} Auclert et al. (2026) give a test of determinacy for linearized models with heterogeneous agents, and Hagedorn (2026) gives a criterion for local determinacy in incomplete-markets models with government bonds. These tests concern the economy near a steady state. Theorems~\ref{thm:main}, \ref{thm:small}, \ref{ra2:thm} and~\ref{ra3:thm} concern all perfect-foresight paths of the nonlinear economy from one initial distribution.
+
+\paragraph{Reforms of the tax on capital income.} Studies of tax reform compute the transition that follows a policy change. Domeij and Heathcote (2004) compute the transition after permanent, unanticipated changes of the capital income tax, with the labor tax adjusted, and find that most households lose from its reduction. In the version of 2003 the path is computed on the assumption that the economy has reached a new steady state by a fixed date (pp.~35--36). Our tax experiments use equal rebates and lower rates, and they do not cover theirs. Dyrda and Pedroni (2023) compute the transition to the final stationary equilibrium for each tax policy that they consider. The question here is whether such a computed transition is the only equilibrium from its starting point.
 
 \paragraph{Several paths and cycles in related models.} In the deterministic one-sector model with unequal discount factors and a no-borrowing constraint, the stationary equilibrium is unique (Becker, 1980) and can occur together with a cycle of period two (Becker and Foias, 1987). Sorger (1994, Theorem~1), as described by Becker and Mitra (2012, Section~5.3), has the stationary equilibrium and a periodic equilibrium from the same initial distribution of capital. The most patient household holds all the capital on both paths. By the convergence result of Becker and Foias, production is not Cobb--Douglas in such an example. Papers~1 and~2 of this series construct cycles, and several paths from one stationary distribution, in Aiyagari economies with a unique steady state and extreme parameters. Section~\ref{sec:five} gives such an economy for a permanent change of productivity.
 
 \section{How this work was carried out}\label{sec:how}
 
-{\sloppy The modeling work in this paper was carried out by the author with the use of three AI systems, \mbox{Astra~6.3} (OpenAI), \mbox{Claude Fable~5.2} and \mbox{Claude Opus~5.6} (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the results, their proofs and the programs were obtained with Astra~6.3, and the text was assembled from them with the Claude systems. The programs were run again with the Claude systems, and their outputs were compared with the saved ones. The proofs of Theorems~\ref{thm:main}, \ref{thm:small}, \ref{thm:specified}, \ref{sc:thm}, \ref{cv:thm}, \ref{thm:dated}, \ref{tx:thm} and~\ref{g2:thm} were checked separately with the Claude systems. This check included separately written tests that the tables cover every case, and transitions computed separately in floating point. It led to a completed existence step in the proof of Theorem~\ref{sc:thm}, and short steps were written out in the proofs of Theorems~\ref{thm:small}, \ref{thm:specified} and~\ref{cv:thm}; no statement changed. The proofs of Theorem~\ref{thm:two}, of Propositions~\ref{prices} and~\ref{prop:memory} and of the welfare figures were checked in the same way, with separately written computations; this changed no statement. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
+{\sloppy The modeling work in this paper was carried out by the author with the use of three AI systems, \mbox{Astra~6.3} (OpenAI), \mbox{Claude Fable~5.2} and \mbox{Claude Opus~5.6} (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the results, their proofs and the programs were obtained with Astra~6.3, and the text was assembled from them with the Claude systems. The programs were run again with the Claude systems, and their outputs were compared with the saved ones. The proofs of Theorems~\ref{thm:main}, \ref{thm:small}, \ref{thm:specified}, \ref{sc:thm}, \ref{cv:thm}, \ref{thm:dated}, \ref{tx:thm} and~\ref{g2:thm} were checked separately with the Claude systems. This check included separately written tests that the tables cover every case, and transitions computed separately in floating point. It led to a completed existence step in the proof of Theorem~\ref{sc:thm}, and short steps were written out in the proofs of Theorems~\ref{thm:small}, \ref{thm:specified} and~\ref{cv:thm}; no statement changed. The proofs of Theorem~\ref{thm:two}, of Propositions~\ref{prices} and~\ref{prop:memory} and of the welfare figures were checked in the same way, with separately written computations; this changed no statement. The proofs of Theorems~\ref{ra2:thm} and~\ref{ra3:thm}, added in Version~1.1, were checked in the same way: the steps of the mathematical argument were derived again, the programs were run again in full and their outputs compared with the saved ones, the coverage of the tables was tested by separately written programs, and paths were computed separately in floating point. This led to short steps written out, among them the argument for a negative coefficient at date one in the proof of Theorem~\ref{ra2:thm} and a sentence on the kinks of the saving rule in the proof of Theorem~\ref{ra3:thm}; no statement changed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
 \textbf{Status of the results:}
 \makeatletter\@beginparpenalty=10000 \makeatother
@@ -4274,23 +5750,28 @@ in $U$ and $H$ by Section~\ref{app:exist}.
 \item Theorem~\ref{thm:dated}: proved, computer-assisted. The bounds on capital are checked by \prog{code/dated_stages/capital_bounds/run.py} and separately by \prog{code/dated_stages/capital_bounds_check.py}. The comparison is checked by \prog{envelope.py}, \prog{stages.py} and \prog{energy.cpp} in \prog{code/dated_stages/moving_paths/}, and separately by \prog{household_check.py}, \prog{stages_check.py} and \prog{energy_check.cpp} in \prog{code/dated_stages/}. The distribution before the repeal is bounded by \prog{code/dated_stages/old_tax/verify_tax.py} and \prog{code/dated_stages/old_law.py}, and separately by \prog{code/dated_stages/old_tax_check.py}. The bound for a computed path in Section~\ref{sec:dated} has the same status.
 \item Theorem~\ref{tx:thm}: proved, computer-assisted. The bounds on capital are checked by \prog{tax_corridor.cpp} and separately by \prog{taxcorr_b.py} in \prog{code/tax_and_curvature/}; the household bounds by \prog{envelope.py} and separately by \prog{independent.py}, and the comparison by \prog{energy.cpp} and separately by \prog{independent.cpp}, all in \prog{code/tax_and_curvature/tax/}.
 \item Theorem~\ref{g2:thm}: proved, computer-assisted. The programs in \prog{code/tax_and_curvature/} come in pairs: \prog{corridor.cpp} and \prog{corridor_b.py}, \prog{radial_a.py} and \prog{radial_b.py}, \prog{g2a.py} and \prog{g2b.py}, \prog{g3a.cpp} and \prog{g3b.cpp}, \prog{margin_a.py} and \prog{margin_b.py}. The range is minute, and convergence is not claimed.
+\item Theorem~\ref{ra2:thm}: proved, computer-assisted. The programs in \prog{code/risk_aversion_two/} come in pairs, listed in Table~\ref{ra2:tab:programs}. The proof in the text supplies the construction of the path, its convergence and the comparison of infinite paths. It uses the stationary results of Paper~2, Sections~19.1 and~20.1. Convergence has no stated rate.
+\item Theorem~\ref{ra3:thm}: proved, computer-assisted. The programs in \prog{code/risk_aversion_three/} come in pairs, listed in Table~\ref{ra3:tab:programs}. The proof in the text supplies existence, convergence and the comparison of infinite paths. It uses the stationary results of Paper~2, Section~20. Convergence has no stated rate.
 \item Theorem~\ref{thm:two}: proved, computer-assisted. The stationary equilibrium is checked by \prog{code/five_state/stationary.py} and separately by \prog{code/five_state/stationary_check.py}, the paths by \prog{code/five_state/paths.py} and separately by \prog{code/five_state/paths_check.py}. The proof in the text supplies optimality and the reduction of infinitely many markets to finitely many checks. The theorem does not count all paths.
 \item Propositions~\ref{prop:scale}, \ref{prices} and~\ref{prop:memory}: proved in the text, without a computation.
 \item Proposition~\ref{prop:local}: proved, computer-assisted, from the finite tests of Paper~2; \prog{code/small_changes/local_check.py} checks the inequalities at $\gamma=2,\ldots,5$ again. It gives no radius. The two bounds on market-clearing errors in Section~\ref{sec:small} (factors $6$ and $40$) have the same status, and so has the conditional statement at $\gamma=4,5$ in Section~\ref{app:highglobal}.
-\item Lemmas~\ref{lem:trunc}, \ref{lem:dated}, \ref{lem:lift}, \ref{g2:lem:sum} and~\ref{g2:lem:comp}: proved in the text. Lemmas~\ref{lem:repeal}, \ref{lem:onelaw} and~\ref{lem:twopaths}: proved, computer-assisted, as parts of Theorems~\ref{thm:dated} and~\ref{thm:two}.
+\item Lemmas~\ref{lem:trunc}, \ref{lem:dated}, \ref{lem:lift}, \ref{g2:lem:sum}, \ref{g2:lem:comp}, \ref{ra2:lem:diff}, \ref{ra2:lem:comp} and~\ref{ra3:lem:diff}: proved in the text. Lemmas~\ref{lem:repeal}, \ref{ra2:lem:center}, \ref{ra3:lem:trial}, \ref{lem:onelaw} and~\ref{lem:twopaths}: proved, computer-assisted, as parts of Theorems~\ref{thm:dated}, \ref{ra2:thm}, \ref{ra3:thm} and~\ref{thm:two}.
 \item The welfare figures of Table~\ref{tab:welfare} and Section~\ref{app:welfare}: certified enclosures, from \prog{code/five_state/paths.py} and separately \prog{code/five_state/paths_check.py}. The bound $L\le V\le H$ of Section~\ref{app:bounds} is proved in the text; its numerical values use return brackets of Paper~2 and are computer-assisted.
 \item The search of Section~\ref{app:distance}: computed in floating point, not proved. No proof uses it.
 \end{itemize}}
 
-\textbf{What remains open:} Convergence is open for productivity changes outside $[.9817,1.0218]$, for the repeal of a tax of $10$ or $20$ percent and for the introduction of a tax of $10$ percent. Uniqueness at log utility is open for productivity changes outside $[.8467,1.1197]$, for the introduction of a tax at any other rate that is not sufficiently small, and for the repeal of a tax at any other such rate, $36$ percent included. At risk aversion two and three it is open for every change of ordinary size, and at other values of risk aversion above one it is open for every change considered here. Other earnings processes, other values of the discount factor, the capital share and depreciation, initial distributions other than the old stationary one (up to a common scale), changes that are temporary or announced in advance, and aggregate risk are not treated. In the five-state economy the number of paths is not known.
+\textbf{What remains open:} At log utility convergence is open for productivity changes outside $[.9817,1.0218]$, for the repeal of a tax of $10$ or $20$ percent and for the introduction of a tax of $10$ percent. Uniqueness at log utility is open for productivity changes outside $[.8467,1.1197]$, for the introduction of a tax at any other rate that is not sufficiently small, and for the repeal of a tax at any other such rate, $36$ percent included. At risk aversion exactly two uniqueness is open for productivity changes outside $[.90,1.10]$, and at exactly three for those outside $[1.016^{-16/25},.984^{-16/25}]$. At both values it is open for every change of the tax that is not sufficiently small. No rate of convergence is known for the changes of ordinary size at these two values. At other values of risk aversion above one uniqueness is open for every change considered here. Other earnings processes, other values of the discount factor, the capital share and depreciation, initial distributions other than the old stationary one (up to a common scale), changes that are temporary or announced in advance, and aggregate risk are not treated. In the five-state economy the number of paths is not known.
 
-\textbf{Limits:} The annual benchmark is a stylized process with two earnings states and not an estimated earnings model. The results hold for its exact parameters, for permanent and unanticipated changes and for perfect foresight without aggregate shocks. Uniqueness for changes of ordinary size is proved for log utility only. The neighborhood in Theorem~\ref{thm:small} has no stated size, and the ranges of Theorem~\ref{g2:thm} are a few parts in a billion. The geometric factor in Theorem~\ref{cv:thm} comes from the method of proof and does not describe the economy: in our computed transitions, which are not part of any proof, about $11$ percent of the gap to the new steady state closes in a year at first and about $1$ percent a year much later. The proofs take the stationary results of Paper~2 as given, and that paper has not been peer reviewed. The five-state economy is an example with extreme parameters and not a calibration: the discount factor is $.42$, depreciation is $97.2\%$, the capital share is about $.11\%$ and earnings in one state are close to zero. The welfare differences between its paths do not carry over to the annual economy.
+\textbf{Limits:} The annual benchmark is a stylized process with two earnings states and not an estimated earnings model. The results hold for its exact parameters, for permanent and unanticipated changes and for perfect foresight without aggregate shocks. Uniqueness for changes of ordinary size is proved at log utility, at risk aversion exactly two for productivity changes of up to ten percent, and at risk aversion exactly three for productivity changes of about one percent. Nothing follows for values between these or above three, and no tax change of ordinary size is covered at risk aversion two or three. Theorems~\ref{ra2:thm} and~\ref{ra3:thm} prove convergence without a rate, and their ranges are what the method certifies and not boundaries found in the economy. The neighborhood in Theorem~\ref{thm:small} has no stated size, and the ranges of Theorem~\ref{g2:thm} are a few parts in a billion. The geometric factor in Theorem~\ref{cv:thm} comes from the method of proof and does not describe the economy: in our computed transitions, which are not part of any proof, about $11$ percent of the gap to the new steady state closes in a year at first and about $1$ percent a year much later. The proofs take the stationary results of Paper~2 as given, and that paper has not been peer reviewed. The five-state economy is an example with extreme parameters and not a calibration: the discount factor is $.42$, depreciation is $97.2\%$, the capital share is about $.11\%$ and earnings in one state are close to zero. The welfare differences between its paths do not carry over to the annual economy.
 
-{\sloppy\textbf{Programs and saved outputs:} The programs are in the folder \prog{code/} of \url{https://github.com/tatashbar/aiyagari-unique-transition-paths}, and their saved outputs are in \prog{outputs/}. The command \prog{python3 code/verify.py} runs all the checks in about forty minutes. It needs Python~3.11 or later with assertions enabled, the compiler GNU \texttt{g++} with C++20, and no other package. The programs use integer and rational arithmetic, with three exceptions: \prog{code/dated_stages/moving_paths/energy.cpp}, \prog{code/tax_and_curvature/tax/energy.cpp} and \prog{code/tax_and_curvature/g3b.cpp} use floating-point intervals that are widened at every operation. For each of them a second program checks the same inequalities in integer arithmetic. The programs read tables of proposed bounds, kept in the same folders, and verify every inequality that the proofs need of them, however the tables were found. Some programs also read tables of Paper~2, which are in the repository of that paper; \prog{code/README.md} says how to fetch them.\par}
+{\sloppy\textbf{Programs and saved outputs:} The programs are in the folder \prog{code/} of \url{https://github.com/tatashbar/aiyagari-unique-transition-paths}, and their saved outputs are in \prog{outputs/}. The command \texttt{python3} \prog{code/verify.py} runs all the checks. Those of Theorem~\ref{ra2:thm} take about an hour on a computer with 16 processors, those of Theorem~\ref{ra3:thm} between one and two hours, and all others about forty minutes together.
+The command needs Python~3.11 or later with assertions enabled, the compiler GNU \texttt{g++} with C++20, and no other package; the checks of Theorem~\ref{ra2:thm} need about 8~GB of memory. Outside the folders \prog{code/risk_aversion_two/} and \prog{code/risk_aversion_three/} the programs use integer and rational arithmetic, with three exceptions: \prog{code/dated_stages/moving_paths/energy.cpp}, \prog{code/tax_and_curvature/tax/energy.cpp} and \prog{code/tax_and_curvature/g3b.cpp} use floating-point intervals that are widened at every operation. For each of these three a second program checks the same inequalities in integer arithmetic. In the two folders just named, both programs of a pair use outward-widened floating-point intervals, or floating-point arithmetic with proved error allowances, for the pointwise inequality along the line, for the comparison with an arbitrary other path and in part of the checks of the trial paths. For the cost at date zero and for the bounds at each date some of the programs use such arithmetic as well. The programs read tables of proposed bounds, kept in the same folders, and verify every inequality that the proofs need of them, however the tables were found. Some programs also read tables of Paper~2, which are in the repository of that paper; \prog{code/README.md} says how to fetch them.\par}
 
-\textbf{Earlier work:} The model is that of Aiyagari (1994). Uniqueness of stationary equilibria at low risk aversion is due to Light (2020), uniqueness of transitions in a Huggett economy under a gross-substitutes condition to Ndiaye (2026), and existence of dynamic equilibria in a class of continuous-time economies to H\"ofer and H\"ofer (2026). Several paths from one initial condition are known in related economies from Sorger (1994) and Calvet (2001). The two-state benchmark, its stationary equilibrium and the comparison of a path with the stationary one come from Paper~2 of the series, as does the structure of the five-state economy; the existence argument and the treatment of late dates adapt Paper~3. The proofs use standard tools: concavity and Euler inequalities, Jensen's inequality, the fixed-point theorems of Brouwer and of Schauder and Tychonoff, and contractions on spaces of sequences. Section~\ref{sec:literature} gives the comparisons.
+\textbf{Earlier work:} The model is that of Aiyagari (1994). Uniqueness of stationary equilibria at low risk aversion is due to Light (2020), uniqueness of transitions in a Huggett economy under a gross-substitutes condition to Ndiaye (2026), and existence of dynamic equilibria in a class of continuous-time economies to H\"ofer and H\"ofer (2026). Pr\"ohl (2025) states uniqueness within a class of recursive policies. The rise of capital below the steady state of the economy with complete markets, on every equilibrium path, and the lower bound for stationary capital are due to Huggett (1997) for bounded utility without a tax, the first of them with convex marginal utility. Several paths from one initial condition are known in related economies from Sorger (1994) and Calvet (2001). The two-state benchmark, its stationary equilibrium and the comparison of a path with the stationary one come from Paper~2 of the series, as does the structure of the five-state economy; the existence argument and the treatment of late dates adapt Paper~3. The proofs use standard tools: concavity and Euler inequalities, Jensen's inequality, the fixed-point theorems of Brouwer and of Schauder and Tychonoff, and contractions on spaces of sequences. Section~\ref{sec:literature} gives the comparisons.
 
 {\sloppy\textbf{The series:} This text is Paper~4 of the series ``Uniqueness and Dynamics in the Aiyagari Model'', which has four papers, all work in progress: Paper~1, ``A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model'' (Atashbar, 2026a; \url{https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence}; \href{https://doi.org/10.5281/zenodo.25672721}{doi:10.5281/zenodo.25672721}); Paper~2, ``A Unique Steady State Does Not Determine the Future in the Aiyagari Model'' (Atashbar, 2026b; \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}; \href{https://doi.org/10.5281/zenodo.25672812}{doi:10.5281/zenodo.25672812}); Paper~3, ``Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model'' (Atashbar, 2026c; \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}; \href{https://doi.org/10.5281/zenodo.25672814}{doi:10.5281/zenodo.25672814}); Paper~4, this text (\url{https://github.com/tatashbar/aiyagari-unique-transition-paths}).\par}
+
+{\sloppy\textbf{Changes from Version 1.0:} Version~1.1 adds two theorems with their proofs and programs: Theorem~\ref{ra2:thm} (Section~\ref{ra2:sec}), on productivity changes of up to ten percent at risk aversion two, and Theorem~\ref{ra3:thm} (Section~\ref{ra3:sec}), on productivity changes of one percent at risk aversion three. The sentences that say what is proved and what is open are brought in line with them, and what follows the new sections is renumbered: Theorem~9 of Version~1.0 is now Theorem~\ref{thm:two}. The sentences on earlier work are corrected and extended. Huggett (1997) allows for Markov earnings, not only for independent ones, and his Theorems~1 and~2 are now credited in Section~\ref{app:exist}. The source of the parameters and of the earnings grid is named. Pr\"ohl (2025), Boppart, Krusell and Mitman (2018), Kubler (2011) and Hernandez (1991) are added, and Domeij and Heathcote (2004) are described more exactly. No other statement, proof or number changed.\par}
 
 {\sloppy\begin{thebibliography}{99}\small
 \bibitem{achdou} Achdou, Y., Han, J., Lasry, J.-M., Lions, P.-L. and Moll, B. (2022). Income and wealth distribution in macroeconomics: A continuous-time approach. \emph{Review of Economic Studies} 89(1), 45--86. \href{https://doi.org/10.1093/restud/rdab002}{doi:10.1093/restud/rdab002}.
@@ -4302,14 +5783,18 @@ in $U$ and $H$ by Section~\ref{app:exist}.
 \bibitem{be} Becker, R. A. (1980). On the long-run steady state in a simple dynamic model of equilibrium with heterogeneous households. \emph{Quarterly Journal of Economics} 95(2), 375--382. \href{https://doi.org/10.2307/1885506}{doi:10.2307/1885506}.
 \bibitem{bf} Becker, R. A. and Foias, C. (1987). A characterization of {Ramsey} equilibrium. \emph{Journal of Economic Theory} 41(1), 173--184. \href{https://doi.org/10.1016/0022-0531(87)90011-1}{doi:10.1016/0022-0531(87)90011-1}.
 \bibitem{bm} Becker, R. A. and Mitra, T. (2012). Efficient {Ramsey} equilibria. \emph{Macroeconomic Dynamics} 16(S1), 18--32. \href{https://doi.org/10.1017/S1365100511000538}{doi:10.1017/S1365100511000538}.
+\bibitem{bkm} Boppart, T., Krusell, P. and Mitman, K. (2018). Exploiting {MIT} shocks in heterogeneous-agent economies: The impulse response as a numerical derivative. \emph{Journal of Economic Dynamics and Control} 89, 68--92. \href{https://doi.org/10.1016/j.jedc.2018.01.002}{doi:10.1016/j.jedc.2018.01.002}.
 \bibitem{ca} Calvet, L. E. (2001). Incomplete markets and volatility. \emph{Journal of Economic Theory} 98(2), 295--338. \href{https://doi.org/10.1006/jeth.2000.2720}{doi:10.1006/jeth.2000.2720}.
-\bibitem{dh} Domeij, D. and Heathcote, J. (2004). On the distributional effects of reducing capital taxes. \emph{International Economic Review} 45(2), 523--554. \href{https://doi.org/10.1111/j.1468-2354.2004.00135.x}{doi:10.1111/j.1468-2354.2004.00135.x}.
+\bibitem{dh} Domeij, D. and Heathcote, J. (2004). On the distributional effects of reducing capital taxes. \emph{International Economic Review} 45(2), 523--554. \href{https://doi.org/10.1111/j.1468-2354.2004.00135.x}{doi:10.1111/j.1468-2354.2004.00135.x}. The computation of the transition is cited from the version of 22 May 2003.
 \bibitem{dp} Dyrda, S. and Pedroni, M. (2023). Optimal fiscal policy in a model with uninsurable idiosyncratic income risk. \emph{Review of Economic Studies} 90(2), 744--780. \href{https://doi.org/10.1093/restud/rdac031}{doi:10.1093/restud/rdac031}. Cited from the version of May 2021.
 \bibitem{hag} Hagedorn, M. (2026). Local determinacy in incomplete-markets models. \emph{Journal of Economic Dynamics and Control} 190, 105390. \href{https://doi.org/10.1016/j.jedc.2026.105390}{doi:10.1016/j.jedc.2026.105390}. Cited from the working-paper version of 13 November 2023.
+\bibitem{her} Hernandez, A. (1991). The dynamics of competitive equilibrium allocations with borrowing constraints. \emph{Journal of Economic Theory} 55, 180--191. As described by Huggett (1997).
 \bibitem{hofer} H\"ofer, Fabian and H\"ofer, Felix (2026). Existence of dynamic equilibria in continuous-time heterogeneous-agent economies. \href{https://arxiv.org/abs/2612.06193}{arXiv:2612.06193}.
-\bibitem{hug} Huggett, M. (1997). The one-sector growth model with idiosyncratic shocks: Steady states and dynamics. \emph{Journal of Monetary Economics} 39(3), 385--403. \href{https://doi.org/10.1016/S0304-3932(97)00025-1}{doi:10.1016/S0304-3932(97)00025-1}. Cited from the working-paper version, Discussion Paper 105, Federal Reserve Bank of Minneapolis, 1995.
+\bibitem{hug} Huggett, M. (1997). The one-sector growth model with idiosyncratic shocks: Steady states and dynamics. \emph{Journal of Monetary Economics} 39(3), 385--403. \href{https://doi.org/10.1016/S0304-3932(97)00025-1}{doi:10.1016/S0304-3932(97)00025-1}.
+\bibitem{kub} Kubler, F. (2011). Verifying competitive equilibria in dynamic economies. \emph{Review of Economic Studies} 78(4), 1379--1399. \href{https://doi.org/10.1093/restud/rdr005}{doi:10.1093/restud/rdr005}.
 \bibitem{light} Light, B. (2020). Uniqueness of equilibrium in a {Bewley}--{Aiyagari} model. \emph{Economic Theory} 69(2), 435--450. \href{https://doi.org/10.1007/s00199-018-1167-z}{doi:10.1007/s00199-018-1167-z}.
 \bibitem{ndiaye} Ndiaye, A. (2026). Debt overhang versus liquidity: Equilibrium transitions in heterogeneous-agent economies. \href{https://arxiv.org/abs/2612.10055v1}{arXiv:2612.10055v1}.
+\bibitem{pro} Pr\"ohl, E. (2025). Existence and uniqueness of recursive equilibria with aggregate and idiosyncratic risk. Working paper, version of 20 August 2025, SSRN 3250651. \href{https://doi.org/10.2139/ssrn.3250651}{doi:10.2139/ssrn.3250651}.
 \bibitem{so} Sorger, G. (1994). On the structure of {Ramsey} equilibrium: Cycles, indeterminacy, and sunspots. \emph{Economic Theory} 4(5), 745--764. \href{https://doi.org/10.1007/BF01212028}{doi:10.1007/BF01212028}.
 \bibitem{tw} Toda, A. A. and Walsh, K. J. (2024). Recent advances on uniqueness of competitive equilibrium. \emph{Journal of Mathematical Economics} 113, 103008. \href{https://doi.org/10.1016/j.jmateco.2024.103008}{doi:10.1016/j.jmateco.2024.103008}. Notes and sections cited from \href{https://arxiv.org/abs/2402.00998v1}{arXiv:2402.00998v1}.
 \bibitem{walsh} Walsh, K. J. (2026). Proof of steady-state multiplicity in {Aiyagari}. \href{https://arxiv.org/abs/2609.03730v1}{arXiv:2609.03730v1}.

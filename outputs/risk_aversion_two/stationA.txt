@@ -1,0 +1,8 @@
+verified station 0
+station 0 gap -4.53654466152e-07
+verified station 1
+station 1 gap -1.35244267106e-06
+verified station 2
+station 2 gap 1.61939149282e-06
+verified station 3
+station 3 gap 7.20599629619e-07

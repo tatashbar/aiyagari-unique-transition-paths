@@ -3,5 +3,8 @@ __pycache__/
 *.aux
 *.log
 *.synctex.gz
+code/risk_aversion_two/results/
+code/risk_aversion_two/w1/mesh.txt
+code/risk_aversion_two/w1/mid.txt
 code/paper2_inputs/*
 !code/paper2_inputs/README.md

@@ -1,0 +1,74 @@
+Scale 924 934 bound 15.087345285
+Scale 934 944 bound 15.022794595
+Scale 944 954 bound 14.959100082
+Scale 954 964 bound 14.896239155
+Scale 964 974 bound 14.834198136
+Scale 974 984 bound 14.772958157
+Scale 984 994 bound 14.712489251
+Scale 994 1000 bound 14.621283803
+Initial B <= 15.087345285
+date 1 E mu <= 0.228181565 increasing 0.202665375 decreasing 0.025516190
+date 2 E mu <= 0.226858448 increasing 0.201643461 decreasing 0.025214987
+date 3 E mu <= 0.225535331 increasing 0.200621547 decreasing 0.024913784
+date 4 E mu <= 0.229429188 increasing 0.203807718 decreasing 0.025621470
+date 5 E mu <= 0.228000814 increasing 0.202692893 decreasing 0.025307921
+date 6 E mu <= 0.226572439 increasing 0.201578068 decreasing 0.024994371
+date 7 E mu <= 0.225144065 increasing 0.200463243 decreasing 0.024680822
+date 8 E mu <= 0.229492698 increasing 0.204540272 decreasing 0.024952426
+date 9 E mu <= 0.227929467 increasing 0.203298120 decreasing 0.024631347
+date 10 E mu <= 0.226366236 increasing 0.202055968 decreasing 0.024310268
+date 11 E mu <= 0.224803005 increasing 0.200813816 decreasing 0.023989189
+date 12 E mu <= 0.223239774 increasing 0.199571664 decreasing 0.023668110
+date 13 E mu <= 0.221676543 increasing 0.198329512 decreasing 0.023347031
+date 14 E mu <= 0.220113313 increasing 0.197087361 decreasing 0.023025952
+date 15 E mu <= 0.218550082 increasing 0.195845209 decreasing 0.022704873
+date 16 E mu <= 0.220457766 increasing 0.198121612 decreasing 0.022336154
+date 17 E mu <= 0.218784616 increasing 0.196768857 decreasing 0.022015759
+date 18 E mu <= 0.217111465 increasing 0.195416102 decreasing 0.021695363
+date 19 E mu <= 0.215438314 increasing 0.194063347 decreasing 0.021374967
+date 20 E mu <= 0.213765164 increasing 0.192710592 decreasing 0.021054572
+date 21 E mu <= 0.213444768 increasing 0.192710592 decreasing 0.020734176
+date 22 E mu <= 0.213124373 increasing 0.192710592 decreasing 0.020413781
+date 23 E mu <= 0.212803977 increasing 0.192710592 decreasing 0.020093385
+date 24 E mu <= 0.212483581 increasing 0.192710592 decreasing 0.019772989
+date 25 E mu <= 0.212163186 increasing 0.192710592 decreasing 0.019452594
+date 26 E mu <= 0.211842790 increasing 0.192710592 decreasing 0.019132198
+date 27 E mu <= 0.211522394 increasing 0.192710592 decreasing 0.018811802
+date 28 E mu <= 0.211201999 increasing 0.192710592 decreasing 0.018491407
+date 29 E mu <= 0.210881603 increasing 0.192710592 decreasing 0.018171011
+date 30 E mu <= 0.210561207 increasing 0.192710592 decreasing 0.017850615
+date 31 E mu <= 0.210240812 increasing 0.192710592 decreasing 0.017530220
+date 32 E mu <= 0.210289514 increasing 0.193423805 decreasing 0.016865709
+date 33 E mu <= 0.209975524 increasing 0.193423805 decreasing 0.016551719
+date 34 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 35 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 36 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 37 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 38 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 39 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 40 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 41 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 42 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 43 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 44 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 45 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 46 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 47 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 48 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 49 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 50 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 51 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 52 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 53 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 54 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 55 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 56 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 57 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 58 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 59 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 60 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 61 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 62 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 63 E mu <= 0.209870861 increasing 0.193423805 decreasing 0.016447056
+date 64 E mu <= 0.218468499 increasing 0.202633578 decreasing 0.015834921
+Worst dated charge <= 0.229492698 margin >= 0.038695634

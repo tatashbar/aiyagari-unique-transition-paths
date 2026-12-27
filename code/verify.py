@@ -3,12 +3,14 @@
     python3 code/verify.py                       all groups
     python3 code/verify.py dated_stages          one or more groups by name
 
-Groups: dated_stages, small_changes, five_state, scaled, tax_and_curvature.
+Groups: dated_stages, small_changes, five_state, scaled, tax_and_curvature, risk_aversion_two, risk_aversion_three.
 Needs Python 3.11 or later with assertions enabled and GNU g++ with C++20 and static libraries.
 The groups small_changes and tax_and_curvature read files of Paper 2: run
     python3 code/fetch_paper2_inputs.py
 once before them.
 Every output is written to outputs/<group>/, with the command in its first line.
+The group risk_aversion_two writes its single logs to code/risk_aversion_two/results/
+and only its screen output to outputs/.
 The run stops at any failed check.
 """
 from pathlib import Path
@@ -96,7 +98,9 @@ def runner(group):
 
 
 groups = {'dated_stages': dated_stages, 'small_changes': small_changes, 'five_state': five_state,
-          'scaled': lambda: runner('scaled'), 'tax_and_curvature': lambda: runner('tax_and_curvature')}
+          'scaled': lambda: runner('scaled'), 'tax_and_curvature': lambda: runner('tax_and_curvature'),
+          'risk_aversion_two': lambda: runner('risk_aversion_two'),
+          'risk_aversion_three': lambda: runner('risk_aversion_three')}
 chosen = sys.argv[1:] or list(groups)
 if any(name not in groups for name in chosen):
     raise SystemExit(__doc__)

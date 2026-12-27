@@ -1,0 +1,28 @@
+PASS growth bound .08, consumption floor .69 and corridor conversion
+PASS band 1 derivative intervals for 96 dates and stationary tail
+PASS band 1 price axes over 4896 Cartesian rectangles
+PASS band 1 cells normalized margin 42101/1102500
+PASS band 1 direct normalized margin 1663/17500
+PASS band 2 derivative intervals for 96 dates and stationary tail
+PASS band 2 price axes over 4224 Cartesian rectangles
+PASS band 2 cells normalized margin 289/13125
+PASS band 2 direct normalized margin 2661/35000
+PASS band 3 derivative intervals for 96 dates and stationary tail
+PASS band 3 price axes over 12220 Cartesian rectangles
+PASS band 3 cells normalized margin 61877/2205000
+PASS band 3 direct normalized margin 779/8750
+PASS band 4 derivative intervals for 96 dates and stationary tail
+PASS band 4 price axes over 6336 Cartesian rectangles
+PASS band 4 cells normalized margin 47617/2205000
+PASS band 4 direct normalized margin 2661/35000
+PASS 4 direct paths including the infinite zero tail
+PASS 993 center paths including the infinite zero tail
+PASS 992 mid paths including the infinite zero tail
+PASS all productivity multipliers [9/10,11/10] via s in [10769/12500,14739/12500]
+PASS direct A residuals below or equal to 1156212307/12500000000000
+PASS direct B residuals below or equal to 92006901/1000000000000
+PASS center A residuals below or equal to 462369939/2500000000000
+PASS center B residuals below or equal to 82496609/500000000000
+PASS mid A residuals below or equal to 924661433/5000000000000
+PASS mid B residuals below or equal to 164973277/1000000000000
+PASS all coverage, residual and boundary checks
