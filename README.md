@@ -3,8 +3,7 @@
 **Productivity Shocks and Capital Income Tax Reforms in a Heterogeneous-Agent Economy with Incomplete Markets**
 
 Tohid Atashbar. Version 1.1, 27 December 2026. Not yet peer reviewed.
-Version 1.1: DOI (to come)
-DOI: https://doi.org/10.5281/zenodo.25695582 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25695583
+DOI: https://doi.org/10.5281/zenodo.25695582 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25699991
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
@@ -74,6 +73,6 @@ Paper, saved outputs and text: CC BY 4.0. Programs: MIT License. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *Uniqueness of Transition Paths in the Aiyagari Model: Productivity Shocks and Capital Income Tax Reforms in a Heterogeneous-Agent Economy with Incomplete Markets.* Version 1.1. Zenodo. https://doi.org/10.5281/zenodo.25695582 (all versions); https://github.com/tatashbar/aiyagari-unique-transition-paths.
+Atashbar, T. (2026). *Uniqueness of Transition Paths in the Aiyagari Model: Productivity Shocks and Capital Income Tax Reforms in a Heterogeneous-Agent Economy with Incomplete Markets.* Version 1.1, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25695582 (all versions); https://github.com/tatashbar/aiyagari-unique-transition-paths.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
