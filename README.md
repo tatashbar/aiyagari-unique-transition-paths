@@ -2,8 +2,8 @@
 
 **Productivity Shocks and Capital Income Tax Reforms in a Heterogeneous-Agent Economy with Incomplete Markets**
 
-Tohid Atashbar. Version 1.1, 27 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25695582 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25699991
+Tohid Atashbar. Version 1.2, 28 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25695582 (all versions). Version 1.2: (DOI to come)
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
@@ -18,7 +18,7 @@ Uniqueness and Dynamics in the Aiyagari Model — Research Series, Paper 4. The 
 
 A paper (`paper/uniqueness_of_transition_paths_in_the_aiyagari_model.pdf`, with its LaTeX source, one file with the reference list inside), the programs behind its computer-assisted steps with the tables of proposed bounds that they verify (`code/`), and their saved outputs (`outputs/`).
 
-Version 1.1 adds Theorems 9 and 10, on productivity changes of ordinary size at risk aversion two and three, and corrects and extends the sentences on earlier work. The theorem on the five-state economy, Theorem 9 in Version 1.0, is now Theorem 11.
+Version 1.1 adds Theorems 9 and 10, on productivity changes of ordinary size at risk aversion two and three, and corrects and extends the sentences on earlier work. The theorem on the five-state economy, Theorem 9 in Version 1.0, is now Theorem 11. Version 1.2 shortens the section on how the work was carried out. No result, proof or program changed.
 
 ## The question
 
@@ -61,7 +61,7 @@ The first command is needed once. It downloads 26 input files (about 44 MB) from
 
 ## How this work was carried out
 
-The modeling work in this paper was carried out by the author with the use of three AI systems, Astra 6.3 (OpenAI), Claude Fable 5.2 and Claude Opus 5.6 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio ("The Studio"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the results, their proofs and the programs were obtained with Astra 6.3, and the text was assembled from them with the Claude systems. The programs were run again with the Claude systems, and their outputs were compared with the saved ones. The proofs of Theorems 1 to 8 and 11, of Propositions 2 and 4 and of the welfare figures were checked separately with the Claude systems, including separately written tests that the tables cover every case and transitions computed separately in floating point. The check led to a completed existence step in the proof of Theorem 4, and short steps were written out in the proofs of Theorems 2, 3 and 5; no statement changed. The proofs of Theorems 9 and 10, added in Version 1.1, were checked in the same way, with full reruns of their programs; short steps were written out and no statement changed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.
+The results, proofs and programs of this paper were developed with the assistance of AI tools, along with the author's Economic Modeling Studio, under the author's direction. The author is responsible for the content and for any errors.
 
 See the section of that name in the paper.
 
@@ -73,6 +73,6 @@ Paper, saved outputs and text: CC BY 4.0. Programs: MIT License. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *Uniqueness of Transition Paths in the Aiyagari Model: Productivity Shocks and Capital Income Tax Reforms in a Heterogeneous-Agent Economy with Incomplete Markets.* Version 1.1, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25695582 (all versions); https://github.com/tatashbar/aiyagari-unique-transition-paths.
+Atashbar, T. (2026). *Uniqueness of Transition Paths in the Aiyagari Model: Productivity Shocks and Capital Income Tax Reforms in a Heterogeneous-Agent Economy with Incomplete Markets.* Version 1.2, 28 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25695582 (all versions); https://github.com/tatashbar/aiyagari-unique-transition-paths.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
