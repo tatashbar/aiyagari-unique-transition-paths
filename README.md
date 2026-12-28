@@ -3,7 +3,7 @@
 **Productivity Shocks and Capital Income Tax Reforms in a Heterogeneous-Agent Economy with Incomplete Markets**
 
 Tohid Atashbar. Version 1.2, 28 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25695582 (all versions). Version 1.2: (DOI to come)
+DOI: https://doi.org/10.5281/zenodo.25695582 (all versions). Version 1.2: https://doi.org/10.5281/zenodo.25722836
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
